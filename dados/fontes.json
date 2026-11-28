@@ -5,17 +5,17 @@
   "falhas_seguidas": 0,
   "msg": "semana até 2026-11-28",
   "ok": true,
-  "ultima_tentativa": "2026-11-27T19:45-03:00",
-  "ultimo_sucesso": "2026-11-27T19:45-03:00"
+  "ultima_tentativa": "2026-11-28T17:22-03:00",
+  "ultimo_sucesso": "2026-11-28T17:22-03:00"
  },
  "anp_sintese": {
   "data_dado": "2026-11-28",
   "erro": null,
   "falhas_seguidas": 0,
-  "msg": "1 novas; mais recente: semana até 2026-11-28",
+  "msg": "0 novas; mais recente: semana até 2026-11-28",
   "ok": true,
-  "ultima_tentativa": "2026-11-27T19:45-03:00",
-  "ultimo_sucesso": "2026-11-27T19:45-03:00"
+  "ultima_tentativa": "2026-11-28T17:22-03:00",
+  "ultimo_sucesso": "2026-11-28T17:22-03:00"
  },
  "brent": {
   "data_dado": "2026-11-24",
@@ -24,8 +24,8 @@
   "fonte": "Ipeadata/EIA",
   "msg": "Ipeadata/EIA: US$ 91.80 em 2026-11-24",
   "ok": true,
-  "ultima_tentativa": "2026-11-27T19:45-03:00",
-  "ultimo_sucesso": "2026-11-27T19:45-03:00"
+  "ultima_tentativa": "2026-11-28T17:22-03:00",
+  "ultimo_sucesso": "2026-11-28T17:22-03:00"
  },
  "dolar": {
   "data_dado": "2026-11-27",
@@ -34,16 +34,16 @@
   "fonte": "Banco Central (PTAX)",
   "msg": "Banco Central (PTAX): R$ 5.5430 em 2026-11-27",
   "ok": true,
-  "ultima_tentativa": "2026-11-27T19:45-03:00",
-  "ultimo_sucesso": "2026-11-27T19:45-03:00"
+  "ultima_tentativa": "2026-11-28T17:22-03:00",
+  "ultimo_sucesso": "2026-11-28T17:22-03:00"
  },
  "noticias": {
-  "data_dado": "2026-11-27",
+  "data_dado": "2026-11-28",
   "erro": null,
   "falhas_seguidas": 0,
   "msg": "30 manchetes",
   "ok": true,
-  "ultima_tentativa": "2026-11-27T19:46-03:00",
-  "ultimo_sucesso": "2026-11-27T19:46-03:00"
+  "ultima_tentativa": "2026-11-28T17:22-03:00",
+  "ultimo_sucesso": "2026-11-28T17:22-03:00"
  }
 }
