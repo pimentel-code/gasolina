@@ -1,14 +1,271 @@
 {
- "em": "2026-11-30T23:00-03:00",
+ "em": "2026-12-01T20:48-03:00",
  "itens": [
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "VT Markets",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0Y3U0VpT1lMTmpmeXROZVFtdm5FanhDb1Y0Mm5ET1BTMU1SUUdEUTNrVXg4Vk80b25MSF9uVVhBc1NoSzJ5OUk2d1I5aGpaMlpqZVdvS2g3UVZIMnZtTHotbldpekRCZ21lU2tNNldzUm1SR2RyRXY4ZVB6N1ZnOU1tdFBpZURLV3AzVWhqazRXNk1GMTh2YmdUV3NESHpKWXRkQQ?oc=5",
-   "quando": 1796089496,
-   "titulo": "Petróleo Brent se recupera acima de US$ 94 com persistência dos riscos de oferta"
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdmVWMHRDTTFOYmlZMmhIaGJpNTRVRGNoSzVwQjFyNmNIRDRYR0dqSk1YN1dUU0xaYm1iZExiSkp5QkJlaEtqY3A1OUlJaG1ScVJEOGx1MFp2VkFKWC1CaGRoQ2dIdjJ4VlpZamhiakZZSXFwR2ltVDlkcHREcWd0QVVmWEJqZVZPdV9iVVMyeTlpM3hVUzJOTDlxUQ?oc=5",
+   "quando": 1796159700,
+   "titulo": "Petróleo salta quase 5% com tensão no Estreito de Ormuz e sinais de demanda"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdU5fRFJmUE5sVVV3UDFiV2ZHdDBwaTBKeGF4UzN2ajk4cmFTME5PaEJLejZzUmstcGVESGtQTzc1enVhdkk2TnVWSDFfNVdxYVpwbTQyQzNaeU1rbHNJNU51SzZpdlV5TDV1VTZobzkwV2d0aU1kSEQzM0Z4NUhjM2lITnhnQWdrRzRscUZJMmRPZ2J0UllwcXpOdzdvdFVoc0tTcmd3?oc=5",
+   "quando": 1796159460,
+   "titulo": "Petróleo dispara quase 5% com escalada das tensões no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petrobras",
+    "Refinarias"
+   ],
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXVaT2FWeFVnbF9FMHpmeFVvQUt6MVZXLXR0XzJlNGI2UVpyVFNqYlVvWUpPY2s5MDJPZ1FiOVl3X1NpQ1k5MjFZSnpZQlhCd3kyYnV5aVJ2aDRUdk9kQkpqUC16ZGx5a3REYlR5aUVYYThPR19keElndjdIMHRfS2dfTzJkR2NkeXAzajBPRWpWWkNpOFZXaHp1MHFmWHh6TGc?oc=5",
+   "quando": 1796159096,
+   "titulo": "Petrobras aumenta preço do querosene de aviação em 0,8% nas refinarias"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Folha PE",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSG5KelljYXdBOGMyNmJJM2lTRWM2T3FNaXJDMUJsRXg3Qk9jZDFrd1ltelFjSHktZDhqYmNyTjRtaFBmcXE4TGNfZUw3YzVzY1dlTGNwYmdLSHczX1hYVFpPZjk2WXRiWkk0YkxYamdlYTBRcjlTeXU3ZG5MQ0RPdFFaNHN6TndJblItZzJPRkdDTjZEQmdzbkNOaWlUUi1VMlhxXzNqNk8yVklsT1E?oc=5",
+   "quando": 1796158140,
+   "titulo": "Petróleo fecha em alta de 4% com tensões elevadas no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMHdnbWZrdDFwT3ZWNjJJdWpQY29JdGtYLU1pYlkzTDNyS3RUMGNtdC16UzdCbG9LbXp2VTdOOVN0MDRKdF9Rb3EtSmtGWkN1M0JjRDU4bF81cDlNSzhHaGdVYzJ5Mm1oMkt1eF96UG02UXEwVFlRNzZRa1hKZFEtckQ0NEVHTC1RaUFWU0NZUFBMR0lQXzFxaUJpU043N2NyV1lkNWFDNkx2R1JLbnMwZHpfTkdBbXBtZ3c1Ym1OWHNueVY4Um5PWjBjb0cwRUVHcGVwMDBUR2d0U2lrbmpyYU1mX1RWemhhWVpraFVfeUUzQlpjN29paGZ2dDBoX3d0T0IwYkVxOA?oc=5",
+   "quando": 1796156940,
+   "titulo": "Petróleo sobe quase 5% com recuperação da demanda e interrupção do abastecimento no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petrobras",
+    "Petróleo"
+   ],
+   "fonte": "MegaWhat",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNREZILXJPZ3E2N1lWUm93OXQwTnVBcEVSV3BGNWtUVmJIMkZ1UU42ZlZ1VDhLQlFZQnIxR3FFY01vU2xQU1ZLNkVYNXM2c2VJN0kyWGNIaVBRZWI4VjNURzRrOEt6bFlyYl9xRjhMTzF6UTBCZEhXcnlYZngzQlVpU1JUSVoxSHdGS0hLVXoxVG5zR1RDTGhTdk1kNXRYYWlFcWhxdno1cloyT2Zvb3VRdUNod2s3dUZYV044?oc=5",
+   "quando": 1796155971,
+   "titulo": "Petrobras oferece ‘teto de Brent’ e retiradas flexíveis em novos contratos de gás"
+  },
+  {
+   "etiquetas": [
+    "Petrobras",
+    "Petróleo"
+   ],
+   "fonte": "Movimento Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaDgtNnIxSmRxU2lHYXVZbTUteXk4Y3JqYTA3LUJTc0ZmWkJDX2Z5MWJOY250bnE4Zk9NWE5zOHdaYnJ2eG5weUQ4MTJTODFmYnRmNXBtMUVDTjhiMnVLcEpGMHloT1Z1NWN6TVpOa1dsVWpyZ1ZfcURET3ROb0hzbUNrM2IyMkNGcjJZd21MTnZJT0cxRThnOXFFSXhZQnIyVkpHLU15SFA2elJvSFNfX1JIbUFldm9PVVE0Q0JpUjVxLVFTa0lKT3g3MEJjWVU2Zk8yRGV5VQ?oc=5",
+   "quando": 1796155174,
+   "titulo": "Petrobras cita gás de Sergipe e deixa cliente atrelar preço ao Brent ou aos EUA"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmx0eXZPMVdtLXNJSUVhamRoTHdVenc3cGYtbGVaR2VZVjF0VUxnajA3NFZxSUlLNVlzanE1cDNvLVVHRW0weHozc1A4RmYwU1QxbFBFZ1dnLTA4TFNRM2dmUUNudWFzaFdyYS1vTGZJS09lRmtzUWU0ZFlCUjJ2TVB3YlgySk9KY1phM0M5eXk?oc=5",
+   "quando": 1796151065,
+   "titulo": "Rory Johnston: Rystad alerta para possível Brent a US$ 80 e grande excedente de petróleo em 2027"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMXdjYzJwZ1ZiQ1g4UDlHcDcwdHhyc3RrT3dCRlhxaS1VX2VfSkhhd0F5akx1dFVPYjM3MlE3V1hiZ3VhalNRV1d0VzNLY25XZnU0NzlPbGlYZnVVb1diT1NQekJoYW1rZnJKWm9FdEhncmt6akFGYUY4SFNISGdrQk91Szk0bnZtaFI4NDY5ekg1QQ?oc=5",
+   "quando": 1796150256,
+   "titulo": "Tendências do preço do petróleo Brent são acompanhadas enquanto traders monitoram a estabilidade das exportações do Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Varginha Online",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa2FMc05XeG9ZRmhUd1VHOTZjQ1VhZll1TE95dDVnWF9lazl1d05CeEJxS1A5T1FYZnoySmJlSGhCY0FLZGJUMm1US2RESWhmN3FvamZCNENxZkVIV0V2bzd0c1RkR3FtajdmM01KWXpoQV9kYUxkZzFBQ3RtVkd6cDhrSkFfSkI3QktKR3N1bkdlVnhwcV9DQzNSbw?oc=5",
+   "quando": 1796148846,
+   "titulo": "Gasolina e diesel terão aumento de ICMS em 2027; mudança também afeta motoristas em MG"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZElxT0ZBNmxaeGo5VTRPTFZvbXhyWm1vV3lHNnF1cC1zMlZKWXhFSHNvZTdlQUpIYnZJZGxiTE44bnZZYTBSdTZMTmFXaVAzXzdTRHF3ZS1lS3dWbE4yS3UtdzVCRnJSV0lJb1VnWldrcDM5M2YxZmxpaUNQU2JIbW96bTY3UzlCcWdyemE2bmY1bllCUlNRREZrRlF6d1lrYVRHUGtR?oc=5",
+   "quando": 1796147288,
+   "titulo": "Petróleo sobe a US$ 92 após novo ataque no Estreito de Ormuz"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "Capital News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUE1WNThyRTNJSi1vcnRrT1dvaW1BNWdzVm9CbXMyUDQxc0R5WV82a1dsTURMVnZxNmhiZW5xZzltTUlSVVFGY2cwOXRYR1plT1FiYURQYnRaM2Z3SUUxVm9WOExTU0NQMTRlSzVCdUtKc2JxR0ZEd29FTk1POVlSaElmTjdObW8ta1ltUndVUTZNbExDc2kwRFY4aEdmLXp5aGVSV2NGSFdmaDA?oc=5",
+   "quando": 1796142720,
+   "titulo": "Petrobras reajusta preço médio do querosene de aviação em 0,8%"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbmhBdzB2M2JlVmU3cUZya2k4LTN1QTVBNkJ1aGNpNUk5TW5SaVBQc25Hc1g5SFV3cHRmUzVud0oyc0QtYkVKNWVHX1RTTk1OaTBLdTJXX0dkNFkybjluUHpHc1J0RXVoYkd3MFJnYU5Ka1FwSWEtOWxSWmpSTTZBYjR1WDUyNzJFbk9VVlFGSGlwNnVycHJtdmljdzU0ODNHWVZaLUNBay0yckJrVUJFaEpac29iVlYyT3fSAc4BQVVfeXFMTjZQd3M5WmV1c3ZxUHkzV3ZsaW9kb3lURWpIaDZkTnYxaU5UcjdEajhvbEJ0NzRyaDExWkthbVVoUlBSb1EwX1g1OElZeVNnVU15OUZScEhkRExNbG1RXzRuTDFrMklXdmlhT1plVmFYOHBkUGg1WGxKV1RiS1JlbEFfRFlTOEYyLVlIRG4xY29halB6b1JzalZCVTlwYUxJMFVSX1dhX1RkWE1ONG01ZGROLWQ0UXRPcjA0aVRwY3pVNTdIclNuel96dWdnTkE?oc=5",
+   "quando": 1796142680,
+   "titulo": "Petrobras pode rever plano de investimentos diante de cenário volátil"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYTdtaUgyaHBnYUw4MFYtLS04SWh0S0N5aVFtVlFWME9JX3NjMXB5ai12RlkxTXE5TFRFRExXRXh2MnR6emFjaEJDQ3lhVEhqYl9yV3FTY3VkZWlWRlJsQ3NwOUxJcFBPWVhsaF9XREYxQnBER21kT3htekVmTlVxa3FEbmE3Qjd1V3pqY0RRZ0w3MU9LcTVFRENDalplbWY1dU4wYUVqTnhNcmU1RHNjM1NkMmE4YUJvM0JJYXNkTXJjNHVyenFYMW94NTV5NE1TVmVfaHl4S1A?oc=5",
+   "quando": 1796142301,
+   "titulo": "Petróleo Brent sobe quase 5%, prestes a retornar a US$ 95: O que está impulsionando os preços do petróleo novamente?"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "InvestNews",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaE52MGgyV1B2VjRpWHJWQVVmaEttLU1vMjRqdzZISnJnallhX3hTRjg0bHlzaU9jTFdiS0pIVE1TeHRoRjQ5SGphTmY4RkZibnluNWdRTnlyYkh4ZHkyOUpaVmtvQWlCdGF2S0kxdjZjSjJ1WkN1b05uZDB5ODZ6NXhibGZ1Y3hWNUFHMnNycUJ1cmJNbkxndmRxXzh1S1gzM3R3QUdoTm1LZk9xSkQwZzhiNUdOX3hnV0daNNIBwgFBVV95cUxOU09XZjA1Z2hXX2pnVy11MjFZQ09SYUdVaHVCWmtIaVJGRGk4WWZLVHdsRHE5RnQydjF2NFRXOVEtZlpLamt5OF9xLW9SM2Z1N1pBVW5WMUVybDNlb3VRalRhLWNEeGVUeHR2bVRfT0ZMMF9mcDY2bTJwOWtfRGMtcFlPQU9Yci1Xdnhhalpwa1FZa0tZWF9PQkNQaEhPRW9NYmxNYjBrdzJhOXNNaTliOGItSEo5d2NkNlpaZ0pYLVNjZw?oc=5",
+   "quando": 1796141729,
+   "titulo": "Petrobras vai rever plano de investimentos de US$ 122 bilhões seis meses após anúncio"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "Juruá Online",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdTRDN1ZDT1JvVFNBYnBRZkViSkNEbk05TlBva2hab3ZDT21HcnlKN2pUbDB0VGx5TXl2YlJVd0V1ZlhfNC04OGxiQVV4UW14bi1GRk5EcWg2VW82UVdIYUxyQzlHVFZvYUR6X2Z0aXRfbUZvZFNUQTRhSmozQUZ5bS1wQk1oZ3gta2FkNHI3clJUcEpaelIxWVJYbUdaMllqSVlvNUdXaHJ0a2xVc2cwNkZIZkdFbmxuZmVkUVFpQQ?oc=5",
+   "quando": 1796139829,
+   "titulo": "Petrobras aumenta preço do querosene de aviação e combustível acumula alta de 20% em três meses"
+  },
+  {
+   "etiquetas": [
+    "Etanol",
+    "Refinarias"
+   ],
+   "fonte": "Agronews",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IRU5ScF9WSzhZSEZ4UlNuUWhtVm1iVk11VFJ6Z0JzMWsxRjRXMEFqUm1IY0dCNk10T2FTZU9uV04zOGVKME5nVDlXTVA4OFhhN0NiT0E3aDhzU0tFNlJacFRvQUxxTEF5c0t2MXlWZVRsdk5xVHZJZG1odw?oc=5",
+   "quando": 1796137214,
+   "titulo": "Etanol importado deve ganhar competitividade a partir de dezembro"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Portal do Agronegócio",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPS3U0cU1jTk9TNEF4UVY3NThHTEg3UHdTVmgtYnBzQlQ2UExObjVwMXIyWFRaNWwxSTBoTW8zdkp2d3dBZWVhV0lMZVIxcVZyQmxqR1dvT1BPajlsb1hfOTlrQ21LcHFnRXR2bGZIUy0zZFhSWUhjVmEwWllQYmxGWURiM0dqWHhVd0FJbkJUcnBWWG44bXZyY29pRllUS3V5ekEzUEc3ZTl3VUdNOFhUSlhLSEt1VVFzdVFXVXpmR3N0bmxhbnRuSy1ZTnZvSVc5bGtrUU9WVlVhY1pYSVRueXhVbU8wRmxTS1BjQjR0YzlvNlFMYXBR?oc=5",
+   "quando": 1796136600,
+   "titulo": "Etanol sobe até 9,53% em novembro e chuvas sustentam preço do açúcar em São Paulo"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMTlka1o2ZGRrMHNpODhFMEFlaFNJUTcxZG1pQUpyeHpUd05qbHJXcGRWVEpFcjVzaTBMM3liUG54Z1FyWG80X1FDalJ2aERqTnk2SDBrdklIRWpDaVdURHhIb3EyeGNFOGxicE9TWlU4V2x2OHg1Y1VFeV9tcUFrVmZKS1N5eVlxX3plOHVTRGkwRUhRMmlGN1R2NlcyNktEbXdLTU01ck1qZHA4Z3VQUVI0aW02TW5kLWhDcWNwSDJjMVdCbjAwNC1OQ2VKZw?oc=5",
+   "quando": 1796136120,
+   "titulo": "Petrobras sobe só 0,8% o querosene de aviação em dezembro; entenda a fórmula que segura o preço"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdzdYREVuU284NnlpVFpQLTVXWWpfcjVtODFDOXpKb0lmSDVNdmUwb3JTYmowNGh5cWRNTVFVdUU0UjJZUF8yUmxtb2Z5N1VQU3dqMFpEMXk2RmFqWHptX2cyR09tOUxLMDVySk5yVGplN09tNWhSTkEzMmpvNzlMVzVQZ3R4dXR4ZFB3VjBONjZFX0hkQUUtUmtHamloOFRsdGZQckxvM2lWa0ZvT0ZHMnpsdFVOWDdZUHh2cjNKVQ?oc=5",
+   "quando": 1796134200,
+   "titulo": "Chuva forte atrapalha colheita de cana e faz preço do etanol subir quase 10%"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Brasil Fora da Caverna",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWZpVmlmVl9zQmp1MEdkcEVpVFp4QndjSUJ1Sm9EQklDaWZDQmVYZUc0SUZZSENVcmIwMTd3Tks3emxqUEFWdkkxS3VDd1c3REJIZTJCdzRmZ0FtNXE4dWdwcFpmT2hQNEpLa0RiQzhBVFBSUFhBY0ZqRFg4eGZyazYtUlc?oc=5",
+   "quando": 1796133625,
+   "titulo": "Aumento do ICMS sobre combustíveis em 2027 pode encarecer alimentos e pesar no bolso dos mais pobres"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Canal Rural",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORm9vUjQzc3UwMWlyalVudGE3aElzREF5UWlKRUxQZ3JVejlsR3hUUFdRdVlQVld3QjNqbFdCc3pndTZhckdzaVRZblpBa3lwWEdqUm9UUjd4N0VUTWpway1YdFY1U01WQzNoRVFlbk4tWHBmRi1DdjJqVlFLdGJBWG1EWkZ6cThnaWcySnhRSjJzSS1nbHVWRnN5V0dlY3hZRDBGa0lSUUo2VTE4ekZkelRZeHRnbFFv?oc=5",
+   "quando": 1796133547,
+   "titulo": "Etanol sobe em 19 estados e perde competitividade ante a gasolina em novembro"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "agência eixos",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV0RFYUFCMXI1S1ZjeXdiN0Rad0FaWm9Ha0I5MmRaMkVVZDFTeTYxLXhKbW1xb0JUYnY5OGhJSk5JbTZtRDBRN0RHVXhvakN1MFljajVjS2V4Ni1nYkpMbV9iTFFjQ0hheExUQ3BlalBDQ0toOGltOFpNckNtSENRbm9YdVlDMVRfX0JYY0VZMVE4Y2ZibWdzblltWDZlNGJBV3NMS0kxUUU0Zmt3azU2SldtQk5KRHRwS3RjYzZpVU9jTFA1YXJwTkhNdi1ULW04OV9HcXVYdw?oc=5",
+   "quando": 1796133180,
+   "titulo": "Novembro traz alívio na gasolina e no diesel, mas etanol dispara em São Paulo, mostra pesquisa"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "MegaWhat",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbzVoc2hZbERFZHl3RXdYOVVwQ2NKUm1yU1QzZGd5TURoaG5sZnktcGVlb0J2U1hPZzlpV185MHVxNGZxWWUwWEEzVUNEU0JZMFRvdS00VmhKZmxRdGxyaVhQYUo1V0lFMnQ4Sllxa1pIRHdSZHhvZDhTVVdXbDF1Qm5scTQ?oc=5",
+   "quando": 1796130586,
+   "titulo": "Petrobras aumenta preço do QAV em 0,8%"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Contadores.cnt.br",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcmtYUGZyLTlqeVpkSWRsdS1oaXZwVVRFWFZ5ZDFORnpvcGktZkNjNHM0bmJ3ZEVkb2x5aGlINjUwdWxBWktzNDlYaTBCQ3dfY1pqZWJjR29ub0l5Y3pLV1o2TDlIQVJaMUpHNGNyTDE5MERURWdHZHhtU0JCUGFhelNuTE0xd29SeXJWRk9MWGZOc0RRTVYzSHZvbjRzOG5meXNMX1FTeFYzeTBJdHBfbDFaTXlNUzJSM3NtUHZZeXI1YUJzYml4NEo3UFlDbmltLWJNN2djdGxiR3hIR1hBSF9BckNmc1BfU3VN?oc=5",
+   "quando": 1796128920,
+   "titulo": "Confaz altera lista de empresas de telecomunicações em regime especial de ICMS para janeiro"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Agrolink",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUk9SS0ptOFVWLTFUMXM1azZZN0xHZm9XbVJlcl93OVJvb2FFaWtXNHoyMkI0U0E2djA4dW1zVWlwdF9BanRiMnctY08zT0pHeUVwVWlkVE56cXQ5YlBZcm96YjJYSVJKZGVpTDNpdGg0VE5mSjg0X1pBV0NXVjBGQUxaSy1MeXRiOHhkeDExSWU1ankycDNUZjhlQzYwM0daUW9sd1ZweFg2NHM1Y181UXliM0pKMHR1Tk96MklJQTl6OW50WjBSeHEzMEI?oc=5",
+   "quando": 1796128860,
+   "titulo": "ETANOL: preços de anidro e hidratado avançam em novembro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTmxCQTNVQ3hlYWRoQ3ZvQTBrakNSVTN3YnFqWmFMUlhEeEZvRk9hV0d5QVhRV3d6bGZkYVZyR29oQjJuY1RFcXVnWnVTSVAtX1ZpT0h0Wk5iSVE0UnhxVTIybnVBd3IxWnlaS1ZWUFRWUURKRmoxbGhSQWhrTnMxMGZTekp4d3l0MlZnM0hPSnpYd0V4NlUwVVhWWkdQbWt6UlpwY2ViRXdLcEtJZllWWG5icUl2QdIBuwFBVV95cUxOcnhHbHBLUFVaNmFpN1BhTWVRbUVsdklXSS1BS0liQW5ndGRkWkl2LTlDRldVUDRqeG5scHdiWFF4c1FwOWljSGZTVWxJSGVNOEZURE85SnhIU2lRR3FHWHY0bWdEbGZ2ZWhoOXVyMV9TQk81VG5SRFlzMmxkeVp2cm4xTlNFbTNzSm9Eam5qbTJ4US1ham9kV1cyY0xNZE9IMktpZkZZMXpCZE5NRUJHeXdrRGl5dHQwSndr?oc=5",
+   "quando": 1796124792,
+   "titulo": "Mercado de petróleo corre risco de um “grande excedente” em 2027, alerta Rystad"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Mais Goiás",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcjQyQkFnVGowa0ttZEM5cDhWZkdwU2UyVnVJeGZsTk9Tekt6UU9KUHR5QXIxbWM3LUVvbmtXTUgzSnYzdWhlSFRObnFfUjMxQWpVSDJGb3ZudmF2aHA5QUpqVy1waEE2U2tpUmNFZnZvRG9fc1lwSzlHeDgxXzRyTXZ6TUdDMFV3UDVSaWw1eHNpQVJWaFN4QXp1d3UyREhqQmlHYkxVWWw?oc=5",
+   "quando": 1796122906,
+   "titulo": "Potência na produção de etanol, Goiás tem a segunda gasolina mais cara do Brasil"
+  },
+  {
+   "etiquetas": [
+    "Etanol",
+    "Refinarias"
+   ],
+   "fonte": "Visão Agro",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM2laX3F1ZmVENlkwbE9kNE5vWlJ2X0FzZXh1M0ROOWwtd3RJVFpCVlNfZkVLbDVUQzVDMnhwVlNnRkpaU3J0R1VuN0dneWNEUG9tZEFMQ0xEdmFNb2FsbWxVeVRIM19oeHhQSTJIeUNuT0MyOFhNX2ZaTm12TXd3aFR1bUdBeUJlX21pVkk4ZEZBejZNcmhlSV9BWUl3ODF1WVdJ?oc=5",
+   "quando": 1796122548,
+   "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX"
   },
   {
    "etiquetas": [
@@ -16,258 +273,8 @@
    ],
    "fonte": "Jornal Económico",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnl4RWxnX2stY0ktNmxLQ2R4UU5abEpJcUlDaVhva3Y2ZERiR0p3MzRqNzUxSHZnSTdROFpoUlJKOEdmeVVYVVlUajJneG1rc05WVTEyOGE1Rm1TTEU1X1pURnEwZHowNTVSU1IzLWl2WGxpSWpYTFRCUVlEaGlwMmlscmdlVEdFQllCaUVmU0NaYzJuYklBQzJiaDlBeUdWYVhOZkxnUnRCUDNzbkZVZlhBWQ?oc=5",
-   "quando": 1796086800,
+   "quando": 1796119200,
    "titulo": "Cotação do Brent para entrega em janeiro sobe 0,23% mas recua 13,22% no mês"
-  },
-  {
-   "etiquetas": [
-    "Etanol",
-    "Refinarias"
-   ],
-   "fonte": "folhaestado.com.br",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUE11VUN0ckRsR2djRi1VVkZrc2hfX0ZhTlRtVmp0VFNmU2lzM3gxS0pUZjRDT0ZSVE8zUUFMSFBXaHRreFBRSEx0c1ZGQjUxZ18ycjBHQ2FlMmJlR1diU2pKSmRsVkxkcXNtempMRTFyZFRaOU44T3dDM0FPWld3MGFzb3BJU0FPSEwxLUpRWVdySWF3S05yWmZEU3MyTUg2YUowdHdPSzkwX2JYZmZXMTFLSHBPZ2ZmRmJGLXhVT0I1ZEQx?oc=5",
-   "quando": 1796083500,
-   "titulo": "Etanol hidratado recua a R$ 2,97 por litro em SP, enquanto anidro sobe e abre espaço para importações"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Itamaraju Notícias",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT2RTRHJfVXNQRFdpbE5kelVmMUlUV0ZtdWxLVVltUUtlT1FjVzF0Y2VIVU5VTmdpY1pfdTRKN0dDR1ZaejNjX3YteWZPc1lPNXZ1bkFTcno2S3RSSHNmajY1cTVEZV9YSXlqaEl4bW12SmwwMDhqcG1IakdxZzhOWGwyRi1pY2Q5REZPSXdscUQzLWo0ME5CcUZGTjZmaFpPeUZOQ3d0eVk0THBYLUhMUUhKbUdnVlUtenpHb0M3cnk4dWNSeVE?oc=5",
-   "quando": 1796075407,
-   "titulo": "PETR4 cai após JPMorgan rebaixar avaliação da Petrobras"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUgwRDRaVml6Rko1TUgxamhsZXV0ZmU1OHhJYW9QWjRXS0NXdE5FdU1uYzlfRWZIQ3dnUDVHaXVLSE82YXdwSUVyaXNwUkVZVU4xV1cyZmUwT0pSMzFxTFIxVV9tVWk2eEFsd3hzOU5zbGZjeVBHWjhpN2FtNjlJX2JmTlItM1lVdHBhUlJSRVBEcTVIWFVfTnJyeEFLdWx0RUZ4MTlGX3ZveS1MbWpCMTh3cWVyOHpwb3JEeEdpVVQ2XzNUOHlNdmt1RjVKYnE5UUxqbk1wMXpYdXJ5NGdz0gHkAUFVX3lxTE9tQ19PdTJ5ekZKcHVEbWMxZkQ5cjE2ZTZIWENpcnh5NFRUMjNmUVNnSFNTTEhzVmJVazhzOGNfMWJSOHpGLTRSTEZibDJqalBVaDdraFZwOXJFOFNxX2hxTG1EZmpXS1pwWWstZGRfa2pENmlYQmM3OUFZSTdrY2FfZ0l5VEZuVnVJcVFjNGFlYjk5bkxnclgyZ1BwNnRMRlNWQkFFeC03TlpOMkdyV2RuRGROaVRNZXJ1WHMtSXFjTF9yUFVScmlYb0lsYXdaaDJkS0ltSExveE1CY3dTa0o2S19JaQ?oc=5",
-   "quando": 1796075402,
-   "titulo": "PETR4: JPMorgan coroa visão mais negativa com rebaixamento e ações da Petrobras caem"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTXh4ZFBQY2paWUZHeUltSEdKeE9ZQ25wRGRGQlZKNS1aZGIxRElMTWY2cC1PaHM4eGEtVE0zWXpRSnVVcS1rQkFSdEQyOTR4LWxpMzFOb0JnNUxPZnBac0dIUWxRdzlTWm9TbDVXNmFzRzNvMHJxaXN0aGg3OGRacFlpTGIwTVZ2QU14bzR3X0xhT2RnWEU3cm1tdHFiNmlqZzlVX0tRdUxjUHJDa3Y3ZF9velVpNC1pZXFIZQ?oc=5",
-   "quando": 1796075227,
-   "titulo": "Petróleo cai 20% em novembro; veja como PETR4, PRIO3 e BRAV3 podem reagir na Bolsa"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEFEVWNmZHhQZmdrNnhjZDFadjdOY3dYYWZUOXJOamN4aTg3RUR3ZUROVjlfNGJJbjdFR2NRaHltZmZ6MG9fWFFSMGVQT0lCNjUyWG92N2Zvd2pWMXFyRnpkZGZoODRmLXA4WS1KYlJJWFAzWGF2dmMydGxHSUNfdGUtRXZFcU8xcjhXTNIBkgFBVV95cUxOOThIamdJOVR3MW4taDNvYmNYT0pNS2U2X3lqdDJ2QTFCRVl5b3p3MWNNVERUSHY1TnRyaG52SEZhdlhNXzZ3Q2l0U1hJbTBPck5LNXJaQjZkQldPM3JMVHFuRUw2WnlLZUpDdXFGR0NNOVgwUERLenE0WTJydXNxbXBaWkEyRnYzNV9ycEtZYjNiZw?oc=5",
-   "quando": 1796072865,
-   "titulo": "Petróleo fecha em queda após sessão volátil e encerra novembro com perdas de 20%"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ0x1Y1BoNGl2RnpuT1hRaFF5YkR6TXdTVUp1a0x3aklDX3JmRWt6MnhYbGVYVk9SZjRZR2s5SFhYaEJDZmRuRWVycDlvS2VCQVFpM0tjaWF6a2g4b2NFcmtoWXZXSm1JNFhMbThaQndONXNkV3QtVGN4S1JKQlFoMm1aRUUxcERaLUxlVTYzSjNWY3BiNFE2N0d5UE5mYTQ?oc=5",
-   "quando": 1796072040,
-   "titulo": "Petróleo recua e acumula perdas de quase 20% em novembro"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRDBJdXYzaWRaNlFwOHJ6Zlp0cXNkaHFlUFYxZm5uNkVhc3Y2QThuTk42S1NkN3RPYTVpTks0ZW1tWEFTN2tqaFFUQ3VRdHJjb0ZkcXZKQVFsa3lMSnhwR2taM3NrcTZPS3lCVXFYQ3FVa0d1VWpmeUIwblNhbmlOYmIzWHdzcGxrQmxOVzhqc05KZ2pKVkVNSXZIY204LWVYNkxwSzhzWjhNVm95V3otcEtBamRZS0EwRWw1ZW04RmlBUHVfQkxKenFB?oc=5",
-   "quando": 1796071560,
-   "titulo": "Fundo de petróleo Brent dos EUA divulga relatório mensal de outubro de 2026"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnU2MFB0b3VyRXlmaGhWNFh3ZmJYVEV3bWYwb0o4S2c1UzZKTUt3T0dxcWRFSEN5VmIwX0QwM1dhb0hXdFFGZzZMcC05bWRkX05vcElZaEhHNk1OSmFHSDhydXVwNHEzT0o2WVpOZi1Ob1NYWlQyYjRtSFF5SzAtT05OcGp5NnZsa0tkS3k3S2Y2eGZrQ00zQ1dPczVCZUJLdWdrdDd5NURhakJkUjhYWERwbFFTME16YzZncXJoRzdwM0pfV082eGdCamVaZ0dub3dB?oc=5",
-   "quando": 1796069340,
-   "titulo": "Petróleo cai e registra primeira perda mensal desde junho devido às exportações do Oriente Médio"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Portal N10",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORG5YOEVtZHk0TUhUMG9DR2VvanJDck9nVExVbEtjWWVDZTVUaTF5OHJJdzd3UzhlT2QzV3VNeG9YZk1zQ0p3cWQ3N0hrM01ZWkJGRWxmeW1uMl9JLVZpSGloV1U5eEp0RnlibDNiRXg1clNta1VNRzRpczIxQjZJQk5Wc2RDcVp5UUxMUTRVQWJFeHlMTk1ESmJtQXptZXNtNHp0Z1F2YmZwRWpEREVkc3dtVDZHdVM0eFB0RHllVVpWNlcwaFdkTWQxOA?oc=5",
-   "quando": 1796067114,
-   "titulo": "Gasolina cai em Natal e capital passa a ter o terceiro menor preço do Brasil"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR3oxOTlUY2x2UGJnV0NjREJnd3dRdm9jVnJGY3gwRFpSaVdYVGlFNnh6NGhfRFRkSU0yOFEyY0VpZXdFTmdWcWhnaEFvRk5OQlNqN0RlSjl0WVdLWGlCNTZCNUJXSUlORDFKdmJfSlJnbGZLcTd5SnNYMWtZUDR0U1ZMd2Q5b2RkZlFHZw?oc=5",
-   "quando": 1796065114,
-   "titulo": "Exportações ininterruptas do Oriente Médio podem reduzir o risco de uma grave escassez de oferta de petróleo Brent"
-  },
-  {
-   "etiquetas": [
-    "Etanol",
-    "Refinarias"
-   ],
-   "fonte": "NovaCana",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEFTZ1o4Rk5sZHBYYjZwZU04bXFaRnVMSGYtZWF1eFpETjVhaXduR2lHaWZ0b0dMUno1THNnaVoyVU01ZEN3Xzdsa09nX2ZFaF84NEEza2RmV0g4V0JLa3prWlVfSjFYSHFhVTYtaTJpUHF5VzlWUl81ZGVDQmV0SGQtbXc4VUx4OHZiTFl0QmNGTk5GSTd2NVpfVU9ySjEzRFZlVV9wYzdpbDFwVEE?oc=5",
-   "quando": 1796064314,
-   "titulo": "Brasil deve importar 704 milhões de litros de etanol nesta safra, diz StoneX"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0k5bzJxODFyQnN0S1BEU1ltMFp6d1lzeEx4VkR0bWU4dXpCcEFqaE55YXZrN0NuTkUzRW5ib05kLWhSdGU3UWlmR0pYSjFZQkVhOTdwYVd3aldGUEUtY3Z6aVBvM095a0lCUDFQdmtXckw5R0Y5TEV3Wnc2bWlsVDRFRkEzelU3S0J3NkJOaGprRkpBcnRuQlM2dndpemYzR3RCSWpIOWRwYjBjOWhPYjJNdG5EaVg3c2c?oc=5",
-   "quando": 1796063920,
-   "titulo": "JPMorgan rebaixa Petrobras e reduz preços-alvo após rever riscos dos investimentos"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWEZjVDRzQS1lTWg2OVNnLWVKUG9QaFhnLU45VGFjQzZ0Z1lnWXZXS3ZZcEUzNC1WRENoak51TmE1NUgxSHQ1VGtfdlppbUViNVhON21LUFVjdTZ2QTN1aHJDNlE5WlN1RE9fYmswd0NNa0IwZVlzZmd1OU56aUFrTzlWNlVYQ2VyM0hSa3pqcUd4NHU1eG5DS2haUjBLRERm?oc=5",
-   "quando": 1796063400,
-   "titulo": "JPMorgan rebaixa Petrobras para neutra após plano de US$ 122 bilhões"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "boca.com.br",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONVcwbkFPelVYXzA3ZFU3NzlsektGak1tQ2M2QzFZTlFhT0tPRV9ETjEwRlA1VHNkcDJMU1BxaFRIQWJLY3N3N1hTNVQ0QlRldnpuWnEzTFhCY2ZvT2xEdXc2MlItV2JnSHRGWHJKVGlIVDdfRkNxUWdXcUlNMlBkWGVuT0JVT3RYb3NMMUNpZlZnUmZrQzFBWUUtQWY4Zmpk?oc=5",
-   "quando": 1796061555,
-   "titulo": "CerradinhoBio anuncia investimento de R$ 1,2 bi em expansão de etanol"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Finance News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUx0NHVrY0RlS3l5SjdrYW5vZHY5MDkyMWFEejVLSFFHMEZqRjd4Q3RmempNa0o3Mms0c0JVbURLaGVsOGZvVVlRYXJRLXlQWk9IWVhDMGhwM1RaNlNCTkVZVG1XRlR4VXhlVFlPNVJXc3FIYlhxMFN1eldfRDV5NUxOemU3Rjk3LXRIdkpQbEtvRENtYjNMV2Vka2hrVlRGRTkxNXZzUnpCMTFqMVlXakxBcTB2N0Q4b1YxVHhRZnU?oc=5",
-   "quando": 1796060844,
-   "titulo": "Moody’s: novo plano de negócios da Petrobras aumenta o capex, um fator de crédito negativo"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Seu Dinheiro",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYUZTRDFhdGtOUFVIT2k3alRxcjFFY1RTOXdoclpzZ2FKX0lRYzZMYTM1a2pLTDRXaGRYcDBwdDhialhQbEFnMUlZWFZHQ0JOcDBPcElOVVViZmZxUExlMjc0Tm8tRk1uOHlkZW04U2lFWFdKb1FEXzI0a1A3ZFloeTNrTHBlZlpieXkwZTlRbXJ0Wno1dUpDMFF5dnFrTW5TVU5wd2RfMDF6dlpsTV9lcVU4ejlUNTNTQmpPa1E0UmZwTUxqbnc1WWoyMUVTY3pGemU5eVRjS1pxaHNYZVY4ZHVjck11WWJH?oc=5",
-   "quando": 1796058142,
-   "titulo": "Petrobras (PETR4) vai para o banco de reservas do JP Morgan e Moody's mostra cartão amarelo; ações caem forte"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Paraíba Business",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSzdkNVpFWHYtemNhLWprZGlVUllIRDcwM3YtbGI2Zm8wS2hKU0dVcTI4RTdMekxTSDBHYURnelhQT0VNMUV0YnlVT1lMSTBmVnU0NlBkNFdoLTBQeTlTNVpSd0NXYjMwZllfRmp1NkhkMUZlOVpuQjdOZ2pJWGVRdXhCUEdPcjA5LVF0Q29pNWZvV0t0TW9KRVNZa0JBMEtP?oc=5",
-   "quando": 1796058000,
-   "titulo": "João Pessoa tem a segunda gasolina mais barata entre as 27 capitais"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORlU0Q2FJN1ZyUGFxZGY0WlR4X1NlS25Sb1VGbUx3d2k2VDZLSWlxTjJydTk5MTlObXpsSzlzYlhYZDlvWWJMd0JUUkJhcFRQYTZoYkhScVIwdjB0SnFTWEFRM3M3M1BIYmRYLU03V2JReUF0ZkxjRjJDYlhlVE1WUjZsdXN0VWxfVzcyZjR6Y1B3RlVSNkpMelFSTnJ0bThGSFBLeUFjUF81cGZrZWNIYk1oSWdscWdaak1GMDBmc09kN2REcU9kWmN4WHMzQ2w3LUJVZg?oc=5",
-   "quando": 1796051325,
-   "titulo": "Petrobras (PETR3; PETR4) perde recomendação de compra do JPMorgan e banco corta preço-alvo em até 12%"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "melhorinvestimento.net",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLU9mYkdtWG1kSWY1UkNMTTZHRml4ZzNtYnpxbHYwbURMUXg5WV8wZG50OG9XZGY2SEFwSkJ3Ql9yWktkNnpZNnNaNjFyOFV1bDZucmNBbnVmbVFrTW82YUdkVUJTdjYtMjlkSTR2LTkwZ21seGJaZF9LVGI0T1k5WVpSQUwwXzhqZ0FNZ25YUTFZN2c?oc=5",
-   "quando": 1796049594,
-   "titulo": "JPMorgan rebaixa Petrobras e reduz preço-alvo de PETR3 e PETR4"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PZThZd0RHTDd1WktoZF9zQ1B6YnNzZTdtZTk2MlFKMG5LT2x6bkFGSlIxTjRRMnNKYTBCdkl1YzZERnRmcDJkN1ZxWVVBXzdUS25wTk1pRXZnUEtkejQ5dkk5Z2lhZUNUTWN2V005WkxXMUhOZHNvV25wendZcTg?oc=5",
-   "quando": 1796049581,
-   "titulo": "Preço do Brent a US$ 96,20: OPEP+ Adia Cotas de 2027 para Junho"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFB0LWRpT0lsZlVXY250NFVXcTV4NzNOMkVIQk50UmZSTlQ2ay1hSVlhd0o3eEVjc1RoaHh4T0szLXBuOHZVX2ZudU5zUExGUU9aNzZ4ekVSV2xWOFlqSGp2TWtJS1RwTUZLbFJfd1Z5OVNzTTlyQmJ3N3BWNU5yald2OXpzd1JxWTVNNU9IbDc4OWhqZEJENQ?oc=5",
-   "quando": 1796049097,
-   "titulo": "JPMorgan tira Petrobras da compra e reduz preço-alvo de PETR3 e PETR4"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "NovaCana",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ3h3VmE5SEJPeWhTQnF0M2c3V1ZXNzlzM3RxaHdUeFd4Y0VfalZVNlg4RVVkMmE0VjFhRFhqRkV4bExyWE03WXJQSjNrMURJQTg5TTZYUUxjZU9WQU95TEN4Slo2ejBmU0YzSmEzV21jMjF4X3ptb05IaTBqR1N4SkVjenJ4NG5YXzFmajhReGppX2p3Y1ZRWU9pZ2JSYnRXZzVERVM0Y3hjNGJy?oc=5",
-   "quando": 1796044143,
-   "titulo": "Preços nos postos: Relação entre etanol e gasolina sobe para 66,8% na semana"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "NovaCana",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZJLVJQbDY2aWFBZENyUXJocjlsWVBMbnl5Nk85MTIxc05XSlhCRDdUMnVhcFZlVjZ4TWo2LTVoY0JmX212TmxlWkZKbzVaOUdCbjM0OV95eV9oRjhCRTdiM1EzWDR6OTZkVkZyb29BR3JJclYtM21XUnF5U1g5TnBCbDJURmJ5c2JHQllJVTd1MmJtblhmUFA4Wi1ydnBSV1J3d3lkQmpZUm5YVjNR?oc=5",
-   "quando": 1796042459,
-   "titulo": "Entidades defendem renovação do E32 e Santander aponta sobreoferta no etanol"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPVnV6VS1oVWJzU2x6cFlpZG90dzFfQ203T0xFSjkwUGRnRjRpQ184XzZTbE5ZbTNpNTBMYjMycENlbGIzOUFvQlFFcE1BOUFnX3ljbE9kUUpzNDRrMDg3SWhLY0tzWHd4dDVyMEN0OVZRUTlTU3R2b0UxSE1ZWURqMzlOUFFvc2JwODAxZjlvVHZFdWtYUm5yX2t3eXJHYmo5U1hVUk0wZXlUZGdxWnNubldYd2pYM2lhU1R2VGc2LUxKOXA1WjY1aDFzZWltcm5zYU9pV3BsT2duTXpkUk1ZTlJKVFRqOVJ4ZFpFdmRoM0xIeWluMDNjTzJvbjh0MUJIXzlRdWlDWFg?oc=5",
-   "quando": 1796042400,
-   "titulo": "COTEPE/ICMS altera padrão de sistematização de atos do Confaz e define anotação para normas revogadas sem efeitos"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0UEg1UkRncWplS3FiY1N3aWtyTmhUQmVkOVhsUXJ0eEdma1FUeWhKN0ZLaWFqX0hnSlFYV2padVVrWEdaWFZjWDdVZTVON3lMRUR5eUZOOGI5NUU4X3BfVTBPRzUxdw?oc=5",
-   "quando": 1796041535,
-   "titulo": "Preço do petróleo hoje: Brent sobe após OPEC+ adiar decisão sobre produção de 2027"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "NovaCana",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkpOWVFEZHJ0ZnZ6bDd6bGxRcTRQR1d1ZlNrbXRheExBTnVfM09Fb1dKT0NWYjlya3hqaHhMTDNqNHVzbm56YVVjdjVxWmRleVN5TncyVzI2WmZIMGhfSkZvSUc0eHB4dzRkRnBsRVVCaXpYdDlLLXRmMWFPMWN0RWp6S2I2SzlzdDBUcUJQUllVVEhTb3FtMWc1VWtMZHBTS3g1YmNxYy1KOW5zQmxaaGtGNVFRNjRJLXc?oc=5",
-   "quando": 1796038711,
-   "titulo": "Itaú BBA reduz moagem de cana no Centro-Sul e vê menor estoque de etanol em dez anos"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Imprensa 24h",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWczAzYWxuRFBZeXhIREVXUGpEZnU2U3V1elI2Tl9MZUZnX2dvNVNoSldZQ1h5dHB6UGNUNDh0emo2bGhPclFRbnliTkgzS0szUk5LRDBSTUhuZkh6ODRfc1luUmpWWmhycmowdHpqTC16Tm9IMGc?oc=5",
-   "quando": 1796037986,
-   "titulo": "JPMorgan rebaixa recomendação da Petrobras para neutra e reduz preços-alvo"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "SpaceMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjVMZ0szSkwtVmZRejctUEJ3S3NudDZnX080d0ctX3Vzb2lxZHNFdmxCb3NtVUo0QndVUXAwYmE2UktaZ0tDUEs5YzNUMDAxbXBHc2tZaTdsNGh0UE5lMUlsbHROMXVIb3B4UGZsQk95R3ViekZCVUdpYndidHpJM1RzdHBlVEpHU18xZWtQMGFsQ00?oc=5",
-   "quando": 1796037577,
-   "titulo": "JPMorgan corta Petrobras para neutra e reduz alvos"
   }
  ]
 }
