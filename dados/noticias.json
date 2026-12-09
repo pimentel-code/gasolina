@@ -1,72 +1,252 @@
 {
- "em": "2026-12-08T21:26-03:00",
+ "em": "2026-12-09T20:40-03:00",
  "itens": [
-  {
-   "etiquetas": [
-    "Petróleo",
-    "Refinarias"
-   ],
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRS1icmdhOHpNMGRsMWY3Nl84aHpQM0FqTG0zLW5ubFBfSWpqZ09GX0JQeGd1NDFKNzQxTjdndkh5dHg3Ny1XcmZYWXNmUk96dk5uREdKVFdpcWZZSFI3WmhmV18zWjhCZ19xVzBzZkp3azlTdDYxMnZyUTd1UFI2dVFjRGlWWERTV2Y1YmYxR01TSHc?oc=5",
-   "quando": 1796766000,
-   "titulo": "Petróleo fecha em alta com tensão no Oriente Médio e importações da China em recuperação"
-  },
-  {
-   "etiquetas": [
-    "Petróleo",
-    "Refinarias"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQW10WmN5dVlVMFJtdnVfYy1pRU85MHg2N0JPb3RSYjF3dTFRRWxsUVRhcnhPZ3BldHJUTnJmWjhoOUFmSTkzdFpoMHdQTmRZWi13dFlERWZUZi1TOUpGYnRtUkZHckJLUEE4bUxDVm1pTGNZZjdMU0tTYlhpRWFKWFo5T3ZFN0V1cExsUzVBV19ZTlVlNWR0X21hVm1MYXMtT3JvMUlWUTctWGU4Skw2eTU3N1Q1UW1IRF9zbWp4M1otV2VFN2p5VWhQOFRndEJWclZ0Y0lXbw?oc=5",
-   "quando": 1796764500,
-   "titulo": "Petróleo fecha em alta com agravamento das tensões no Oriente Médio e recuperação das importações chinesas"
-  },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "BOL",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX2Ryel9XU0Mza1NLOGM3NEV6ampvWnA3Z0tEd01ralVacndFZnhuNkpkTFB3UTEycHZQX0FDSkVQSmR6ZUxrWmZQNzhIazdXZ2pOUkdvVzc0RzQ3ZXRMTkJEMDNFZHcteTB5SzZTNmdZN253NnI2dm1IdnhIckNmT2I0RXLSAYoBQVVfeXFMT2VQdjdpblQwU3Y5bXp6WXp3ZDI3UG5OQXpQRjVNcmhqRUN2SWhWZS1PRjNWUS1hXzBaNlNJUXJGMnBfX2hhZlNwejFBNDc4LVRtZldnckp4UmtHY0hKU1YyXy1TbnN2QjQ4Tm02dmRXUEV2YnV5aGVjMkhMajdjUURFd1ZPdmZydzdR?oc=5",
-   "quando": 1796764104,
-   "titulo": "Petróleo fecha em leve alta"
-  },
-  {
-   "etiquetas": [
-    "Petróleo",
-    "Refinarias"
-   ],
-   "fonte": "Jornal do Comércio",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQckROc3ViMFhCUVBIWXNjM0FwTzVISEN5TkZFaF8zOG5CcUtyWTUzUHlwbS0xTUxDcktwWWVDaEhvUWt0VWtUcmZmZU9DWmhDSF95ckRpa2hCWElxcEpOakthN1NJd2h1cHRKMDdmSVpORm55emRrT202MG9MS212QVE2NnM4TDVocHpObE12dl9jUkJGOWF5M3BOVE51ZlNZRFBvdE1fVnc5SlFyVUxENmRSQWVMQkpzVnFHaERfY2l0cFB3V0w5MHpxU2pQN3ZkWU94M0hBMEVjcS01SGJTc3F2R0YwY2U3?oc=5",
-   "quando": 1796763248,
-   "titulo": "Petróleo fecha em alta com tensões no Oriente Médio e recuperação das importações chinesas"
-  },
-  {
-   "etiquetas": [
-    "Petróleo",
-    "Refinarias"
-   ],
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWjFUZ0JZSmw4SzhCZktoYUk5ejJ2Nms5VktJa0FZX0JQWHdBYzljd1BPaTN5SlNUbEs2ZFRjeGF6RC1ZRTh2TEpUVnctbXlUUFppU0E0VzYxRC1TYVNxLWJSOC1zeVRaNWo0c2xRMnA4UTlESXZIa3ZYU055ODQzaFJJVlQtaC1UVTNqadIBkgFBVV95cUxOQ1Qyd18zZHZJMS1CZ0F0N3gxalVXTGlEckhybWVXemRfa21Wc2pzdnJqX0ZieHJYeWRPSUJLN3NUeXRrTzdoVThXc2FBMkdrakRXa0VNZm5vWk8wLVZnRmo1S0FPdnBSTGJTZmo3UXpaYnlYc2cxZDNMak9qN25NNnN1dVh6d2R4UjkxMlMwZENMdw?oc=5",
-   "quando": 1796762660,
-   "titulo": "Petróleo sobe com tensões no Oriente Médio e recuperação das importações chinesas"
+   "fonte": "pressnet.pt",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZW9PYWM4TTZYY05iLWQ5R090VU81ZnN6cTh4ekJlcmlPYy1LdHU3cVVTREswQ1dNOXRPQ0FWZTNJVU1CRVctcUJoQ2VXWlhnVkpLdUlvVzBnYWtrazh5dURUY2RvNHNydHhmOFZpNTRCOTdBcmpNSzdhVVZlUk5Lb0I0eV9QMGVlWkkwZXZtOFZlZThOSGROa0R5Wkk1dw?oc=5",
+   "quando": 1796858718,
+   "titulo": "Brent cai 1,18% para 89,68 dólares no dia em que a Fed sobe os juros"
   },
   {
    "etiquetas": [
     "Impostos"
    ],
-   "fonte": "Alerj",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xbWF1cUoxcXl6U3BfUnhYVTBsM3BpSFI4T0pXUDMwbDNvVTF2cHUyWUwtZzFnRzQ3elFQU3o3ekpZZzJHVWowNVlDcHJ0QmE5RmpkaFl4aTdsbXZvZXJCVg?oc=5",
-   "quando": 1796761920,
-   "titulo": "ALERJ APROVA MUDANÇAS NO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA DO ICMS"
+   "fonte": "Blog do BG",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjl0aVFOUzIzQUtELVZiX1k4ZmdhNXZsVGtIZFZPbmhBLXl3T3hmMU1DS01fSWhySUZ5R21aemdqMVBRU29KLW5vUWl6WUZzT2lyOXhvVHM1ek5yNUxoQjdSSmFxS2Z3b1cwby1ncTkxODdIWTVNV1Z4YnczLWk0OWhYNVRycWdpaTdLd05yaVJVQ29yd1pHT0J1eFhYVENJNkZ6Ui1iYzZTM010MGJDckwxOEttQmY2TURwMTVtWQ?oc=5",
+   "quando": 1796855375,
+   "titulo": "Governo Lula vai prorrogar desoneração de impostos federais sobre a gasolina até o fim do ano"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Notícias ao Minuto",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUzZlRXM3MnZlYTVlZ1NIYm5SU3o0cXdZSW5mU1prNDBGVzBGYVVKZWVLcF8yYWdiTTZjVXZQTWNpM2ItSDg4SjFpd3JzOTQ1bVQ4UEhFamhoT1pjQThiZUx5eklvRGlia1J0a1V4UFQzVWFYVzZlcnRMSWZqTXRsalJxTjRzQ1B5d0gxRUtUWkowSkJLZFliVFFzaThna3BXZmxNVWpZdmQ3WGhJeGNNQk1TZW1lUVNvQi1EZEZR?oc=5",
+   "quando": 1796853540,
+   "titulo": "Cotação do Brent para entrega em fevereiro baixa 1,18% pra 89,68 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "CNN Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUVhxT014NC1mUWo2dlRXaDZpZmphSHZoZjgyZ01aQ1Z3Zld4YTZxaHhoS1A0T2k5WFp3NWFtbl9vUlVBTkFuUU5HRzNUSTF1NkQ0R3o1Z2J4TlFlNG43cm9kWndsdDc3S1Jic3NiTUdvb28xTWs4WEszc1dUX3JZUzBUTjhmWUtZUXZEb3lNTjc1NHV0c0duM2VkUWtZeWFxRUNpeHdGVzVLVlFLTDJUbVhuZFBiSl9PYkdVYWhzbGM5eGF4bFhtUFJ5SHBKLV9xZm8zU2h1WHQ?oc=5",
+   "quando": 1796848948,
+   "titulo": "Petróleo cai com atenção à oferta no Oriente Médio e estoques dos EUA"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Jornal do Comércio",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWTZFNnlwRjVFc3JzNjRMWWwzZmdDLS0xcko2Zm9yZk4yS3NlTldZM3ZULVo4YnJNa24wN0pJYVBuSnRyUUNUT1c5QWtuZDFJVURONXZFTVQ2am9zV08wR0RzTGxfbU1PUExnTzFDWTc5a3pHRlFJU2MydGJZQkh5R2NiTE01UU1VNkducUxMcmpPYmtRMHM1SUFZenQtTGJ2VDFTVlozcE5vSFRuQ2Y0WE1wcWg0Y1RPc0NMRjgxNDlCTlU5R1NpWVF5eXVPN1FodWhqLURVa2lUVV9Fd1RCOHM5WU94UQ?oc=5",
+   "quando": 1796848122,
+   "titulo": "Petróleo fecha em queda, monitorando sinais de oferta no Oriente Médio e estoques nos EUA"
+  },
+  {
+   "etiquetas": [],
+   "fonte": "ND Mais",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tV1RmbGdmLXNxUE85Vl82MjhsTUhEajRwdExMbEI1bGtCODFOYVl5bnp0QTZETXlZX3VmZkh5Zk1pRUdFRmJhODQ2bExVSEgtUGpYQ3hwb18zMzE1ejRiU2FsWmk?oc=5",
+   "quando": 1796842123,
+   "titulo": "Entenda como funciona a composição do preço dos combustíveis"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPaDlBMk1xVEpxa0gzWldzR2xYUFRoYUhhS1lXc2Y3VTBhR2pXZk1UR2JOTUJPNUFCYVZLTEhZc0VUQnNZMFNJTmUzY1VjeXU1clZUVzdoNmZCMkcwRzEzSEc2VE4tWVc4RGJWc3FJVlh0VVotLTI3R1V4S0FnaDhPSWNTNmFiYllhdzRnUWxJTnozNHhsUHpNUk1adnp0ek9NY1Z3TWZmdzhaTWM?oc=5",
+   "quando": 1796841014,
+   "titulo": "Brent Crude a US$ 91: Ataque com Drone vs 2,4M Barris nos EUA"
+  },
+  {
+   "etiquetas": [],
+   "fonte": "BM&C",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYU8xbUZId1F1X2tfM0JUVUlZRTVrUmdEYWo5U2o4TzFNbEZBMHotTzBmeFVpUE4xMTVYMDR3UnVXVGlvUy1YVktTSFFiVVFHNUFlbVdRekFHckZqS1BUemNGR2dCVmFTUzE4NGhERWRreGd4WkgxNmJuYjMtZG5qS3JqdWRRRzZIUVZVU1M0emxHdnZ4?oc=5",
+   "quando": 1796838259,
+   "titulo": "Governo prorrogará subsídio à gasolina até 31 de dezembro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaHFCZzhGQmtYWHUyUDNlUHV2akZCRXBXYjR0R04xRENEMEtMdG9feVZ6R3pSdjdUSHRYajlUbk1acTlVOHN0RXpQbUx6V0xldXpfM2ZoU0htYWFBc3VUQXRON2pqTmRNdFZwbGcxR3VKXzJmMFdNMENMcThCQXhlOVh1RkJlRE5lNGFYaFNyX3lvS1E?oc=5",
+   "quando": 1796837256,
+   "titulo": "Sanções e ataques com drones podem ampliar os riscos de exportação do petróleo Brent"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "UOL Economia",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQVI4aUE5Z0ZHSGFwT3N2LS1sYWgxNHhKdERaQklpM0ZHczVHcC0yUk8xQzA0ZC05RXJzdTVRclpmQldXTVMxRzNGRzVSejhwcVg0Rm5VM1l4R21vb0dmakNGNmRqeEF2NWd5dEo4cDBLM0JTMlp2MnJISXV5bTM5ektEZy04V1czODM4VzBDWkgzWk5JeTdndjlobkhTSEhZU3dzRHpBQVU0SV9Oc1dGOTFiNGRnZ1ZnMTNrTDBHaGNVS1RqaWgyYUJtTjc?oc=5",
+   "quando": 1796836527,
+   "titulo": "Jéssica Sant'Ana: Governo vai prorrogar desoneração da gasolina até 31 de dezembro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT1E2ZTNRWmxhVURudjZLR3VuN1hFTUxoYm5VMDhLbVpGUjdkT1hVeWdIUWdJSzVGT3V6UWZBYTJ5VFUtS1l0TlBwTmI5S252bUZuYnJ2Qm5ySDJmbEpTRlhZb25ETTlfSUJMN1cxV0hMdzh5ejJnS2RnS29IakJUMDNHTk1odE1lcFJkT21nYkVQbURqSkJGTWYtV01JSzBHOTVkZnBsNUFKbER3TGM0dmNXeUw?oc=5",
+   "quando": 1796834820,
+   "titulo": "Petróleo fecha com queda de US$1 após forte aumento nos estoques dos EUA"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZjBkZzlPdVNHVHVibThrYVl4ZXZuZ0JvX0EtZEdvN2NSV3VfblVCWHdIcmhKMF9zSWk5bmtTb0Z1cm14T2RMTDQzcy1MYUJqZHhYREYyQ1N2cVJZTEcyS0lhQU9KM1EtSW9uVjBpbGMwRktmZ0x1U0MxdlZCSDh4TDZCQWhDNklYRHZyZ1lMOE9fbUp5RGJmd010ZDNKRkpDemZheWI4cDUwdDFOdjd3?oc=5",
+   "quando": 1796827680,
+   "titulo": "Petrobras abre Boulevard de Natal gratuito no Theatro Municipal do RJ"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmVFSnZjbW9yZllhdzZTclp6ZFgxS1MwaW11MHg2aHFSU1pla2k3QmpsWGxseFhBVUZRTkZ0MFlPTFpuOEs0X3hjeDJZY3k3eFJMZEdvaUxFVTRzYmFsUkN2VGRZY3J6U0hmdWxvcnBNWkNUQzNBLTkwRmI2TTdka2ZZcEdSbFBQZnBzRGl2UFZ4eHRndFNveHNBSS1IX0xYUS1ieVdzbVdZQk1CLXRleTBqOA?oc=5",
+   "quando": 1796822682,
+   "titulo": "Desoneração da gasolina vence hoje sem decisão do governo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Boca do Povo News",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PNHQ3OHFabDQ4azB1WXNlRGFoUUdjSk9zOUZRbWtqYzE5WDNaTkdkMzdPVGUzUGV5alF1bzJSZE12Tm44QzcybmNLMTZhTlFsRHdSN0lkdFJsTHIyamxVNVlyWng0RHNBZlFKZ0hhMHZRazBUa09FZVBJUXc?oc=5",
+   "quando": 1796820856,
+   "titulo": "Petróleo sobe com tensão no Oriente Médio"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
    "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM0JsVzhzcTN3emFsVDZlMzRpTG5xblcydnJkU2JfbV84VzctVjR1TUdhUUpHYmlfckd1X1pmbXZrZ1pYYU8wVWZnZGhjRlJsbko1WkdMdzBKVHE2dzIyNkhzOFNPTXhiZ0xjRDdPSzZNbVdEd01CMjZuU2VWbEkzNTFMLXA1aXBNOFpqbEZmVlNaM1NiYUVqemZUZklILWtBUnZBVXFjZG9uMWdtRDB6WE52UjFGRDlDX2V2TURtM2tmSkoyeE1yUEdn?oc=5",
-   "quando": 1796756607,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeFBuVXRSMnNPVnU0R21vYlF5SkN3UXJvQjBMamhQRTBkZWhpYjdlYzNHRlJTSW5GNGtaREdMMnc4TExzYXdZNmx6dng0MlpqUmV3dWhBd2YxODdxb0xFLTVfV0xONEFjVTBubFFlY1hSWDVTNFlaMVBTRVpzdUc3anJwVHdvR3ZpazQ1QTFaZGJEOVoyNngtUkhOQktyaklJdGNZb0lVR05yWnJlbHhnNXloN3o5RHdIcGtuM3Q0N2JGeS1XbHQ4Mk9B?oc=5",
+   "quando": 1796819717,
    "titulo": "Petróleo hoje: siga ao vivo o valor da cotação"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "agência eixos",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZG1uNXctdUMyOWlTMElKX1lKRzBycjV1aTRqa3JzQlhQSnV0SG0wRGxqNC1wc2IzejAzZjRwU3RNY2JBQ2ZaejE2U3J0ZWIyZFhLR1RmS0x1emM2RTRfbmp0MHZDcXI2eVNzT2pwdUlheDdMNXVUUnZHczdhaVVpUmctVVkxclJ5dnZUZk1vWHMtQlNwMGcyeFhfbC1qTktoNVhhQkhTUzJRQ0xLUHpFY0k5Z3JxdFc3VkxTQw?oc=5",
+   "quando": 1796816557,
+   "titulo": "Confaz autoriza redução de ICMS para linhas de transmissão em Minas Gerais, Paraná e Piauí"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "atlaspublico.com.br",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVktjbVdqZGxleVJaOHcwRnVpQ2ZNb1pnZFpFQngtNGM3ZU1ReUlteXFxQ2NhZWxFM243eWx5d0Ywd3dwUVZtSzFjeW1wRDBuYThsTThJZWJkc2Rqb1czbV9CclZxR29xeE5iRUEwWHZnR0hSSFBqbHljQVZCOVpRUzlqdF9YejljUllkLTZuMFJMYzI4NHZScUdUS3Y?oc=5",
+   "quando": 1796814911,
+   "titulo": "CONFAZ publica 27 convênios de ICMS, com medidas para Tupanciretã, remissões e novas isenções"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VNzdOTkRzU0JEQmtUdWY1WVd3bkdubFZtdWZIZTRraGlqQXk3Q2x3VzR5cnZNRXZDRnI0SExfUWNxMjlId0RjbDNlOHNKZTRHX3Y1enZzRk9QcTFLYmczMk9NNlI3VXc?oc=5",
+   "quando": 1796810056,
+   "titulo": "Previsão do petróleo: Morgan Stanley corta estimativa do 1º tri e vê queda até 2027"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQam5aNUVLTWVieFlvX3d4SmlCeE5uT3R3N3JpQ0h6WTlYRGI1ZTdEU2dDd1VpNHNKVGNxT0Zrb0hxdXBzMWFQbXNDNTVfSXFkNVp0WjJkN1ltTlZFNmkyeEMwWUxSTDBjV1psYnVzNXAyM0JLR05aLTFkMHNlTk1WRkxQU0JRd29JLXdhcG5xcU1ILUZCcnc?oc=5",
+   "quando": 1796807919,
+   "titulo": "Análise técnica do petróleo Brent: consolidação perto do suporte em $89,93 em meio a sinais divergentes"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "CMB News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdDRJRWdtTmRxcFBXdlA5N3ZUalNmTzI4RFp3NS1kN1B5OVVIUzJiMjd0VmdNb19QZ0Nya25paEo2Rml5R0VGZl9qSWFuZ1pQRWZadDl0QTVoQUVBbnROVDNuQWt3b3Z2dk9PZ3lJa2JwUG53ZXZ2M0l2X0U5WGxTZ1dqN1NBSVVBVjRDa1pfdHFKdTZEenZBQlZpQ2RIUQ?oc=5",
+   "quando": 1796803544,
+   "titulo": "Preços do petróleo sobem na NYMEX e ICE, 9 dez 2026"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Band",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnRFVEVQbXJhOHRhdzFGbFVoVWlib2NVdWxkeHJnZVhMYk5DQjg3X1NQUDI5SDB1RlhaUGlPMi1UeDIzbkJRQVU0NUdPSmtRems5VkZGYlJuU1ltQWpaUUQ4b3dCUDlOeVNOSjhqbjA4VmJmbUlyZG5fSV8yZV8zUDVXWlcweGM1S1QydnZvUkttbkc4ZmRHaW1YOWY3elF6Rmc?oc=5",
+   "quando": 1796803200,
+   "titulo": "Etanol e gasolina podem ficar mais caros com fim de isenção federal"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Money Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSW5uRFY1WXp1b3UwYktNbG0ta004TmY0ekhGa0VsZXBDSW04UFRqY3VfRFpjN214OVdZZW5TTVR5aENOOEQyX3hPaGZHX1RoSUpWellwV3BIcWc1YzhmQkY2b3VVVzRMdjRLQVUza043YmJXSUIybnAtOFpweHRQcThwU2p5SWU0RGdXOFZOZC1qVWVlVmpKQmVJMXpUS1QtSHJUb01pMldURUo4dWE2TGczeGNkTkFBLTdPYjln?oc=5",
+   "quando": 1796802540,
+   "titulo": "Petróleo sobe em meio à alta dos estoques nos EUA e aos riscos no transporte marítimo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXAtY043YVhjS3pRUVpyNk1PblJhWk1FaWxWWTBHUzd6SmdEYmt6UDdIdkVvWDladUhXVGs1aDRrYXZsZUhaZGNTMUppUUZEZDY0NGFiRnNPRi1OZURRLThMMlB2c2t5cS10WHhIV3VNblNGSEZJdnVkLU9aZDBuUkNVMWw0bi1H?oc=5",
+   "quando": 1796802498,
+   "titulo": "Morgan Stanley prevê Brent a US$ 75 no fim de 2027 com excesso de oferta de petróleo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZXJTM2tDdFlzVTZnTFl4Q1ozRkdTRlJVVFdmZEwyLUJob2pVZW0tWjRQZ2o3aENEWGJFNk44MURib09xWkVNRUY0V2dMZWpWalhTdE9tTkY5STZYTENkOTlvQWxWdzVhVWo0N3p5YTBCRWxBLWl4R1VoNTZaaXBQeExwc1JTU29tSkg5c3pidzhXNVBjdTlhQ3pyTDdZVnlhT1Rad2lIcDdwa1V6VjJqc1Z3NGpRZVh2Q1RiLVdXaFRUdWN4MjlqUzJHWm1PaUlhMERrc0hLb1Y2Zw?oc=5",
+   "quando": 1796796600,
+   "titulo": "Morgan Stanley reduz a projeção do preço do Brent para o primeiro trimestre de 2027"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "O.Económico",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbmplb2U3d21jejJjU2o4WFQwdkZaUTV3M0tkRVM1WFFrbmRoTmhFSC01X2RxbTBMUklZMmdaWXZqTThaNXRhNXB2dm9OcXRPMldLUUN2X2VpRWlpaVF4LVZPWWRGeFRRTWhMWVlLY1VmZW5BaEZoTHBsaEYyMTBWaVVaSjBZZHRLTTVybF9hRVJiM20tb2E0UVFWaWNTdnR4ZEJ2WFFiMEZCemdMSDlnT19UNmw?oc=5",
+   "quando": 1796794705,
+   "titulo": "Brent Sobe Para US$ 90,84 com Riscos no Estreito de Ormuz e Aumento das Reservas nos EUA"
+  },
+  {
+   "etiquetas": [],
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOWZDWENCQTB6QVY4SXFQYXlUN2Q0dG1LMk9rUk1PWGE5QmdWRDFXMm5HU3BreWM2T3NPNVBVOGtVMkhJZ1BKNjRIaFJpSS1oZjZuandaaWlyZXNPSHFCckl2U2l6Q2RScWhhNkNEWWE4b2tKUWFwbktTb3hmZ0RhRHViemtzTGpQcXZtMTdYUHEyYjNCbHZDOXhfbERzS3VrMmFpNmxCNzZVTGVWMUZteDIwdUljem1tdEQ4S0UyNFVBeFpR?oc=5",
+   "quando": 1796790600,
+   "titulo": "Prazo que vence hoje pode elevar em até R$ 0,89 o preço da gasolina no Amazonas"
+  },
+  {
+   "etiquetas": [
+    "Petrobras",
+    "Petróleo"
+   ],
+   "fonte": "Bom Dia Mercado",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVmVIUVpmcmN3Y2c3bjBma3VBbkttaVBPX3NsTExMUkZORzVEZHRxMkQ0TmhfbHBFcFE0SWFzVmUwT0I2YTIyTzQ0SkFTTkhuVy1hVUxlc1ppdXd0SDBTdUZnc3J5bklEdy1DaVZOa2lCNnlzdlBBczVEWGpYQWw0SFNJMVEtNHg4cWtqNWFzUkZ5S0RMRFZPUXNRRnc0THhhM2dUV2YzQUdfVXJNSUFpTk53?oc=5",
+   "quando": 1796789760,
+   "titulo": "Petrobras opera em alta mesmo com o recuo do Brent"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "O Petróleo",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMWNVa3hHNGFIN2xUSWpNV3ZPbHo5M2RrclhMSXpqVlpDa0VEdGl2RkpyUXBNeFJXcjV1UWs4Si1fMzYtSllTSWg5YWNSY0pQbi1pbU44NUxVcjNpcklmdnlqS1FqUDFYX2k5ckJ1S3kyWmJabWdHUHRKOTNZUlNZYUpub1lIdk13dzFpdEtxR3NDcU1PV0FYR09KUFZ4Mnl3b3ZyWWZUOU5WdXJ0RmZiUEZNZ3g?oc=5",
+   "quando": 1796777297,
+   "titulo": "Petrobras (PETR4) volta aos R$ 40 e prevê até US$ 60 bilhões em dividendos: onde está o risco?"
   },
   {
    "etiquetas": [
@@ -74,205 +254,17 @@
    ],
    "fonte": "bntonline.com.br",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX0lQRG5ZYjRGTVhCQUFCTmFVT0hiRXl5ZFdHaThTRTNPTzJtNXdwOWVDWWt4X01aem1zXzhTbnFHRlQ2MXpfNnFhV2xkbHVXclVTMjdyS0YwYXpDN1FnQ3VSakJDaWNTcDlsX0ZQMWlMak1tbGFLS2NIc3R6Rko0el95NVdaOXVQTFNHTW1YUjV3Y2JRRkE?oc=5",
-   "quando": 1796752641,
+   "quando": 1796776926,
    "titulo": "ICMS on fuels rises up to 11.3% and affects agribusiness"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "TradeNews",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pUWo5WjRpQ2s4M3hyMmtuS3BQeV84WHhDYmhrLUdlaXNBN1dib1lOcVBXaGx1bkd3cVdIRkFHRkpvRHVXdkVWaU1NWTNkNXgydk42RTNPa0tmRmNpUTNiNl9fTUtUZVN1cWtlakY4N0s?oc=5",
-   "quando": 1796751862,
-   "titulo": "Choque do petróleo perde força, e banco mira Brent abaixo de US$ 90 em 2027"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQnk0RENWOWQxdU9YdnlySGpiaXlaYlNBTEsyX09BeUo3T041VGdqOVcwcHc5aTFSN2dGUm9KWnVYbW56bDhiLXYwbFYzVXhIUi1sLWdWN3JLbklXcU5na096TVlHTjlNNG5vQzhHWmR0Yl9JSDdZbHV3Z29mMER0TDUzSHVQMGdLTFV5ag?oc=5",
-   "quando": 1796750856,
-   "titulo": "O petróleo Brent continua fraco em meio a preocupações econômicas e aos riscos persistentes no Oriente Médio"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Vrum",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUjRlTGZqc2FGMU1KMFdSTzdoYTVlN05XUkM2RlFqMXJnRHQ0MXV6ZE53U3c3SGpXaW5YUmkwUnhZSFRob2QzcDhoLU9RODlycE5TUWR3dUtUMzJvTmZtWFF3eDJqSFNwRGdhTWNOdnFzVFVPMG9SeU5RWTJrNjBPSmliWGUtS1hTdXBkaEVrRHpndjdvd09VRGkzdVNyRkZyT3J4amhteVpTTHM?oc=5",
-   "quando": 1796747220,
-   "titulo": "Preço dos combustíveis recua em novembro; veja valores"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNC1EamJyWndUMWtWcXh5VXd3STdGakkzd3JMdDdJci03MmRub2Qtb01TVlotZUdkSWNzc0tDYVVXd1JDNHNMbXhaWnhiMVlXVlpsMFBMaFNfUHFYOXdWNTFENnJCaEx1ZGY3c1lnd1FzZGNkcWY1WW1DZlRKc0tGVmR3?oc=5",
-   "quando": 1796745960,
-   "titulo": "ICMS sobre combustíveis sobe até 11,3% e afeta agronegócio"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS2VTemFBSUZXNEJCQ3pOaC1MellBMGw3X29VWGNpWlc0NGE1aG11QVVjeDNqVzVyeFdfMjlScm8wc3VxU19pQlVMTTJjUnBfUjMzd0t2RnFRR1I2Q2QxVTJGSDBCNm9jREVhQ0hzU1BWMjluZHFYWllJVXBibFBCWjhtX2lPRDV5RmtzdndUM3JfOVVzNHd6ZElqZ290cFZnTTFNcEpiWWo5cjA3ZlRmSHFvdEdKUXNsU2RiTzNEU3VEeWNiNElEcThwTVl6RmIwaGxjNEhTVlZPbWJldTJ5VXRfNXh0WnYwU1NOSlZHeFpXZw?oc=5",
-   "quando": 1796735160,
-   "titulo": "Petrobras prevê retirar 1.800 km de dutos flexíveis do mar até 2030 e põe R$ 12 milhões em pesquisa para reaproveitá-los"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOODBCX3hoQjdtSGZmMjV0SUZZMzY2cXNUUUdVQlIzQ0JLTndWTmNhbXVycEx3c0ZNU2owOG9BNGR5ZkZGbXhVX2lqQjdNM0dQZHlVcFZrRkFCMXd2dU9YWWJGQXFqY2F1NTdTbHFTb1N6ckw1Y1ZCZkFHRzJ4RFpYcVBoZmlfbVQ4bno0M2FlT3VNT0ZmbDZ3UXpISFpuckZGd0FPNzIzbDNkUG5WbG9TaFd5ZF94b1FUb3dZYUtLelRkWFlBNllBa0MwVnBtVk9OUXR2OGRnVQ?oc=5",
-   "quando": 1796733540,
-   "titulo": "Confaz publica 28 protocolos de ICMS com mudanças na substituição tributária"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPZU5QSC1vUzhHX1lHUUFFb25wNGN1Z0kzaE5kRFU0M0JZMmRWRVpudUZGelNPbHFRa2liT1FSajJsaVkzdUdibDR4NzlTZXp0NTJEUFBpcUtTQnVrMU4wTDlpVE9zUzJiOEQ5SDE4QWJqTW1nSEVwTXVhdE4tOS1DOG9wU0c2LVJseERMUWtoRjhrUFVTVnBSOHhtTmNEMDBXWFZtYU1IOXZpV3FKWlVBTzdDSC1XU2tfVWtxYVY3Sm5IdVNHOExuR0Y2ZlZzYUdrQ1g5X2dhTHZFOE4xUkFMbDc0U2V4eW55NE1LVURQb3ltREhWcC13?oc=5",
-   "quando": 1796733180,
-   "titulo": "Pequenas empresas lideradas por mulheres, negros, idosos e PcD têm até 31/12 para disputar 100 vagas em programa da Petrobras"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "Contadores.cnt.br",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdkYwRVVuSUJaOVYweElZSWVwbjNLM2VoajNTeFNiVDJ1dmpEcVp4RkRoSzdzeGlpSmctTDRSbFktbG0zMVY3VFJSY1NZRWhQMXpXSktFenZWVWZfclZsWkEzVjJRLWc2emJPdEZnc3Rkc25OdkViTmZzYlhDRzhrNWswV2trc3lPUWxjdmdmZkZUR1VZVFloclc3ZTBMVFlFZHlhRTVINDkwV0haNm0zbDFHRDRiTFdRVEFMTTB3NmhCbEgwdlA3elhWOXEweUE2OWtpdV9LSFRpb1Axa3dGVHB1Qmg0YjVEZkUyenFZOWlDRUN4cG15bGZhREk0MlFYM09faTJZN28?oc=5",
-   "quando": 1796732580,
-   "titulo": "Ato do CONFAZ ratifica quatro convênios de ICMS sobre medicamentos, transporte intermunicipal e Copa Feminina 2027"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VWXQxT09hYl9sX1lmM3lrYUMzVWxFa0NJOXBnNU1GVGNEZDFRTUJja1piU3dzVGYtNnZ2NzlCMEV3NVROd0lLbGN3?oc=5",
-   "quando": 1796723014,
-   "titulo": "Petrobras (PETR4) reduz preços e abre espaço para distribuidoras"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOHNXX19fWVd6Qkpfbm94bENLdko1UjRhWVVzalkxamxhYlh5SHZ1RkFZOXRPbWFMWnA1MG9uTXJPV3dfOHByeHJ4aXBzcHRKRlR6TzhPaGVaclJjSnNJWV9kY0ZIOWpkLVlxU184ZkZmaWRUMkQ4Q1lHU25sMzVLRVZLNU12RlN5cG9wRG95cTJjdGM?oc=5",
-   "quando": 1796721581,
-   "titulo": "O preço do petróleo Brent permanece abaixo da resistência de $91,22, apesar do suporte dos compradores"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Novo Jornal",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZkFjTlhzN1Qwd2VxQ1lELUtEWW1STEtVd0tyUWtvaFZKZm95bW5fbVc1emdqem45bnNPNTNhUEhSd0lvZGI0bXNOcmxkZjdFdEwxbXZQZjZJT1dQTlpReUNrWWJBUEd3YVlhdEtDYzlGN3dyNllSR1NsUlZOalkyRGtuSDFleWtXLVpBZkVZS3cyLWFvblRKUE1saUR4dHRCMlozVk5ZTjl1RTI2a3lfeldjd0lhVzY3T2ZIMXdfbw?oc=5",
-   "quando": 1796718976,
-   "titulo": "Petróleo: Brent cai para 89,52 dólares, mas mantém folga face ao OGE"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "bntonline.com.br",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOek1CbVVGQ09sc2V2ZnV1bGdHYWZrODVUdHBqVmljUDhrc0VQdk13NmFuRE1wNzJZMmc5X2JnamloUnBsYW1vTG8wdkV5aDQxYWRJc2tCb3FsbUdkUTBBaXkxQ3hSVkhRZzZ2SU41UmZzdzRmQmZCLWQyOThwZGNCdTVRMkEwSW5kT2NtWU5xTTZxZmI1YXRRVTVCLUU?oc=5",
-   "quando": 1796718481,
-   "titulo": "ICMS on fuels rises in 2027 and may make food more expensive"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "www.tmgm.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMV9VQlc1d0RRallvZkN3bzBJaXlpQmI4d282RVBEWWRfcWp6OF9kOGIxMTE5ejRDMUp5M2kwLUFxZEFlM2c1d24yWW8xVWhSYXFiUGM4VmxKckg4czhtcDVMSzY5aC14RW1nMHhHSUFWSFFOTGhvLTFiSlluMGxiamlEdjRwbXNicmJVZTNjbDhvMlJlTGJXQWRlN2QxMF9rdHBFSDAtMGNVTjNfSGJYN2JPTjlueWMxU0Q2STdvaU5UVzg?oc=5",
-   "quando": 1796717333,
-   "titulo": "Brent: Riscos de escalada enfraquecem perspectiva de excesso de oferta em 2027 - Rabobank"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "CMB News",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkQ3dERvb1hpUjVpeE5sbnBYWUxITE0ybmpVenB4MUswUEFjNlIxLWxJZjNKX19RTTVZM2poOC00WFFKNzBOREJvUkl3cVVFUEJHS0s2aVJqOFlYVmNKOTVXNEdWajlUa1RkeURrMlpQUTVKOGRNOGk4NGRUbTl5SXRrcUZkVFktYjV5aXphdWFNNjY1UnJYbi1OYy11a0NSWGg4WU5iX3JHbDd2UUtKd1VDOVRPd3Q0Um0yUw?oc=5",
-   "quando": 1796716204,
-   "titulo": "Preços Globais do Petróleo Bruto, 8 Dec 2026: Curva de Futuros Fica Baixista"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNkU4Wjh6MkxJRlBGOXhqeHVSQzN2VHVMU0htemFWdGdZWFNvS0dsTnAyS0FObER1TVRRNmlKMkJkYlU5TUNQX2R3d1FmTl92cVhROVBSYzlkYWtnWmFoeUlhOHN2eEVPWXRUX0xqNEdTOFZiOUdOZEo4ODNkb19XRXJYS0VvclQ3bXNuQWplUjJ4NVlwdVQ2MkFIVl9RNURadElEVGc5emNjYlhTZVBZR1ZWclotM2xURVBrVDU5UlhBeHk4ZlMyZENEU09yc2lFWWtGWQ?oc=5",
-   "quando": 1796714940,
-   "titulo": "Drone houthi atinge posto de gasolina na Arábia Saudita; 4 pessoas ficam feridas, diz coalizão"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNlQ1RjBocUhPUFh6eHpINW5RZVZFX3JDWFhwMzhiRGpKSzVQbjNYUGN6d1RiNk9kdEF6bWtnTndlcEh1UVA4WUpVak9QcE9sVmNMTnVWQ0Q0bU0zVVpEcmxGd29NQzdVWllvbWpfREVBRU0xM3BiYkZFMjJ5MlRCYlZyWjllRjZsT0lrYmVRZWM?oc=5",
-   "quando": 1796712240,
-   "titulo": "ICMS sobre combustíveis sobe em 2027 e pode encarecer alimentos"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "O.Económico",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbEdkMmh2S2g4VlBhUTNBUUF0RkJ1X002cEtIZVBkVndKeC1xbkxuUzVGcWYwWkZYbm1ybjVaVWFhMDZFVXlTd1BFR3NmZ19PSGZmVWxmZmd6Tm85YzA4YzNSOGNCOGR4dDZIMU5GU0NyQ1RmNEs3VU82ZVlCOXNQR0tObHhDbm5UOU9iZkhRWEstTm5rS1Ftd0pnS1lKSGJpeVlhdkVnVWl0OWZFR2RiNWRQelpGUGNsQmhSYmNqYV9qZ200UG5NZjFSaWF6cUp0d0tqNE9OdkdTclZwTEZCdV9jR2FOYWJhdzk3RXdR?oc=5",
-   "quando": 1796708483,
-   "titulo": "Petróleo Cai Pela Quarta Sessão Consecutiva com Perspectivas de Excesso de Oferta a Sobreporem-se aos Riscos no Estreito de Ormuz"
-  },
-  {
-   "etiquetas": [
-    "Impostos"
-   ],
-   "fonte": "Brasil Fora da Caverna",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWZpVmlmVl9zQmp1MEdkcEVpVFp4QndjSUJ1Sm9EQklDaWZDQmVYZUc0SUZZSENVcmIwMTd3Tks3emxqUEFWdkkxS3VDd1c3REJIZTJCdzRmZ0FtNXE4dWdwcFpmT2hQNEpLa0RiQzhBVFBSUFhBY0ZqRFg4eGZyazYtUlc?oc=5",
-   "quando": 1796700981,
-   "titulo": "Aumento do ICMS sobre combustíveis em 2027 pode encarecer alimentos e pesar no bolso dos mais pobres"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcUVJUnFUaFNWVjZFcE1SRkEzVG9fanpGRkRxdlF3NnRjQlBxNTl0c2Mta045aklJVm5ma2o4RWRoWEpTSFB2Mng0Yl9kQktEc2N1WkQ2djhBYkRZVXVvaXBMLS1OSktpMjROWExUNHcyZ2lHQmliODE2d1BQdXdCTmtMY2VPLUpDczNHSmU1MUEyMjA?oc=5",
-   "quando": 1796695998,
-   "titulo": "Os preços do petróleo caíram quase 2% em meio a sinais contraditórios sobre a oferta."
-  },
-  {
-   "etiquetas": [
-    "Petrobras",
-    "Petróleo"
-   ],
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONFVramMzNGlsZzFrcFF2OWpTQW1VZUhqWWF2LUp6RzJELWJkMHpJbG5UZFlFVDdheUtWVGcteFUyV0hESllwN29kdjBTUk5ldkRTRExWc1U2dFRhQzNwRzlGazRPcVhJc1E1eHJhZ2UxZGZwSGtOUVh6Vkw0UW5OdmJrMVZ3a2hXUkxxSXowejB6MW8?oc=5",
-   "quando": 1796692457,
-   "titulo": "Petrobras (PETR4) sente queda do Brent; veja o que dizem analistas"
-  },
-  {
-   "etiquetas": [
-    "Petrobras",
-    "Etanol",
-    "Refinarias"
-   ],
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRmJzVm96MlhDUzBvQ2pmY0NWWkVIOHNOWnhyMFFHbVRISm5qLUJKVUg4WklTVFVIUC0xWEkxSG4tLWF1UTY2TEp2cHAtWUViUnpRVXJLMDkyR1VRR1VVS3cyeGVVZFZoMG1tSXpXSWZnTmtrYWczMDVVbURIa2hXWWxqdzlDc0hfSTJEZXlWM3d2S1AzNVpld3pDcGZfcDlDTnc?oc=5",
-   "quando": 1796690520,
-   "titulo": "Usina solar de 11 MW da Petrobras recebe aval da Aneel e passa a abastecer a refinaria Regap em Minas"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Portal Valor Amazônico",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekNQY19iVFZWa1NBRVp4LWlPUmt3SFQ5eXpLMDUyVHd2bTFmUm5RRUw2VUxRdk1lZWtBdm1oTHZIUGdxalVSbS1oRnhSeGJBbjJ2T0xnUjRrN1FiQkdIR19xSGZJX3N6d0NpQmJIZDROckRmOUhXNnlVQXpFM3hXXzlRWTl0MkQ0Rl9yUmwzUjZuOUFodnFXWnZMSFBNXzNnY2pwS3I5b2UyeTFD?oc=5",
-   "quando": 1796686147,
-   "titulo": "Plataforma gigante chega ao pré-sal, e Petrobras quer ampliar produção"
+   "fonte": "boca.com.br",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CVUpyMktLdVhfT0hGSmMxMDdNN21obzc1clkxVE81bktkcmZWMUh4Y0VMT1lMSWNZcFUxNFNLenBDWkhCNkptdV9sOGlqWmZWZXBDQi1TcmtmZVp5YThGaTlpdzBjbVFQWGpUdkVDdWZRSjJKdVVTRmNQOEY4QQ?oc=5",
+   "quando": 1796768008,
+   "titulo": "Contratos futuros de petróleo fecham em alta impulsionados por tensões no Oriente Médio"
   }
  ]
 }
