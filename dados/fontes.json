@@ -5,17 +5,17 @@
   "falhas_seguidas": 0,
   "msg": "semana até 2026-12-05",
   "ok": true,
-  "ultima_tentativa": "2026-12-07T20:56-03:00",
-  "ultimo_sucesso": "2026-12-07T20:56-03:00"
+  "ultima_tentativa": "2026-12-08T21:26-03:00",
+  "ultimo_sucesso": "2026-12-08T21:26-03:00"
  },
  "anp_sintese": {
   "data_dado": "2026-12-05",
   "erro": null,
   "falhas_seguidas": 0,
-  "msg": "1 novas; mais recente: semana até 2026-12-05",
+  "msg": "0 novas; mais recente: semana até 2026-12-05",
   "ok": true,
-  "ultima_tentativa": "2026-12-07T20:56-03:00",
-  "ultimo_sucesso": "2026-12-07T20:56-03:00"
+  "ultima_tentativa": "2026-12-08T21:26-03:00",
+  "ultimo_sucesso": "2026-12-08T21:26-03:00"
  },
  "brent": {
   "data_dado": "2026-12-01",
@@ -24,26 +24,26 @@
   "fonte": "Ipeadata/EIA",
   "msg": "Ipeadata/EIA: US$ 98.28 em 2026-12-01",
   "ok": true,
-  "ultima_tentativa": "2026-12-07T20:56-03:00",
-  "ultimo_sucesso": "2026-12-07T20:56-03:00"
+  "ultima_tentativa": "2026-12-08T21:26-03:00",
+  "ultimo_sucesso": "2026-12-08T21:26-03:00"
  },
  "dolar": {
-  "data_dado": "2026-12-07",
+  "data_dado": "2026-12-08",
   "erro": null,
   "falhas_seguidas": 0,
   "fonte": "Banco Central (PTAX)",
-  "msg": "Banco Central (PTAX): R$ 5.6706 em 2026-12-07",
+  "msg": "Banco Central (PTAX): R$ 5.7726 em 2026-12-08",
   "ok": true,
-  "ultima_tentativa": "2026-12-07T20:56-03:00",
-  "ultimo_sucesso": "2026-12-07T20:56-03:00"
+  "ultima_tentativa": "2026-12-08T21:26-03:00",
+  "ultimo_sucesso": "2026-12-08T21:26-03:00"
  },
  "noticias": {
-  "data_dado": "2026-12-07",
+  "data_dado": "2026-12-08",
   "erro": null,
   "falhas_seguidas": 0,
   "msg": "30 manchetes",
   "ok": true,
-  "ultima_tentativa": "2026-12-07T20:57-03:00",
-  "ultimo_sucesso": "2026-12-07T20:57-03:00"
+  "ultima_tentativa": "2026-12-08T21:26-03:00",
+  "ultimo_sucesso": "2026-12-08T21:26-03:00"
  }
 }
