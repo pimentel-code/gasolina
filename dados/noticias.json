@@ -1,6 +1,31 @@
 {
- "em": "2026-12-12T21:38-03:00",
+ "em": "2026-12-13T07:50-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPczVjQ0oxVGZ3S1g4LWlDczM5WnJ4R3VicWEtQWF6STBNYURvdG5iT2VoN3VMV3hYdC1wWkl1d0pjSkc5M0hMLUhHZ0pWNlE2aUQtODlTRzB0dlhleVVBazUxeV80eFh3WFlVSVN1Z1N4ZjZ6OGFNYTdTWm5rRHFubUJYRHlfR1c5THNyc2o4dFNndndsYWJjOUVHOUxWVUlNVDVRWEJORnNzdk5SVEpv?oc=5",
+   "quando": 1797142740,
+   "titulo": "Desoneração da gasolina já custou R$ 75 bi e segue até dezembro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSFdmTWJQX3Y5XzdhS0UxRXlKRE1OT3hubUpSWTdLaTg0cFZRMVVrYU9ZY19henljTmM1cUJWQUktX2VYM2NmWTVwcHZYeTVaeTQ5TVI3N09ZSFhVbUFJQnQtX1NqU05XcG9fZV8ybjJzTGx1eEZaemdBUnV6UGtKbUJGdnVEQnAxTU5Vam9VZ2xMOXd6UmFOaQ?oc=5",
+   "quando": 1797120184,
+   "titulo": "Cotação do Brent baixa 0,31% para 106,80 dólares"
+  },
+  {
+   "etiquetas": [],
+   "fonte": "Agência Sertão",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9MLWdrTkwxS2xpb2VRSy00aWM1VWQxMlZET0xxLVlxRWgzYWpQbERGZlU1UkUwWURZRGN2czZIVkJMZnd2eldIRHBlSFpaQzhVQmdrdGJ5THJiU25QLVdSYmdsd3F2MVotN3BrUUc4SHFIaUlablNHZ21KTdIBe0FVX3lxTE9MLWdrTkwxS2xpb2VRSy00aWM1VWQxMlZET0xxLVlxRWgzYWpQbERGZlU1UkUwWURZRGN2czZIVkJMZnd2eldIRHBlSFpaQzhVQmdrdGJ5THJiU25QLVdSYmdsd3F2MVotN3BrUUc4SHFIaUlablNHZ21KTQ?oc=5",
+   "quando": 1797119469,
+   "titulo": "Gasolina fica estável em São Paulo; diesel S10 cai para R$ 7,18"
+  },
   {
    "etiquetas": [
     "Petróleo"
@@ -58,15 +83,6 @@
   },
   {
    "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Bahia Na Política",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUy1YWHliSVp3bTBmUDRzSXNuY19kZVlMRmF1ZTdEOFloQ0VCZC1VYlU2QzJwLWwyeXNiNkh5Y2N0cjIyNWlabUxaVW9yWG5qZWJ0bWFRZThiV3hJSVNQemtOTFMzbEVJYWZuYkJHRnBsbGNMYkw2NGFCOHlJeG9PcVpzaDJDbVlOOVQ5U2k3OWdKVTNJTkQ1d2VBSnNNZnZmLWxNUF9JeVotZG9udkFVdQ?oc=5",
-   "quando": 1797063900,
-   "titulo": "Petróleo cai 6% com novo governo em Israel e alívio das tensões no Oriente Médio"
-  },
-  {
-   "etiquetas": [
     "Etanol"
    ],
    "fonte": "Jornal Cotia Agora",
@@ -78,10 +94,10 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUlrZnEwNFdlU092VGVtbEtlMWR1RElkemx1TGxYMFdDUmxhYlpnV0pyQUd0NlV3OXZVd0FIV0loWlZOaG0xRDd3SzBlU1FnWnVZTDlHaHNUX2hwWlR4dGt1NVZQOEZ1LVRfS3hFMUJ3eWRMMVQ1Mnd5NFEyMTNOQW5zam54d1o0?oc=5",
-   "quando": 1797062441,
-   "titulo": "Preço do Petróleo Hoje: Brent a US$ 84,77 Após Queda Semanal de 7,5%"
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQanhjTFYwcmJYUF8teTR3bEJmMDBTQVM2MHkyNlFSSkdTekJwaFlQaFlDaThmcmhWRUxUWVFaLUtpWTExeGdGNHVZTWxPaVdWQkdjTU9fdzVhWDFvdWY4VHhNV1BvWi0zeG5zS1JuekJpU182Z2wwaEtoZzhMOWxrT2VOcGVWQjJxRUE?oc=5",
+   "quando": 1797057837,
+   "titulo": "A expectativa de um fim para o conflito com o Irã fez com que os preços do petróleo caíssem drasticamente."
   },
   {
    "etiquetas": [
@@ -105,10 +121,20 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "CNN Brasil",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTU40Q3UxTzU4c3lHX2pOaE50ZUJaOVpLOWl0eVhCZU4wUFh4aFNHRElyM1hyX1E5clZ4N0JoRHpiNTBPbTVCekFVZjlNR0V2bXIxTGNpN2ZCNXR2dkhFel9idGEyVk4xRVJnMEtUM2pDLVBfQkltMEUxZldpaURwdXd6WmJFenoyUE0xLTJRNkJGdVdGcFB2Z3BrUDlORm81VFloZTM0aDZhcEhzWW5DQmFHRGhyWkgzYkZ2Xw?oc=5",
-   "quando": 1797047300,
-   "titulo": "Petróleo fecha em alta com falas de Trump e tensão no Oriente Médio"
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZC11S09lRTRUcVpldUJUUnBIR1BydUhvcjBvTUhENHVTVEttSUVWVjBQTGRmYlZxdXlTcHFkSjR0U0ZJQmRtNG10MktNU2ZEeTRFa0dmUWcxd3JrZVF2a2k1ZUd5eTVqZkRlUjNWVXN2YUttZ1Z4Q2xEMFJiaXk3bTdGOHI2QQ?oc=5",
+   "quando": 1797044111,
+   "titulo": "Preços dos combustíveis hoje (12 de dezembro): Os preços mundiais do petróleo caem drasticamente."
+  },
+  {
+   "etiquetas": [
+    "Petrobras",
+    "Refinarias"
+   ],
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUVJwalllWmVCbzRubU85NFlSS252UWdGeHJfUWRRaEc2LUx3OXYwc1FJanpENTRvb29nOFVGVHgxM1hxRUlJSTc2NDRERUtfQ3hJV3BkbU5iamJvQy1UUDhHNWVTYk9UNEJRQnhwUVh1QjFBRGhVR3FfTVN6UkRfNUNORVQtNXNhUUo5eVdTNmhuS0dFZlVTcVFNX09OMlkzSWU5X3pxTFpILTM3MHdwVnB3c0szdTNKNF9WeElMQUY?oc=5",
+   "quando": 1797039147,
+   "titulo": "Petrobras quer elevar participação no mercado de diesel com expansão de refinarias"
   },
   {
    "etiquetas": [
@@ -146,15 +172,6 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDB2aGpaUlNkQ0I0YmI2TnZ5a05rZy1LRWN1UGRkaXNJWGdJMElWVmJQRVVCbGt4Ql9JQ2I2dVJYLU1nUDMtTTBDLVNTMmpRd1pTRi1oRmtqSEdudEhQU0o4MXFFNnBVZS1tbzVtQ0h1SzZKSXIxM3VuT3d6S2xhSmgwcXlWNWFPbWhfdVBNTnpKU0V4UjVXYmlkcloyWmt6c1VSYzQyckR2WGo3R09EdGxvcXJTR0tJM0tvY0ZpZw?oc=5",
    "quando": 1797027000,
    "titulo": "Gasolina e etanol seguem sem imposto federal até o fim do ano: governo prorroga desoneração"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85WDlNOXhnV2s5dHJSaWZtSjVWMWJ2bVBlNXA5bXExcE9pV1VYbjNjdGZqVlRvTm45Rk4xSl94emRNVVEwMmt3azViaW1tQkJYX09YWmNYU1JoeW1JTnBTekFuTjJBV2J5VWc?oc=5",
-   "quando": 1797025578,
-   "titulo": "Ibovespa fecha aos 165 mil pontos e cai 3% na semana com Petrobras"
   },
   {
    "etiquetas": [
@@ -253,24 +270,6 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNEZXZU5tX3VpTDBDWDlaRFVNMmNOdklQVWdwMktuSEpnQklQV0lyeEJaLW82LTVaelNmY2JKNEFDN3BiNFlPXzJDRk1LTVlOTXJ5Y0czYjFBc3ZOeWZJTFpZRjZXckk3WFZZRWxPaDdyM0tjamU1dlNSTU1VTWRreGxfNEVSV1VfWEtkWdIBkgFBVV95cUxNWVdoRmlzQVVHVFRDeEVJbnlBRGROWW5LenJqaFQwcnRzR2lyZHdleGRsNHlpai1jX3p1Rm4xZGxPXzZKWms1Y3ExRDN6dXZSZXpqaVd2eW4zR2hKUjJ0dktabXhtMF92TUZNVnRSR2J4T09pMFFIT2pFNkY1MFozNDZ3QWpodzZtZDBkLVNHS3hkUQ?oc=5",
    "quando": 1797021019,
    "titulo": "Petróleo cai 6% com mudanças em EUA e Israel elevando esperanças de fim da guerra"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "melhorinvestimento.net",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CWDhzT1VfV0R1WmlnaHVVV3c4NjlReTR0MTZtZDdqaHAzNDd2VlJpT3E3LXYzQmRZTmpIbnNCZFBmdnpqWS1ONEY3RnE2WHBjakI5OGl2aFRpaWRXOUVkNEtZLW1VcC1QcjdKTXkzT3BLYWJjdnNLLQ?oc=5",
-   "quando": 1797015434,
-   "titulo": "Queda do petróleo leva Brent a US$ 85 e derruba PETR4 em 4%; veja o efeito na gasolina"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQUR3UXNseG50WHpOamdzbUxXTEF6cWM5WktnQ0JtRWdRVkNPYXBVbWFMRjZsY21QdmxCODVQdFl1T3F1NzhFWTBlX09xSzRHRkxiX1hFR0F0RVVDQ1pYdXAyS0tzSm93c0oydktNemdDbnVHQkxNZTdHQVV4cTVGbEtuekZ2WWxQOTZXbWtFNmU?oc=5",
-   "quando": 1797012099,
-   "titulo": "Os contratos futuros do petróleo Brent recuam após votação na Câmara dos EUA e mudança na liderança israelense reduzirem o risco geopolítico"
   }
  ]
 }
