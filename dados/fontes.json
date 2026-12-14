@@ -5,8 +5,8 @@
   "falhas_seguidas": 0,
   "msg": "semana até 2026-12-05",
   "ok": true,
-  "ultima_tentativa": "2026-12-13T07:50-03:00",
-  "ultimo_sucesso": "2026-12-13T07:50-03:00"
+  "ultima_tentativa": "2026-12-13T23:17-03:00",
+  "ultimo_sucesso": "2026-12-13T23:17-03:00"
  },
  "anp_sintese": {
   "data_dado": "2026-12-12",
@@ -14,8 +14,8 @@
   "falhas_seguidas": 0,
   "msg": "0 novas; mais recente: semana até 2026-12-12",
   "ok": true,
-  "ultima_tentativa": "2026-12-13T07:50-03:00",
-  "ultimo_sucesso": "2026-12-13T07:50-03:00"
+  "ultima_tentativa": "2026-12-13T23:17-03:00",
+  "ultimo_sucesso": "2026-12-13T23:17-03:00"
  },
  "brent": {
   "data_dado": "2026-12-08",
@@ -24,17 +24,17 @@
   "fonte": "Ipeadata/EIA",
   "msg": "Ipeadata/EIA: US$ 101.36 em 2026-12-08",
   "ok": true,
-  "ultima_tentativa": "2026-12-13T07:50-03:00",
-  "ultimo_sucesso": "2026-12-13T07:50-03:00"
+  "ultima_tentativa": "2026-12-13T23:22-03:00",
+  "ultimo_sucesso": "2026-12-13T23:22-03:00"
  },
  "dolar": {
   "data_dado": "2026-12-11",
-  "erro": null,
-  "falhas_seguidas": 0,
+  "erro": "dólar: todas as fontes falharam — BCB: https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=01/01/2023 -> HTTP Error 503: Service Unavailable | Yahoo: Yahoo indisponível: https://query1.finance.yahoo.com/v8/finance/chart/BRL=X?range=2y&interval=1d -> HTTP Error 429: Too Many Requests | FRED: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXBZUS&cosd=2023-01-01 -> The",
+  "falhas_seguidas": 1,
   "fonte": "Banco Central (PTAX)",
   "msg": "Banco Central (PTAX): R$ 5.7407 em 2026-12-11",
-  "ok": true,
-  "ultima_tentativa": "2026-12-13T07:50-03:00",
+  "ok": false,
+  "ultima_tentativa": "2026-12-13T23:17-03:00",
   "ultimo_sucesso": "2026-12-13T07:50-03:00"
  },
  "noticias": {
@@ -43,7 +43,7 @@
   "falhas_seguidas": 0,
   "msg": "30 manchetes",
   "ok": true,
-  "ultima_tentativa": "2026-12-13T07:50-03:00",
-  "ultimo_sucesso": "2026-12-13T07:50-03:00"
+  "ultima_tentativa": "2026-12-13T23:22-03:00",
+  "ultimo_sucesso": "2026-12-13T23:22-03:00"
  }
 }
