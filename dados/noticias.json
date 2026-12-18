@@ -1,14 +1,231 @@
 {
- "em": "2026-12-17T21:07-03:00",
+ "em": "2026-12-18T19:45-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "BOL",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2UxYk04V2EzS285bWJia0RDVmc2bUNjSUViS215WXRGc2xVd2VGUHNLZGxTbEZsVmZhZWNQWnN3X3VHRWN1aThRaFhsLUoycWR5Mm5OTncyRllGbTdsVjRMLXZQeFQ5cXlYWWNJZmhjcVlTeUswR2lST0tVTGtKVmVBOEUzZFA3WEJVSTVQalppZmVacUJ5QThsZVJGcGlBYXpzV0ZhQkw1TG9NRU9lbDhhSi1fNU9GMkhhSVhvckLSAcYBQVVfeXFMUHlVcWU5dWxnOFhiRTJTNzBacUE3YjNCVmhOa3JGTHI1Z3l6YTZmbHFqZXpQelF1ZUxMc2d5bEkyS3dHMzhGNkUybkNTUXp4dGduTzZuNFVHR2tPOXhmTDAzdmVpMUFXYlRHdDRySXlzUmRQZ21BU0FWWnJzUjhrVlc2dm9rVzZfTVBqNEtZYTdjWlhDRnBxb3d5dUI0Qy15TWpGWUNHS1F0RkFuREQtZnpkNkxQbGd4bkZXaEFmbUlUWFNBV053?oc=5",
+   "quando": 1797632460,
+   "titulo": "Cepea: etanol hidratado sobe 2,51% e anidro avança 2,38% nas usinas paulistas"
+  },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "Jornal Económico",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVptNEJaNllNZTBEWXpoT3FGSXd2MDd1TXkwaTlnM21BOFBVWS04c2VydGs5UlNSbTdaU0hCQVNwSFRYNl93bG1jR0wwd1l0T3h3WmVyMnJpQVZnN2Y4TzNmODNZeFZHWUpYMTg1RXhpd2R4UU55cms2Vmc4ZEh4THRaaHZsSGo4a3lwSUJsdHlheldja21kX1IyMVNNenRhUWR2TU5tUHlqRXZZUkxiZHdZaWRRZnR6MVE?oc=5",
-   "quando": 1797544800,
-   "titulo": "Cotaçao do Brent para entrega em fevereiro sobe 4,04% e ‘cola-se’ aos 90 dólares"
+   "fonte": "Canal Rural",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSGh1OGdlcFhlS1pUM1pDOWltYzU2ODd3UGw1YXhtcTZaR05ERExmZktUSHlaeWlRN0kxbEFUYjE5RnhCRTZIWDBmcnMxcjFrbHF3ZDZJblBUSWJqUmlzWElWTU9qTThGem9jcUhiU1pLTWVaUHpIR3I3SnZ6MERMQm9jeVNfLU10VHZKVEZsNzNSUThXTGxnTU1qeVZyMjA?oc=5",
+   "quando": 1797630170,
+   "titulo": "Brent fecha acima de US$ 90 e acumula alta de 6,19% na semana"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd0lWLU5jakVERTJyWV9abVczZ0UyNENZcjQ0X1RXdF9aelR6U0NaWlFxekVmQ0FSQTl5SmVmRTdBcGZDbmxWNXhhdHplYWZJSm5BckhEWlRJbjJzdW91S21CTWZNNkhMUUJoV19BRnpmbExqVVQ2cW1LUDdMQ3FZc3ZwQnhuZFpVTmZGa1JSR1dyVmtFMVdDMUpfWGJpaWM2NU00UjFaczVER3NUd1E1ZUxaVHE2VFVrMFh0U3h2SE10TjJxYVNEbmE4NW9LUdIB3AFBVV95cUxNZlc1LU5mU2xoejNkUDRzS29HY3RxWDEwMHNVYW9nbVJQNER2RnNoaDE2WGFaNzVTVXVmWDMzcHhkU3FMS0hrRUI3aEdWczZrWm1XajRkcDFvSkxLMGtxLWNob1BBdUdRc1ZPUXZFUkJuOVZaMGtFbkFFRXIxRW80WEZEOFdWZ2NfOVVJZkxqNExULWFDa1pZYXBuRWp2SHRTTzVCTUdpMXBtcVFsN0hqLUdBSU4yUGRrSmJmbTRPcjN5SkJ1cHpCamZ4NU9hSlpDY0lhT3RwV1JuR3cy?oc=5",
+   "quando": 1797626432,
+   "titulo": "Petróleo Brent e WTI fecham em direções opostas em pregão de baixa liquidez"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2d3aDEyM0lZT09GeEZqaEkwVGp6by1FbFUzb3FFTU9xenVCMS1nS09ReGZ5ZVY4R2ZVZEJweTJmOEc2ZGFqQl9uMWJjSlRqYVloSk1VTDFoSF9rZ3JzbUhnZ3dLczMxdjl4clBuLXVsRllrV2xCNVZnUVBycXlZUWxPM1VIWHM4M09PZXVsTUhfSHJUOWJ1T21udVBWd2Z4VERHU3NHaE1KQTFWdlVFRXhYd240N2N1NFpoU0R0cW50N0ctS1pvX3VJbEFtN1VoQTV3akJCdmdQRzdjWi1EUQ?oc=5",
+   "quando": 1797626163,
+   "titulo": "Petróleo deve registrar alta semanal com ataques a petroleiros no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTHdmU1MxejQyd2loZXl0cGlxa29TV2pMSkJUVHhoUGRGbklPZzN3VDRGMHdldTczMVkwc01peWJsWUZXV3ZGYmFtaENlTl9YNGI2SHA5dkhWaEJoZThyUW5obnExSElyNFdBT2lvRkdFS28xMHhXTEhvMzh0X0YxRjIwdnRXZllJRFljN9IBkgFBVV95cUxQZG8wazJuRnNwTnlGYlJWWm05dmJYdnFnaW9xRGJSaDZiOUJTUm5mZWxoQ0NDelpJaV9xeF9ZZEM5a3FJLWt0OERWeTBWbHFJSkQ1T3U3RmcwQzQ3Q0J6MUg1RzBsUWlveEdaR1BTZWd0eWdjdmtoUlVOazhkQ1ZLVkJ6aFlJWWZ3X0pPdzFpblI2UQ?oc=5",
+   "quando": 1797626061,
+   "titulo": "Petróleo fecha misto, mas Brent avança 6% na semana com fluxos ameaçados"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLWlGTU8xSnl0c0d2Wm0yMmxRYVYtbWpvSXJCcmw3WVdsX0JBQkRvOElNMUZCYk5iZHBiWmc2b3NnQUwtVGdKVU95dlZQNklMM0h4RG5PQm52ekpMbXdvT2JwM1cxc21MQ09rU0RZcDMxYmJnMVdfWGhjVm1peWZvbWc2S2RTdEJubTRmVkNvNUNwb1R6VTUxSEZKZnVFWXBfMlE5am9OOFlHMHZGWExIUU5hQzgtWXBjdjdFN0FNZ3FvTkRKSG54XzdPTmpJNG12SUpKd09RdkRhMmVqanJ5a0ExbmdnQQ?oc=5",
+   "quando": 1797625560,
+   "titulo": "Petróleo fecha sem direção definida, mas Brent acumula alta de 6% na semana diante de tensões no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2xsZ0ZSUi1obF9HUFBFazlkbEdDUlp6R2VzM0ZKUGZZMnlETEZwYWtxOWY3cEZXQnoweTNBNS1UN0xrXzJoSXVxZmhOUHpuSXE5UmhZXzRrSDQ3bDZRamZUcGV0emRyalUzYkwzZUtzMTBVbV9UaVJVQnRyT3MtVlR3MHA0LTBzQUJ1MWEwazRRd2lfREZaV2VDYVdqd29mZHd3SDF2YUVqUQ?oc=5",
+   "quando": 1797623576,
+   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "BPMoney",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnZNVm0yVndtS2tSSjhiQm14NnMzRXhPTjRrTzZHSzY5MFd0X2NGcUxRZVZXN1JEMzFVaE9yREdvYy12RFVuc2l6UHJMc1pJazJSTzcyWU1kLUpVOWpmQjdvREE2dlFhbUZJZldaa3I1dl82eDB0WWlnWFlSblJTWDl5S3BEZ1JvdThtSmZTMnB2TFNYMFFRQWJHcVZYZw?oc=5",
+   "quando": 1797622300,
+   "titulo": "Brent recua a US$ 88,80 mas acumula alta de mais de 5% na semana após ataques no Golfo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmMyMk8tWWtqNktlYjNCMXYxSzg0bTFIS2l1WUtvbmgxTlpFVnpZeGkwQnlpRTM5dnViVHQ0UlAtYTNGWXlPcjdXMDZmbWpBTk1mSG92SXd5QUVvYXJQQVB2M1JGSEZVM3dQSktLLWdWNEF1anFOcGI3c3BXQ0Fuc0M4bzNJZlRFUjhJN3JhZkpVbVVVMG5iNmRzMC16ZkdRQ1c2ekswTjNKalY2aXJBQ0VWQ2EwZ1k0OUxZ?oc=5",
+   "quando": 1797622177,
+   "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "InfoMoney",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlM0N2pKdnVrUnJ4TTEyTGJWaXVoN0tMNjhhc0ZqcDF0NHlPYzZWTmE4dkJ1VndOc3ZOVWd6OVAxTWE1T3Zob2VuaXRSM1BiTU8zOW15dXp2dm9SYkhfeTJVQzlfcE5UTmgydFE0T0ZOQWdpMGNWTnM3ZlNzMWRhaWlpWmt0Sk55elVvT1pB0gGTAUFVX3lxTFBzRDdNUVh2TlBBZ3VsaVZvSnJlejVxV3A2WmFVWlpPR2otVUt1bnZuV3g1czRqckRHQTV3cW5oRTg0REkxelhPZ2M4NDA1dml6QWJHWXh1WlB3N3dKb2VDS2JYbjlObnhPYXhkVGRSd09CdFlWc2p4TkpXZ2ZxNUo5ZWZhem5rTlRJZE1nSWphZ2l6SQ?oc=5",
+   "quando": 1797620160,
+   "titulo": "O que esperar da Petrobras (PETR3; PETR4) em 2027?"
+  },
+  {
+   "etiquetas": [
+    "Petróleo",
+    "Refinarias"
+   ],
+   "fonte": "Sindipetro - SJC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcGpsMXJVTndmN2h5NjhhYjZDV1lmLVpaNGFFTXo5Qm9SZmFnQ1ZaYlpfcEl1UFZLZTBjY3dJUWVIN0dVWE1FcXdNdFdlWXpBbUF4bDdSYXVobmhxeHB2S0Fkb2FvaXEzWnJBamZaQUM5VUplZFdQRW15NjFpaFhjb0FFUVpzMDF0YThEb1BfdkZoY2t6TXJUM1JEN1BRaUcxQlAtVFh2SXIxa0dwYk5hVXMyTGlNci1MTEdudGp6T2Y1SmlOREFGVjYyQnZDbHNsN0RXMkFzYlJfdGZQRXBaWGhiYkhfQQ?oc=5",
+   "quando": 1797603731,
+   "titulo": "Ineep: Refinarias privadas e distribuidores acompanham queda no valor do petróleo, mas margens ainda são elevadas"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "CBN Ribeirão",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbFk1dWNRNWhwU1NWNU4xSWxrVEFXOTc3aElqQzV5Y2JzSlA4aU5EU2REZGtBNXhLcklBdVNqQlppcjVRWWFWRDlGYmU1NFdpSUpfaml2QkZGWkNQeG1paWJ5cHpaQUp3aktvanA5N0l4RHBFbVF5bVBUMGdRNEJiam9CZ0h0RnVxYjg3a083aExsZTB3MXFpeFZUXzVxYXFpdC04VzdjSTRlNUswRjdMVnZJMEZRd2dv?oc=5",
+   "quando": 1797602961,
+   "titulo": "Etanol acumula alta de 27 centavos por litro em Ribeirão Preto desde o início de dezembro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Petronotícias",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hfN0VQRUUwRTdvci02eTRfMmpKS3ZuMUZzZ3dwWUg0bFE3dkZ0aDhYS0ZFQlVNTTFROUMtNGZoakJScVc1RFc2eXZxa1hqQmF0clEyVmd0d015LUFteTcxRGxEcEpBQ2k3TjFHclRKUnprVjVWWUFwbFpTbWJINHlBbzRfYTlMcTZPVEpzYjhmYW1NMFhTaVBPUTItU1BFSUx0MGxLVWxvUHdQOUxCbExEcERWdmU4eUtXMHdB?oc=5",
+   "quando": 1797602400,
+   "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDM2eW5zRERpdXo4eGotN1FTSmY5RHE0TEJCTlZEZ1VQeGJpeVo2TGl2VEtFZk95MUJIUmJNM2gwanBCZTJmNTFSS202QXkwbC1pLUVwcThCQUw0YXhwb1c5dXVOSzVoX0laNmRuY1J4dzFBeENqLVhVWG9UX0tHMmkxWUtEY21GdHZxa1hETFdzVFVodERGM2VKa0hfVnFheTE3dm1panE1Rkx0aENPVW1udHlpZ0hfVDlR?oc=5",
+   "quando": 1797595117,
+   "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTk1rYWVRRk9IdGtXYktVYWMxOHIwa2xUQmVzdm50ZlE2Q0owUkxybFNEeVBGTWJ3eTZNRFdHU1NoZXZlUVNPSk05ZXdCWjBMVTZtWmdHTVF0SU5BQUF5Z3JZMzFLbmhMVEpkc1pPaGpZRDZGR1NST3hTZms0TjFwbjhxaGJVbUJQQ1R0Skg3emJIb2JWeEtjTjZxUXZaU2NzX0tDZmVCQWs?oc=5",
+   "quando": 1797595117,
+   "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzN2SDFKVnk4SGNId2t3dXZBVHBycTVORzkwUDBvUXc3aGZIVXlnYUJSYXA0ZDFKWmhlQmVjQXpIdEp0QVc5NWRScnYtSXhnUndZSXZJZVJlV1YyT2R3RVN5LWZpRkVQc1NJUEVHVVhhR2Zadjk1WVpLQXJaMGoteWRsMm1wN3loREdHNThTV3daUG90RGNRQlYyaTRkajNwWVpJeHFCNUdqblhTVXFQVXJfU2cyalNtVU1FejJ0NDF5VklCYnhqeUdmc2JwQXY3NDNDb0o2OUJIOUVMODFSeU41ZW0yQQ?oc=5",
+   "quando": 1797594360,
+   "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "GZH",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWVhOTJwOUFVeXBWMEdoT2tqNkhZMm92TWhNSzRraW55RW1MMmdEclZyajZ1YjRpNkpVanhfUzZVR2l4em5CbEhYQU9rMUd6OFphX0lMdmlXWXRFNVF3dkt6aHlRUEs4bDYwekJkVl9sM01WeHo2NU9LZUFybmpFWEFkZUJ3WlpKOTN2eU1PODczNEhPeFRfREYwVGg2bDBzbHQ3bkJIaU5heUpjTktXakhMV2xJcDZsbmN1aDAyRjdDUGdYamdWSG1n?oc=5",
+   "quando": 1797591644,
+   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGpOQmNfRjllRTJyME1EMzVIM0F0TVdGZkNpUWlmNXdKRzhDMDdxUC1PSjRvX1RlQXU3THZpc2VPZE52MTZ5bjhFOFZYR2RPbzFUcW9xdDBfWE95ZlpmWkN0b0lucE5lcWFjVUJua3RXT1ZsSG44RzVWRHdORWRpNHFLU0g3ejBmUVBUazRHRVBWTlZDTlE?oc=5",
+   "quando": 1797585526,
+   "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aVhXTU9ycVdJOWdueUQ3MXBXcl9aVDVmUllvR2NWcGlkbi1zcmNTcXBpQkxheV9DT0dxYWEyRzNUOWZiOWZMLVlBRXRKZlNJWl90UllLbURaR2tydVJkbmdaTEpYRGE0U3kwSkVHZ3Y1UHRDVEJLUA?oc=5",
+   "quando": 1797581938,
+   "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%."
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEZBekYtMU1GcnpzVW9YVFVUSnlEcEpsWU9kaldLTGVOOTNGMWNJM1VpS2NDaVBYXzlCWmEtalVyOHd5cndXY1pPWl9qVWYyTDgzZC1BSDFBS25kT2pieTBKMDBGdnZLV01GSW5ENFlnYnNqNzAtX1p5OGh5WU1KT2VxNUVLWTlLUnM1LUZWalZxeEd4Ym5mOGlBbVBBcUZpcGpvdnVhdU9Lc1g1UGc?oc=5",
+   "quando": 1797580937,
+   "titulo": "Preço do petróleo Brent ultrapassa os 112,50 dólares por barril"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3BmT3JBc2hQTUctVGdOVDZLLXQ2OWFpazZtUzBtandvRUpnam9fSkNDSGZoLXNONS1rX2xweV9kZ01qSkFwUG9CcDJvODlEeWV4VFpVUDdhTjMzdGZCdU95c1BUdHJrS2RnN2wydkZLNTRDZmg3UVBMak5tLTNJZWhUMmd3VWlVd2NGYnBEekxnRHM4SE5xWWxjbGN3c3lGdExxQ2Z1aW1lWE5MUm9R?oc=5",
+   "quando": 1797580937,
+   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZVJPS21xWjRwVUZ1MmhPanZKN2JvUzB4WEM2eVo5clVfaUxjWnRldUhWZXBBTVItajhXNVMzazF5M3RLYWZpWTZ3WjFFWkZPbS1fMGl0dGtlRkJNbl81dnRDTGJZaE9xOFhYNk9yLVRXVFlrMzQtOTY1WFN5TkFlRkUyWm5lZEI0TF90OG8wSGphejd1d0M2VmFISzRFa3V2MHNjSFZjVWktVzhEcm9XRUNfUmZQekh0MXFRdEtmTGNyZXFQRG5uQ3FlcEFobmw0ZVQ2cnpSWQ?oc=5",
+   "quando": 1797580937,
+   "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNkdUMUhuSjhLeDdBYlZlSV9ISzMtV3NtNFBGU2hkTTZ0N0xDdktzaENhTWNtWnVRUEhDcHZYc1JvUldNbnBBUTlORlFhNjRwakVveUxOOGhwdm1vS3UzLTVfZ0lmaVZjUVc5a3FnTFB1NmRXNXZZUlVid195WW1EZU5ScnJfaGdPOVdvM09IODJGdV9TRVdENFFpSlk4dl9NelJLVUl2TWs4WHc?oc=5",
+   "quando": 1797577603,
+   "titulo": "Barril de petróleo Brent abre a subir 4,79%, para 102,6 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Bom Dia Mercado",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQd1NfenhNWDNuYW1uX0pPRDVZOVRZYjhDc3VONkgtZFlILVIxQVhNcGYyNnpVSUdYRDlUbjhuSmRDaVhYbDVBSTZBQ1UyeGk2VnE4X2dTSHdQcmx5S1pQaUxPU0NfUW8yZVJFblJIdDN5aUZfazEzVGlhTmRMVTM3Q2JlMWF3a2U2aXJUa0gtSElWN0hOQkVnNWFLQk0tRWVZeEFGXy1ickt1aFVudThFZThFRjhFWDFWVE1GdEx4NnF5MmNKNmV6d1o1eTY2X01ROE9rVFNEU1NyN1MzdlgzM1lhYXN6eTh5TzlRck11LVB2Z1pNM1M0?oc=5",
+   "quando": 1797568560,
+   "titulo": "Petróleo fecha misto, mas Brent vai a US$ 90 e acumula ganho de 6% na semana com tensões no Oriente Médio"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUVHOTBlRHFQaERWS21QejlieHR3d0FMcG04UUEybEFXU1dqVmdveTc5dENlLWxzOTNDbTQwNkkzQXotWFhZYWtQNlRUS0tHdGlYdEtYZllZa3pVMHRsZkkzLXh6TmtMbTVSZ2gzWmk1aTNvTkU0OGNqT0ZVT0VGVThJeHRuX2h5ZnBlNnA5Sk1yVHpsd2h1LWxVdU9vdjdWdmRnV3R0b3p2ZThqeERYZEp3?oc=5",
+   "quando": 1797565303,
+   "titulo": "Irã atinge 8 petroleiros no Estreito de Ormuz, e Brent sobe 4%"
   },
   {
    "etiquetas": [
@@ -23,6 +240,24 @@
    "etiquetas": [
     "Petróleo"
    ],
+   "fonte": "eixos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVF3cnF4ZkhUTTZ4TlZRSWlQOXVuYXRWZWdKMWVHSWRGamE3c1psNXdtcWRpVkJKcE44VWthUnlhYUc4QjlTLXlBMDhadkVTV0pjUklFVUhhS0F2b0hrUnJYZkZtdG12Z0VZX0d5V0ZVZXVQSXZ6Zm9XcU1SQmpvdDk2VmtZaTNtYkd2cVFzQlhZaHVXTDhsSHctbHkyb2hNbGxkUE9PNjY1MHM?oc=5",
+   "quando": 1797542299,
+   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Golfo Pérsico"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "Isso É Notícia",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZU55Z2Z4VWlQY0ZFQ25uYnBnWENjVWJoOFo1UVlsUHVfVEktemNvQ0J6VE9Qbk8zckxkU1JuSzZPWURfWkdGWTlqd05NZmdCaHA0OTVUbkNZcE5pY2FjRjJ0dnJERlBMUnN6ZDBBMG9rODk3TUJhcVFFNFlXQWozb1dvaGdpd3pxUE1fMDZyQQ?oc=5",
+   "quando": 1797542160,
+   "titulo": "Petrobras anuncia redução de R$ 0,30 no preço do diesel"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
    "fonte": "BPMoney",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNTZWQi1rbHU4UDdiX05DNXNJZGM0VkhoV1dpLUpWVUxIWmZ3MnRYbjlhbTB2ck9LbFFUcWZ1U2NmdlJteWczN1FaMVVSYnhsWUJMd28xMTVtNmdERzZRNk9lZXZiajV0VW5sVFQ5QWU0TVlEcmFOZkpvWjNBR25TZmZrMkhQNWZnQWxUeWxlYWhvUQ?oc=5",
    "quando": 1797540300,
@@ -32,246 +267,10 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ1dyWXBfV2E0eVNkTlM1eDRwdHg2cFIwQ2Zqa0thV21PYlpxMFhhSE1OV1hnOWtOTzVhbV9MUkxESUVjdHVqRFlqQzNSUGRKYThNakNpNzV0b2g1M05kazhjeEVEc1NiOTFTd0h0YXNGaldTYThORUpUakVncEJJTU9KdXNmOHczaFVneUJ1R3p4WDlIUjdYc3laZ3prNlRoQUpiRmg4Mjhid2I0YTI0?oc=5",
-   "quando": 1797538920,
-   "titulo": "Petróleo fecha em alta de mais de 3% com novos ataques no Estreito de Ormuz"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
    "fonte": "Times Brasil | CNBC",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON3NzSG5ISmREMmpNcnBnTkUxd2JZLVlpc2o1T20zT1pPdjNyWE05QjhOOUtKZ1h1bHJHM1BDbHJDZ0t1TF8tVW82MElMSkVtOWFKYTBSbEF2b0xWMDNZZVlaa2lmanBLMzM3SkNpcFBPYWRTR0RrN0IzWlZ1aXZwYl95Z3M1V2hyTDQtWlZsZ09XaUo3ZjFhZFplcVduMHkxRlVtRklZUlpLdzhpRHUw?oc=5",
    "quando": 1797537900,
    "titulo": "Petróleo sobe mais de 3% com novos ataques a navios no Golfo Pérsico"
-  },
-  {
-   "etiquetas": [
-    "Petrobras",
-    "Petróleo"
-   ],
-   "fonte": "Guia do Investidor",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ3k1LV80TXlUQXpsTWVibFRBNmRzLTN1VG1DWENVWndFMXdpTXJBSkRlSEVOTS1CbGpRY281cjZhLXA5cEpiemUyT1VSQ1o0NkF2RjEwRV9JelFfcXFCZEpMQzBWMTRzN2kxX21kM3Q1Q2pfQ2VyVG1HOC16WlN0VlY2bXVuNENvUjVfd1VHT2Z1N2lYaGtOb2k1VmI5UXJDOVEtVDBzLUUwY2hsTmJGVXF1VF81QmdITzRwRWlKdmg3enRwaDEyTVR6T1BIUW9iQ1NkeUJMYw?oc=5",
-   "quando": 1797537475,
-   "titulo": "Petrobras (PETR4) pode cair abaixo de R$ 35 mesmo com recuperação do petróleo? Veja os níveis decisivos"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2M1cG5PVkxJZ2IwNmRMM0x1emQxNmFpY2JfTHlUeVkxTV9fcnUzZWYzZ2d3R1BUQTBBUF9GN1JIZEFTUTBUV1hEcE1BdTBxY0l3NGVkaC15cWx2N1JxelJ1b0JhZVZLRV9fU05PbFRHdmZ2LWNzNVhJdUFNczZGc1g3UHlIcHVDVUpxR3Q4ZTRSU21NV2UzYjdsM194bXVxMnpWbzV3aVlLTlNHZFVfWGVHYUEyS2lGaUhEc2J4LXVVRHVDWlVqa3REVGp6QkNxQWV5SDRIQVNUOWVYd3pYREpkbHVBU0dkTHNsSTlaUkRjUmtUaE5IX2xkdTBaUQ?oc=5",
-   "quando": 1797535800,
-   "titulo": "Etanol de milho pode superar 25 bilhões de litros em capacidade até 2036, mas demanda é desafio"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Diário Gaúcho",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQejdSdDNfZGJlNG83aklORno5Uzd3amtKc0M4Mm9JbUZ1ZUR0M1hkT1VFbm42bEtpX0w1OGtpeXZacl9aSlBjUGQ1NjRWbzNYN21TVGU3UWdibkxZbWZ5bzFuN3diMjM2cUpBQ251WnkxaWtpN21tRF9mZ3liVGxUT19oVWdSUkVPdEJNSFRhWHlucENIaXNHaVRQTlowa0dQa3hQVkl4YXRiMFZzUTcyenBqV1FSMGJjTFR2ZGdMLWZRTVcxdDBvZVU1R2lwZi1OcU5oRkJ1Z3pnTWJQVmJvd3EyOHJDbEpESHNvNw?oc=5",
-   "quando": 1797533350,
-   "titulo": "Gasolina já é vendida a R$ 6,49 em postos da Região Metropolitana"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdUJtdFJDT1I3anB4QXdiVWJvV3BZaFNPVzROM2dpNTVseUw5Z0JWR2d5M2J2Q3d4eE5oa3lPR2dwQWpqdjRQaXgyQ2pnYVZIN1lkMENTeng3dFVzWTd3NzllMHhQbHlMWng1XzVmTmpmeU1sa18wUTd0dm9jaXNHeG9ycUVMUExKX2hpRzhZek1tRE9KRmw4UTFkVDgtdnREOHVSV3BYVEp2ekZxYVJMV3djaU04TndUbklfREtrblBMaTR1QmJGbVlR?oc=5",
-   "quando": 1797532159,
-   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Cenário Energia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkF2b1k3Y2ZUNVVQZ0RqMmFsQ2RiVGtDTGZtVjE0cHdTa2JLR0FiQTY0dlU1MjdEYzJqR0xIa0JXMEtZenFYbEtGMzIxSnpLX3VmSUVvNzdOdnB4OGlVR0wxTThDR0FrWFJfOFVBNDgzV0tFbWp1aTlud3BGUlNYYi1yTVNEb0p3Q01PTWpIQVNlQmMyeFNVMDVDRzJ2cGVBcFE5Z09pZjlSNk9XSnEyQQ?oc=5",
-   "quando": 1797530460,
-   "titulo": "Petrobras Volta A Contestar Gas Release às Vésperas De Votação Na ANP"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "FinanceFeeds",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1lURzJhalpVRkJrYTJZXzFnZmZUNy1Ra0xoWGxrT0VaVXJFc1BFbGdfa2NwZTRKX0gzcVQ2NzlsYXRhVW83dG8zN3hXRnczYU1kM1lBSE1Lc3ZBMW94UFZVUm41M0xSMC1XaFZLTmUwYnpNWTFFUDM4X3NuUVVqUmtoaE9neTZpZFlv?oc=5",
-   "quando": 1797518196,
-   "titulo": "Preço do Petróleo Hoje: Brent a US$ 88,83 Após Ataques a Petroleiros Perto de Fujairah e Basra"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Agronews",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmJsRnpMWEdjUHhVLXFielZadW9YRnBteUVNMlRWZmI1bUV4ZkVlX0ozUEs0bmRNaVFvUTl5clJHVEFpMkZCNjAzdHZtbzdqSGhTOGdIYlNOb1BHalFfTVZSLXB2LTl5U2RCSnhKUWYxZDI1Q3Fta1RXQmI2Rk1fS0FMUUZwYTRjMmk1bA?oc=5",
-   "quando": 1797517957,
-   "titulo": "Brent a US$ 88,38 puxa soja a US$ 12,41 e dólar recua quase 1%"
-  },
-  {
-   "etiquetas": [
-    "Petrobras",
-    "Petróleo"
-   ],
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUtuSnZSb1hKV1NRZE1raE1TOHVTMmxaM19ta3RRb3h2amlfeGlFVnl4RjQ3YzR3UHNubk10R3U0c2hiM1JDdEJ6NXFaY0ljclltS1V5bzdya3JkT0lmbEpXc0lIZ3VnNW92UW5fVEgyZlpVdGFacGxTQVdGSmppUkJDTnZ3THpEbmNkVVFJdHhIQ3dBNV9idFRkcWo3dTZZVTZJYk9fU2F2Z9IBrwFBVV95cUxQU3ZRTWROX2tESThob1lobmdPU3dCcnJiNEVNRFJWbkRvbVRXcEJIUlROSFNPLXB4SXJSdDVnUmR2ZFVaemJZaUVKN1VxZE44cVR0anlrUzF3OC1jdjBjbFcwQmVEb1pJZ2Z6LVI0N2h0RFNDMUxXMnNwWnhCMldEQjluRHBKSTZJek9RYmJGZjk5X04zX0JRR3NIeVMtc1EtaWpUSnFxRFVtZWNxZkZJ?oc=5",
-   "quando": 1797510397,
-   "titulo": "Petróleo reage após renovar mínimas: Petrobras (PETR4) pode acompanhar?"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "NovaCana",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZWJxLW9UY01ZeXFIWHlEbkVTQ3pBODF1T3E4S3pXVlhRellsQkxEbkVTdnhmNUZ0dTJSWHhVNkNManREWDltRnJaemhYRHlXNDIxUkZhbWFncXVDS2JWV2J2MUhnMXNIdVJRWk5nTEtvOXFxS0xjR3R3OTFjUFAyaExsckk1MVY4ZWFFbGZYX3otQmNJTDNPYzh5bUp2RWExa3JTeENmUGc3dDRTRmkxNEc3WUhhRkhMR24yVmI4Z09PSnl4cnc?oc=5",
-   "quando": 1797506933,
-   "titulo": "Petróleo fecha em alta de 3% após queda inesperada de estoques nos EUA e ataques a petroleiros"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSl96ZW1YRzFsOW42dEJ3ZkhCdkVNdVViMG9fb19La1E1NDdHMUdTU3V2R05aa0kxZEVzcjQzOXctLUhxU0Vza2ZaTlB0WEV2X2ViNmp2ZkxRMGJrb3RfbnE1TzNXNzB0dXA5Tnd4M3UxcjFQdUxmd1NIbHNscnNmTU0wNzdSODJaUEZmejdNdHRQZDc2d2c?oc=5",
-   "quando": 1797499182,
-   "titulo": "Preço do petróleo Brent sobe, enquanto condições de sobrecompra recomendam cautela aos compradores"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Exame",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWl5cHdZS1F1R01VNTdlYlV2bFlyeExMRTRoQl95NHRXaDk4d3pkaVJ3YWdLcGdnY2w2V3pfRXRzaGh4ZmU5Tm5rOXhPT0JGdndrLVJISy1ET1UtV2gwUUtGUUtlVlFINEwySDNlbl80ajVXYjNaV21veTRhWmQ1dmZaUldvc1pTUkhxVjJ1NlFGeF9Iekc5YUZuRQ?oc=5",
-   "quando": 1797498295,
-   "titulo": "Barril do petróleo deve seguir caro em 2027, alerta consultoria Gavekal"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "Engenharia é",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRlJCYmZ3SE01Yy1DcHFJTkF0Wk1Va0x0ZGN6Wm9QMld6OTlweUpSb2RRalVva2JnVF95M2JpQ1ZDZTZkeGttMFNDb2l3eTlCTm5oTWdDdkFFelE1VVhaWjd4US1NbnV4MDRwcmFaWWc5NWNNVFJPQ1BhbTNkMkFmRGk0OA?oc=5",
-   "quando": 1797497161,
-   "titulo": "Usina de etanol de milho de R$ 1,18 bilhão é autorizada a operar no Piauí"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZVJPS21xWjRwVUZ1MmhPanZKN2JvUzB4WEM2eVo5clVfaUxjWnRldUhWZXBBTVItajhXNVMzazF5M3RLYWZpWTZ3WjFFWkZPbS1fMGl0dGtlRkJNbl81dnRDTGJZaE9xOFhYNk9yLVRXVFlrMzQtOTY1WFN5TkFlRkUyWm5lZEI0TF90OG8wSGphejd1d0M2VmFISzRFa3V2MHNjSFZjVWktVzhEcm9XRUNfUmZQekh0MXFRdEtmTGNyZXFQRG5uQ3FlcEFobmw0ZVQ2cnpSWQ?oc=5",
-   "quando": 1797492298,
-   "titulo": "Preço do Brent para entrega em maio sobe 1,18% para 108,65 USD mas rondou os 120"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWgyamlLVVdEazJfV3pvUG95WFQ0UnNQdDNYR3llM0dTaHhoYnZtNkIzX2NjSmN5blFvZFlMU3EwbFhycGJMYzVBaVhKbG9ycW8yS0k0LWdzdFZrVWcxT0xTWFlfMGJKVUt1UDFyQjRKNW1kQ3BSMlB2eHdLODZvRmpaNlFUVWt6clNz?oc=5",
-   "quando": 1797478853,
-   "titulo": "O petróleo bruto Brent registrou sua maior alta em mais de um mês."
-  },
-  {
-   "etiquetas": [
-    "Impostos",
-    "Petróleo"
-   ],
-   "fonte": "Jornal Metropolitan",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zWWhfMWxSSTJOdnU2NE1sRzVsVjdyc2pUS0tTQy10b1ZzLWRYUm5iTUNsLUVtMXBGMTJ2SThWWFZhUlZVQjY0Rl9lX3VhVnNqWTh1ZUtXMUdDX2FlSVlCLTRuYXA0d1l1N05ONmhHZElSQUxrd3ROaHlZRTk1QQ?oc=5",
-   "quando": 1797477695,
-   "titulo": "Governo prorroga Imposto de 12% sobre exportação de petróleo por mais 60 dias"
-  },
-  {
-   "etiquetas": [
-    "Impostos",
-    "Petróleo"
-   ],
-   "fonte": "SB24Horas",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaWxhOWs2eXE4eUNONXdqOVIwaVFOdDRBZGVtX2Rsc0FLMzFSbzA0cTBodjVtMDlsOHRtaGNESTdvb21jZDl0RzR4anVIVjNBYW1tUDk1a0E4VkJCcWxvVGhlaGJ1bWJlWXl4ZkxNVzhpVTNrN25EakR4SXlfWHYyWWRJeTBNS2xkRklobG5qUnkzLWpJTU9mUmFacXVVUQ?oc=5",
-   "quando": 1797465838,
-   "titulo": "Governo prorroga imposto de 12% sobre exportação de petróleo por 60 dias"
-  },
-  {
-   "etiquetas": [
-    "Impostos",
-    "Petróleo"
-   ],
-   "fonte": "Agência Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTTF4Y0tURzBSTzI4anFJQXJaNnhCWE9oVG5iOUExMjBkdUtfQjRSMUdGNzF1WVZVM3M5azdwWXpiLXZYTFRGaTQzRUxLYnB1bTg1bmJyd3B5TmpXTDlZX0RuREgyenhySDNxRlROQllVNHJUa0laUGxhcXg5cG1CZmxVZTk4YlI3dzk2b0FRcUFfbGc2MjlHVFg1RjJ2c19yMzZlWGtHU1RodDlGdXRuRUlEMHY5RXotOGpud3Rla0hiQQ?oc=5",
-   "quando": 1797464820,
-   "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN0QtcVJRSjAwa3FCZnB5VGpUdkRRNVhtQ2N2S2dGcmxFLVFIZVlsRlo5bFJyS181Z2ctSVV6WXdiMDNwUzdsaFdCRVdJemlEbmtwVlBpUTlpN05WNHlyR1lvUDlYUkZFUHY0dzhkMVhBbGpxcFVfQzVYdm16SksySnlEN2RaZEtBX3FLOFExRlREdw?oc=5",
-   "quando": 1797456600,
-   "titulo": "Petróleo dispara mais de 3% com tensão no Oriente Médio e estoques em queda nos EUA"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "eixos",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMGJDSFFubjNFZ3BDOHNJam9mUUxwcVNjWG93R1M5WVMzSnlmaktZS0EtYjZvc1c5MlZUT2E5VVRxQzhLdzZTLVZXZmZDaWhfOC0zWGd5Vnc2elE4YXMyNldzd2ZZNkh6akU4Tnc4dWZfT2Y3SkJScEZUV1lpbEFCeHR0UTRvY0FiRUEzckhwOTJneExNV0tjMFF3TWFYMzhxREZ1UGhFS3RuZWFxMTFSWVhrTEZaRE1jbUEtc3Fzb1RTdzdMc2s3ZGhB?oc=5",
-   "quando": 1797454445,
-   "titulo": "Petróleo fecha em alta com ameaças ao transporte marítimo no Golfo; Brent fica acima dos US$ 85"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Petrosolgas",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mcHdBRlZJcFhlZlJ1a0U5UktoUzNUMGp5S3otaTBMNF9vb1QyZmlOR3hjZXg5X0R3QjQ0WG15RURTcjEtZkwzQTliNjZBaS1jM0p1OTkwdmxmY3ZqSVYyTEgwU0JSazZQNFJ1Q0FRRGQ?oc=5",
-   "quando": 1797454260,
-   "titulo": "Subvenção ao diesel e à gasolina: Petrobras recebe R$ 9,7 bilhões e soma cerca de R$ 28 bi"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWGVQZ0pfNW9rZU1iM2ZvVFdmalRaQzhkV1lFQ1NNNGtPaDA2ay03RXBwM3JqaXdIdzZCQlVJeGdVaVFyQi0xbng5RG5Ia3JTckJZXzR4dzNpWVdBN3JfRTVqXzFFNktLaG1iTTB0QUI2QWRGcVpDcDNpRjlER1BrMFNNbC1FYi1wUEZqNjlXUXg3Wi1SUVBpWQ?oc=5",
-   "quando": 1797453300,
-   "titulo": "Petróleo fecha em alta em meio a tensões no Oriente Médio"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWlpSnBEdm9KUDEtdFRuZnFVaDd0d0QwTUhlVUhCakpSQnpYTHJwYmdqZ2NNUDNrOURVR2NiYzkzSnpBMmNCTkNKQ2xTYzVKSTdTejQzaVRRZHhvUDZjNjRZSlRfeUZ6X3Jva1Nod3BuS0FMRFo3YTlXS0xUMWFWVVlranhBS0NlcVgtaWFQam4tX0VIVlVxNlJqZFI5SWM4aXFnX3VDZzNDZw?oc=5",
-   "quando": 1797452580,
-   "titulo": "Petróleo sobe com tensões no Oriente Médio e Brent supera US$ 86"
-  },
-  {
-   "etiquetas": [
-    "Petrobras",
-    "Refinarias"
-   ],
-   "fonte": "XP",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRlI2RFpoMlkweGVaNndiQzIweVg1RWUwcVJwcXpUM0FrUk1JMHZUQ2pCYmZ0RDFwUFBPMk52WWc4S1cxVGt0N1VGOVFObEFrMlFYWHVxcTBac29uN1NjUVNSYkZJN25hbGIyMmhFRnUzNTJPS3dzbHVBeWloT3llb2ZwNllOdm10Vm9lakdFam1jMjRaOFZZODZ6SWlzV2RYbXdHNGNtcGFBNnFjNi04NHZOSFdiMkpZSFpEZW9rZVR4SjJveE5XT0JrYkRnZw?oc=5",
-   "quando": 1797445685,
-   "titulo": "Data Expert: Monitor semanal de Preço de Paridade de Importação da Petrobras (16/12/2026)"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLU11Z0tCU01Nc1k3UVJWdjdnRmFFbktsZFZ4aG1rQ0pKVk8wc2NmLVZtTllneU9SS1dXb3FnTzhzZ0FVQmdaZXZpQnpjbUdKdnRMSnE5ekxJNWVnOUVIREhvRFRMWU9vUUU3SmhzYWs5V2Qtb0tndmp0VjlTRWo2ZGQ0UUtqNVFNakxMZA?oc=5",
-   "quando": 1797444164,
-   "titulo": "Petróleo Brent sobe ligeiramente com mudanças políticas nos EUA e em Israel em foco, em meio à redução do prêmio de risco do Oriente Médio"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Berlinda News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbFJxMUM4Y0tHQjVYNVdEeEwyWjZQSmhPV2Rra0dTYUlRTmp2MmtVTUpJZk83bUNaRjZoeHVXQ1RJdWp6M3EyZnVOamZzUVh5eGpfVmlMYVNvOXVyb3RZVHY4THhXN2VxNG9tdUF2MEtkUDl1dnVSVGlndHNhUmx4MUtxZXMyZWh2eTBuOGZSV0lzWDRvM25zbm00NVBwUWVoOTY1czZNZEZLRUE?oc=5",
-   "quando": 1797437146,
-   "titulo": "PRESENTE DE NATAL?: Gasolina fica mais cara em São Leopoldo e chega a R$ 6,49"
   }
  ]
 }
