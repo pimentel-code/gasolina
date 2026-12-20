@@ -1,5 +1,5 @@
 {
- "em": "2026-12-20T00:15-03:00",
+ "em": "2026-12-20T08:37-03:00",
  "itens": [
   {
    "etiquetas": [
@@ -18,6 +18,15 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazJwQ29ZZDF1NmtVcmRkNm9mSTRxT0tQWWJIdEwtNUtvNTY1Xzd6RWV0VVFxYi1kUkttUE5RUW11dU5mX21oejlONldodkFNY2tEQzRVUDRSYnFvbnhtUnE1OEVhYzI3ZkNZR3duMlN6OWx3VGpPWnBNcFVlYlVnVmVTaXN0SkxfaEd1dG5lZzFVTVotZ1k0djJnOVFub28?oc=5",
    "quando": 1797720451,
    "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeE4xblRQa2g4ZXhHYjBQYTJ1aF9QdnlIMjhuTEc5M2hibFlyMEYzZUV2R25JYkRQaTU1M0RSRHhBZlpZUno3YkpQUUdnRlFKQjRTRXlVWERVb1ZKcV9tZHZ1b3VIMVoxUTZ5TFlfYzFyaEhva1dadUhwYk5XckdqT1pPdnZSRzBrNzNrUl9KaVVlRzVPQWxXcUJBN1ktemtpYUdUbkduZ293blIzVzFVeE1XRXQ?oc=5",
+   "quando": 1797720451,
+   "titulo": "Cotação do Brent para entrega em março baixa 0,03% para 70,69 dólares"
   },
   {
    "etiquetas": [
@@ -75,15 +84,6 @@
   },
   {
    "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2xsZ0ZSUi1obF9HUFBFazlkbEdDUlp6R2VzM0ZKUGZZMnlETEZwYWtxOWY3cEZXQnoweTNBNS1UN0xrXzJoSXVxZmhOUHpuSXE5UmhZXzRrSDQ3bDZRamZUcGV0emRyalUzYkwzZUtzMTBVbV9UaVJVQnRyT3MtVlR3MHA0LTBzQUJ1MWEwazRRd2lfREZaV2VDYVdqd29mZHd3SDF2YUVqUQ?oc=5",
-   "quando": 1797687141,
-   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção"
-  },
-  {
-   "etiquetas": [
     "Impostos"
    ],
    "fonte": "BNT - Boca no Trombone",
@@ -93,12 +93,57 @@
   },
   {
    "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "bntonline.com.br",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0ctbFRHNDZRTlgyOG02SWxLcTJBY2kxNzBaN2JWYm9TaHc5alB2YldTTE1veVVKRnR1MFp0RnRPMHFWWXZQWTZ2U09oWFEwSzhwSzJUcTdmNnV0UmdBU0hTVVhEb0xZT0ZFVXlleXhiOHdlaXVvb25zcDkwZ2MxbVRYQ0FjUVBqS3JMZ1BHZlNPM3M?oc=5",
+   "quando": 1797685200,
+   "titulo": "Gasoline, diesel and gas will have higher ICMS in 2027"
+  },
+  {
+   "etiquetas": [
     "Etanol"
    ],
-   "fonte": "BOL",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPd2UxYk04V2EzS285bWJia0RDVmc2bUNjSUViS215WXRGc2xVd2VGUHNLZGxTbEZsVmZhZWNQWnN3X3VHRWN1aThRaFhsLUoycWR5Mm5OTncyRllGbTdsVjRMLXZQeFQ5cXlYWWNJZmhjcVlTeUswR2lST0tVTGtKVmVBOEUzZFA3WEJVSTVQalppZmVacUJ5QThsZVJGcGlBYXpzV0ZhQkw1TG9NRU9lbDhhSi1fNU9GMkhhSVhvckLSAcYBQVVfeXFMUHlVcWU5dWxnOFhiRTJTNzBacUE3YjNCVmhOa3JGTHI1Z3l6YTZmbHFqZXpQelF1ZUxMc2d5bEkyS3dHMzhGNkUybkNTUXp4dGduTzZuNFVHR2tPOXhmTDAzdmVpMUFXYlRHdDRySXlzUmRQZ21BU0FWWnJzUjhrVlc2dm9rVzZfTVBqNEtZYTdjWlhDRnBxb3d5dUI0Qy15TWpGWUNHS1F0RkFuREQtZnpkNkxQbGd4bkZXaEFmbUlUWFNBV053?oc=5",
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV0FvNm1jaHBFY3FLdXlFRFJSVTdpbnpGd3ZkN2JIc09rTElNNkxwejNOZ08wbEZKOGIydTdJMzQxU0xZLUluVnEwYU03VGpETTRHRjRoOWJ2OExkVVlzNDc3VXFsZVRJUk9WLUFlQ1hpZGp2U2x6Y2hzMjI2RVhUZWowaVhjVTZrZDdkZEFFYk91Qk80LWRaUUdScEJzblBCcWo1M3NTTGpqSHcxZnJSZlQ5QVY4cTRzQzA1bHNaRDQ1LU5fZnlTa0hFUFdlaDdkOFdDMVhWWTctbHR2aERibXRNcXk?oc=5",
+   "quando": 1797684660,
+   "titulo": "EPE projeta 10,4 bilhões de litros de biodiesel e 23,5 bilhões de litros de etanol hidratado em 2026 no Brasil"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "CPG Click Petróleo e Gás",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbHdpMDdiSzlyaGs3Y0xKc1dIai1uX2V5MkZGTm42SENVSFdoX0VLNU1ReUFSWmdsSUhhR283WmVyMVBjZkVtc2xjNW94NFZRazZHNTROTk9CMjNlc2M4LXgxbk5zbHREckU3Mm82d3hGS3kzaGZQWHZmdnF5cEcxRE5NSHRMbnA5RGUwZW8yMFBMdVJiOTVQOURWamlJdXliYWxNVG8tMTdMdUpZdHBvTzVmNkx4R2NiOGpQNE9PNnhKdmVzeUJOYUFWY0ZiMzNQV2luQzdGZkZjQTR2Zi1YUjFzNA?oc=5",
+   "quando": 1797684540,
+   "titulo": "MME diz não haver risco identificado de falta de etanol anidro na entressafra da cana mesmo com mistura de 32%"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2xsZ0ZSUi1obF9HUFBFazlkbEdDUlp6R2VzM0ZKUGZZMnlETEZwYWtxOWY3cEZXQnoweTNBNS1UN0xrXzJoSXVxZmhOUHpuSXE5UmhZXzRrSDQ3bDZRamZUcGV0emRyalUzYkwzZUtzMTBVbV9UaVJVQnRyT3MtVlR3MHA0LTBzQUJ1MWEwazRRd2lfREZaV2VDYVdqd29mZHd3SDF2YUVqUQ?oc=5",
+   "quando": 1797633667,
+   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "UOL Notícias",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeDY1UHNoM2dTdHZnLTlYeGR2X3NEbExEZ1c3ZmtMYnJ1Sms1WlQ3cTViQ0toSmxfYWwybnN4TklVaVZuZC05b3NaYVQ0X3B2XzlIeVJUcVF4UVo0azctUC1BVGUtWGdjSi1qSmhtT25WbFBWdEtRVVkwaWhSR0pXYU5XbTRhUzE3TVNGM3NRZGpEUm9aSHBpZjZGeC1ING1Md2tveklaTnp2R2JkZXlGTDZUYlhZYnEzemlTaVFINXZXWmFuQ3l0WUJ2N2JNTWZaS2JfMjl2Z0hXMEdkZkk3YQ?oc=5",
    "quando": 1797632460,
    "titulo": "Cepea: etanol hidratado sobe 2,51% e anidro avança 2,38% nas usinas paulistas"
+  },
+  {
+   "etiquetas": [
+    "Petrobras"
+   ],
+   "fonte": "Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXAyTXF3Uk1vTEVtTVdQSmIzR1VSZm96S0QxcGpOazJyWDZwR1VIRGRCVkVHYzZvbTlxd0NlMkh5U3BiSWRpb3BBcE1kaF92c2NKT010a01DSENHbjVTVmpIMUVOSDVDMVNDT05FVml5VDA2U3c1RjUtV3AyMDFTeW5mOU9fYzZxZmFFUEdFdmYtcjI2a3ZHQmd0RGtFMWhyRFlaOERVM0NMenYyZ1E0?oc=5",
+   "quando": 1797631845,
+   "titulo": "Petrobras obtém terceira decisão favorável em disputa por indenização"
   },
   {
    "etiquetas": [
@@ -126,15 +171,6 @@
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUW9qS1lLbFZuT3hIbkNDbGlPYkxRQ2dCNjFnYzhNTEllZG10UC1oWVpkalNWYmpFNXBpelpVRkVyRmxYMHFDU0VFMlZLSzdYTXZ1bVg5VzlpMGtxNmkyM1RjcGtsSkt6WWR4c09vOE9SVXBubGZ2OXFxOWhMX1RPcWpybTdFU04xQ0l3SlpLaGEyQ2ZRMGhJcWxrZW45ZDBGSHM2V19wNVFPMFNwMWpDN3pxNWNodlgzQkYxU3Z1eE82T3M2UUpoaW45ZC1rV2NYNW15aTdDQk1Bc09ObFhPTG50QjU5dDg3RXNObUtVSDVBZXpNa1HSAfsBQVVfeXFMUDBqeGtQTmVYYUhKR3Fxa1JBLURrdWJOUHhNOEhFQ25QazlMYVNYNkRyN0JFbWtvMnVyY3BHM2lMZF9vQXR4RlZSaW5fcVU2NVotTWUydjFnNXZCdW1oYnBnQUhjWUNuRldwVkc3YXNZQVJ3X0FYTW5RYlhPSl9nZzFTMnR3RnpLeVBiZFlOcWN0ZmRHMmNJb1A2b2pKVTVvUTNVTi1qcXR2aUEwTHBiYVBhMFBQV3k4NmM3UkE0SU10ekMzb1NYekJyMFU3ZkNnbnV5cWMxZDAyZzBHbE0yWnNDOEpzS2htUnMxeHJtQlB5VDdlNHRvcmR6bGc?oc=5",
    "quando": 1797629456,
    "titulo": "Etanol sobe 3,18% na primeira metade de dezembro; gasolina e diesel caem, aponta Ticket Log"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "CPG Click Petróleo e Gás",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVGhCcmpOMzI3dEhOdGRfLXF5bm5QejlrUXNDZWVfTWs5S0hqSUZTX1RpTjl5STFCLXo2Qm1iUHNRb2RFelhLMjlKM3dOQ1VmR3hEN3VFMGVxQ2FXUzB1Y1dFd0t0al9jNk5Fbm9FQWRfVGl0UVhUeHhrTHNoQlJVTEhpb0J1aG1GVjJOamRLLTdISlJvSUQzYTdXeEJTQjVBTl9TRTFmemg5S2JCX295b3JEVVo4LVFnem14MFZHdFFJbm16UEZxb3BXTjh0T2dvei1xNWl2aXE2d2tDYUhUdk1RSXJzd0NjYXk5TldLQjA2UQ?oc=5",
-   "quando": 1797627480,
-   "titulo": "Navio de apoio Bram Manaus, contratado pela Petrobras, é lançado em Navegantes com investimento de cerca de R$ 450 milhões"
   },
   {
    "etiquetas": [
@@ -232,46 +268,10 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDM2eW5zRERpdXo4eGotN1FTSmY5RHE0TEJCTlZEZ1VQeGJpeVo2TGl2VEtFZk95MUJIUmJNM2gwanBCZTJmNTFSS202QXkwbC1pLUVwcThCQUw0YXhwb1c5dXVOSzVoX0laNmRuY1J4dzFBeENqLVhVWG9UX0tHMmkxWUtEY21GdHZxa1hETFdzVFVodERGM2VKa0hfVnFheTE3dm1panE1Rkx0aENPVW1udHlpZ0hfVDlR?oc=5",
-   "quando": 1797595117,
-   "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzN2SDFKVnk4SGNId2t3dXZBVHBycTVORzkwUDBvUXc3aGZIVXlnYUJSYXA0ZDFKWmhlQmVjQXpIdEp0QVc5NWRScnYtSXhnUndZSXZJZVJlV1YyT2R3RVN5LWZpRkVQc1NJUEVHVVhhR2Zadjk1WVpLQXJaMGoteWRsMm1wN3loREdHNThTV3daUG90RGNRQlYyaTRkajNwWVpJeHFCNUdqblhTVXFQVXJfU2cyalNtVU1FejJ0NDF5VklCYnhqeUdmc2JwQXY3NDNDb0o2OUJIOUVMODFSeU41ZW0yQQ?oc=5",
-   "quando": 1797594360,
-   "titulo": "Brent está próximo de US$ 90 com ataques além de Ormuz - Times Brasil | CNBC"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT2ZESHpoaGgxMGFVdVU4bW5NT0QxYVhDSVVsdGlxbGF3QmVsamQ5d1l2UGtqXzJ0UWg5TXJjdDVoU0tDT0tBOWVZYnVIeXA0OUxxbVFJcGdVNk5WUzJkVFFQYi11d0ZrT0FndFhrZ0xuWlVTYVZQRFNZZ1FaT0wzV3JlVndkMjdtelJJdDhtZnc5eElJVW9yU0YzZGl3SlJmaDFfamVtajhVeWU4aWJDOFljY2lyd0NzVnBYMzk3bmJ4RVI2RGc4NTJXUl9qSEs3MnZSTUdtMl80WV9VSnJsbzZ0OU4zQmM?oc=5",
-   "quando": 1797594360,
-   "titulo": "Petróleo Brent chega perto de US$ 90 com expansão dos ataques a petroleiros iranianos para além do Estreito de Ormuz"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWVhOTJwOUFVeXBWMEdoT2tqNkhZMm92TWhNSzRraW55RW1MMmdEclZyajZ1YjRpNkpVanhfUzZVR2l4em5CbEhYQU9rMUd6OFphX0lMdmlXWXRFNVF3dkt6aHlRUEs4bDYwekJkVl9sM01WeHo2NU9LZUFybmpFWEFkZUJ3WlpKOTN2eU1PODczNEhPeFRfREYwVGg2bDBzbHQ3bkJIaU5heUpjTktXakhMV2xJcDZsbmN1aDAyRjdDUGdYamdWSG1n?oc=5",
-   "quando": 1797591644,
-   "titulo": "Petróleo hoje: siga ao vivo o valor da cotação"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmMyMk8tWWtqNktlYjNCMXYxSzg0bTFIS2l1WUtvbmgxTlpFVnpZeGkwQnlpRTM5dnViVHQ0UlAtYTNGWXlPcjdXMDZmbWpBTk1mSG92SXd5QUVvYXJQQVB2M1JGSEZVM3dQSktLLWdWNEF1anFOcGI3c3BXQ0Fuc0M4bzNJZlRFUjhJN3JhZkpVbVVVMG5iNmRzMC16ZkdRQ1c2ekswTjNKalY2aXJBQ0VWQ2EwZ1k0OUxZ?oc=5",
-   "quando": 1797587937,
-   "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano"
+   "fonte": "Agronews",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWWtNUTFNM1pseWt0dzFBcWJVWHFpb1I4cDJWNGREYmpveFdjOGhRWEEtTW9EelZyYWtWc19IMm5hT1VwMFhqQ0FDclNnb1Q2WVNGekc2STNzZTRUWS1zZVBaS24yVkRpQzZzNVdST3hzd0xzV2Z3bWJUZTVKUlh3Wk04VEgyNHVYZ09PR1Iwdw?oc=5",
+   "quando": 1797601413,
+   "titulo": "Soja rompe US$ 12,60, dólar despenca e Brent corrige a US$ 88,94"
   }
  ]
 }
