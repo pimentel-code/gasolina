@@ -1,6 +1,60 @@
 {
- "em": "2026-12-19T11:55-03:00",
+ "em": "2026-12-20T00:15-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVEtTYTY4TU1SZXZvd0RTSGtkaGJZbWxnZFRuRVFGVGVocENTaHIwcVBpMUNRWXJfRkNQMk9KbnJVRklsUFE3VndNb1pMb1FncXZINzdaVjBQbnRka3ZJQ3QxQkhRb1hGN0p6NC1YTWkzbWQzY005TTZVNGdiaHB0RWh4eWFORms5Nk9LUVU0cUxYRS1Rb1hIUXk1Zl9nUkpvd21acA?oc=5",
+   "quando": 1797720451,
+   "titulo": "Preço do petróleo Brent cai mais de 6%, para 96,89 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPazJwQ29ZZDF1NmtVcmRkNm9mSTRxT0tQWWJIdEwtNUtvNTY1Xzd6RWV0VVFxYi1kUkttUE5RUW11dU5mX21oejlONldodkFNY2tEQzRVUDRSYnFvbnhtUnE1OEVhYzI3ZkNZR3duMlN6OWx3VGpPWnBNcFVlYlVnVmVTaXN0SkxfaEd1dG5lZzFVTVotZ1k0djJnOVFub28?oc=5",
+   "quando": 1797720451,
+   "titulo": "Preço do barril de Brent cai 6,45% para 27,69 dólares"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT3gyam1xcDloSFQzRnVVWmZfVkd4T1FiN1Z4RDNCaXdhZHFRUzRNN2UzRnlodWVMQ1NiNkVDODRFVjA4SjRuX283RW8tZE1CRmxYem44Uk1Nb25ScXBKdkQ0ZGhMVWxnTWRQTHFRTHlMTmt5NGhDdEtSeUZLQ05YT0c0ZmVDUQ?oc=5",
+   "quando": 1797702000,
+   "titulo": "ICMS dos combustíveis sobe em 2027; veja novos valores"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "bntonline.com.br",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT01kYXNXOW1nM2J5TDVILTMwLXVjenhwSmxtbV91VzZfUTh1RTdWWUUzakFScWJSNWJYM1pFRDl3WjlpaXQ0Y1NPM1c4TFF1M28zSXM5SXlPczZzc21lTmthYWp5MnpfeWJpV0EyVUVRRmhvNkVSOVc3VF9YY1Jla3dsRmc?oc=5",
+   "quando": 1797702000,
+   "titulo": "ICMS on fuels rises in 2027; see new values"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdC01bGF6bXJ2Ym9lR2ZpZ0I4TVgxSWlZZkxHdnYxNlNiTWFHejIzek40aTVxdjBRcUdRUXJGWTRLaWVoTk1vdUtXQjI3dzB3aG1JcnNxZzlzSHVTQ1RwRGVPcHoybHpIMmxma0htclU4WkY4R2poT28tMDNUaXlzYmNENEtKRjYxVzJEeWFaNlJyVXpXVzR4MmU0QmotYkozcDdlR242c1M?oc=5",
+   "quando": 1797700543,
+   "titulo": "Petróleo Brent cai 2,4% para mínimo desde o início da guerra"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "MZ Notícia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQUtPREVQQTh1Tzdia3piXzZuVWdzM096bHozVmJSRTRfbUQ0UDhJRDhZdFdiRUlKMVpUTnpFelFNSzIxUjV4N2hhemRpY1dUS180UlIzejh5ZWNVOUl3UlY0emxTd1ViNkFiUGgxQnVoaUtKUkRzSTJDOV9LWHZndk1KZE94YzF5TngtaUtfTnM0VXM?oc=5",
+   "quando": 1797695364,
+   "titulo": "Gasolina, diesel e gás de cozinha vão pagar mais imposto em 2027"
+  },
   {
    "etiquetas": [
     "Impostos"
@@ -14,19 +68,28 @@
    "etiquetas": [
     "Impostos"
    ],
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tZE5Rd1FMTHBocWJUR3NRX1MxRVVsbTB3akF0c0l4VWhYd1NlelQ0dGJUbGxKMFBYcHpkMGR4cVBsZC15VlJ3NlBzVXpxWmdCQldud0NoMVZySzdmdmlWWXFIZ0JRU1QxNVZsRzZrVktqSFVfT3ZHb1N3?oc=5",
-   "quando": 1797685200,
-   "titulo": "Gasolina, diesel e gás terão ICMS maior em 2027"
+   "fonte": "Portal N10",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa090R3FLMkIyWmp3OUtsd2dLR1YyRG40MmhiTjR5UGw2MlYzOTdCLWRJWGpRd2NIOEoxeU92bnBDX2pnTXVwSWkwZl94UzlfdklGQW16bHJmcDB1SFpvY2Fway1PWVNOZzVHalhsbnNuLWRBUml0WklGU1BMakl6YzBtZzFKTmxucC1ldXpPeGR3U3phb1FLOXFWYUhzQQ?oc=5",
+   "quando": 1797689816,
+   "titulo": "Diesel, gasolina e gás de cozinha vão ficar mais caros em 2027 com aumento de ICMS"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2xsZ0ZSUi1obF9HUFBFazlkbEdDUlp6R2VzM0ZKUGZZMnlETEZwYWtxOWY3cEZXQnoweTNBNS1UN0xrXzJoSXVxZmhOUHpuSXE5UmhZXzRrSDQ3bDZRamZUcGV0emRyalUzYkwzZUtzMTBVbV9UaVJVQnRyT3MtVlR3MHA0LTBzQUJ1MWEwazRRd2lfREZaV2VDYVdqd29mZHd3SDF2YUVqUQ?oc=5",
+   "quando": 1797687141,
+   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção"
   },
   {
    "etiquetas": [
     "Impostos"
    ],
-   "fonte": "bntonline.com.br",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0ctbFRHNDZRTlgyOG02SWxLcTJBY2kxNzBaN2JWYm9TaHc5alB2YldTTE1veVVKRnR1MFp0RnRPMHFWWXZQWTZ2U09oWFEwSzhwSzJUcTdmNnV0UmdBU0hTVVhEb0xZT0ZFVXlleXhiOHdlaXVvb25zcDkwZ2MxbVRYQ0FjUVBqS3JMZ1BHZlNPM3M?oc=5",
+   "fonte": "BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0tZE5Rd1FMTHBocWJUR3NRX1MxRVVsbTB3akF0c0l4VWhYd1NlelQ0dGJUbGxKMFBYcHpkMGR4cVBsZC15VlJ3NlBzVXpxWmdCQldud0NoMVZySzdmdmlWWXFIZ0JRU1QxNVZsRzZrVktqSFVfT3ZHb1N3?oc=5",
    "quando": 1797685200,
-   "titulo": "Gasoline, diesel and gas will have higher ICMS in 2027"
+   "titulo": "Gasolina, diesel e gás terão ICMS maior em 2027"
   },
   {
    "etiquetas": [
@@ -122,24 +185,6 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ2xsZ0ZSUi1obF9HUFBFazlkbEdDUlp6R2VzM0ZKUGZZMnlETEZwYWtxOWY3cEZXQnoweTNBNS1UN0xrXzJoSXVxZmhOUHpuSXE5UmhZXzRrSDQ3bDZRamZUcGV0emRyalUzYkwzZUtzMTBVbV9UaVJVQnRyT3MtVlR3MHA0LTBzQUJ1MWEwazRRd2lfREZaV2VDYVdqd29mZHd3SDF2YUVqUQ?oc=5",
-   "quando": 1797623576,
-   "titulo": "Petróleo Brent cai 1,5% devido a possível aumento da produção"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeWg2M2k0Y3l1OFp5MWR0WnNHdHZ1QV9YOThqY2ZwOVBnMzFPUVB3b3p0b2VRSG1zZTF1Y3hTSnpVU2VNb21oMHdVZ0Jab0hBQjZZLTUzY2RnS2NBV1ZoaXliandYbVZERkRmaDBGcVBGbVFSck55X0wyUlBiVE03QU1lNjR1c05pSnl1V0tGOHR2UEh4emoxZXhDb3J3ZWRfYTBTLVZETmF0dVhTUFczUmFIMW9ucXphZUpXc3pDeG84N00?oc=5",
-   "quando": 1797623576,
-   "titulo": "Preço do petróleo Brent cai 1,72% devido a receio de regresso da oferta da Líbia"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
    "fonte": "BPMoney",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZnZNVm0yVndtS2tSSjhiQm14NnMzRXhPTjRrTzZHSzY5MFd0X2NGcUxRZVZXN1JEMzFVaE9yREdvYy12RFVuc2l6UHJMc1pJazJSTzcyWU1kLUpVOWpmQjdvREE2dlFhbUZJZldaa3I1dl82eDB0WWlnWFlSblJTWDl5S3BEZ1JvdThtSmZTMnB2TFNYMFFRQWJHcVZYZw?oc=5",
    "quando": 1797622300,
@@ -187,28 +232,10 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "Petronotícias",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hfN0VQRUUwRTdvci02eTRfMmpKS3ZuMUZzZ3dwWUg0bFE3dkZ0aDhYS0ZFQlVNTTFROUMtNGZoakJScVc1RFc2eXZxa1hqQmF0clEyVmd0d015LUFteTcxRGxEcEpBQ2k3TjFHclRKUnprVjVWWUFwbFpTbWJINHlBbzRfYTlMcTZPVEpzYjhmYW1NMFhTaVBPUTItU1BFSUx0MGxLVWxvUHdQOUxCbExEcERWdmU4eUtXMHdB?oc=5",
-   "quando": 1797602400,
-   "titulo": "BARRIL DO BRENT VOLTA A SUPERAR US$ 90 APÓS NOVOS ATAQUES A PETROLEIROS NO ESTREITO DE ORMUZ"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
    "fonte": "RTP",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORDM2eW5zRERpdXo4eGotN1FTSmY5RHE0TEJCTlZEZ1VQeGJpeVo2TGl2VEtFZk95MUJIUmJNM2gwanBCZTJmNTFSS202QXkwbC1pLUVwcThCQUw0YXhwb1c5dXVOSzVoX0laNmRuY1J4dzFBeENqLVhVWG9UX0tHMmkxWUtEY21GdHZxa1hETFdzVFVodERGM2VKa0hfVnFheTE3dm1panE1Rkx0aENPVW1udHlpZ0hfVDlR?oc=5",
    "quando": 1797595117,
    "titulo": "Petróleo Brent recua para níveis pré-conflito ao cotar-se a 71,82 dólares"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTk1rYWVRRk9IdGtXYktVYWMxOHIwa2xUQmVzdm50ZlE2Q0owUkxybFNEeVBGTWJ3eTZNRFdHU1NoZXZlUVNPSk05ZXdCWjBMVTZtWmdHTVF0SU5BQUF5Z3JZMzFLbmhMVEpkc1pPaGpZRDZGR1NST3hTZms0TjFwbjhxaGJVbUJQQ1R0Skg3emJIb2JWeEtjTjZxUXZaU2NzX0tDZmVCQWs?oc=5",
-   "quando": 1797595117,
-   "titulo": "Preço do Brent sobe 2,64% após medidas contra petróleo russo"
   },
   {
    "etiquetas": [
@@ -221,12 +248,12 @@
   },
   {
    "etiquetas": [
-    "Petrobras"
+    "Petróleo"
    ],
-   "fonte": "Portal do Holanda",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOWRtLWtrbWV6VHBxRUZTTThlLU96Z0JtYmI3QTZSTW9ORVRXaENnVXVjSHM2azhSTEJ1djNDSGs5RjJHeEJJNG1jS3lJeUc4Q0NHclNLR0Z6QTdjM18xekJXMWV2ZzdnblR1OElod1p4TEZaR2htUDJwOHQ1NjFScGQxWHhhNkxQNTNKalVPS3hUQjZBWHVEeDdtVnJSbV9Ub1pJemlWMVE0RGtKazNIclJyT0czRjRSZEdqODNISDBQSzhoVTJNRUZFMDh4dw?oc=5",
-   "quando": 1797594000,
-   "titulo": "Seagems assina novo contrato com a Petrobras e soma US$ 837 milhões à carteira de negócios"
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT2ZESHpoaGgxMGFVdVU4bW5NT0QxYVhDSVVsdGlxbGF3QmVsamQ5d1l2UGtqXzJ0UWg5TXJjdDVoU0tDT0tBOWVZYnVIeXA0OUxxbVFJcGdVNk5WUzJkVFFQYi11d0ZrT0FndFhrZ0xuWlVTYVZQRFNZZ1FaT0wzV3JlVndkMjdtelJJdDhtZnc5eElJVW9yU0YzZGl3SlJmaDFfamVtajhVeWU4aWJDOFljY2lyd0NzVnBYMzk3bmJ4RVI2RGc4NTJXUl9qSEs3MnZSTUdtMl80WV9VSnJsbzZ0OU4zQmM?oc=5",
+   "quando": 1797594360,
+   "titulo": "Petróleo Brent chega perto de US$ 90 com expansão dos ataques a petroleiros iranianos para além do Estreito de Ormuz"
   },
   {
    "etiquetas": [
@@ -245,33 +272,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmMyMk8tWWtqNktlYjNCMXYxSzg0bTFIS2l1WUtvbmgxTlpFVnpZeGkwQnlpRTM5dnViVHQ0UlAtYTNGWXlPcjdXMDZmbWpBTk1mSG92SXd5QUVvYXJQQVB2M1JGSEZVM3dQSktLLWdWNEF1anFOcGI3c3BXQ0Fuc0M4bzNJZlRFUjhJN3JhZkpVbVVVMG5iNmRzMC16ZkdRQ1c2ekswTjNKalY2aXJBQ0VWQ2EwZ1k0OUxZ?oc=5",
    "quando": 1797587937,
    "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGpOQmNfRjllRTJyME1EMzVIM0F0TVdGZkNpUWlmNXdKRzhDMDdxUC1PSjRvX1RlQXU3THZpc2VPZE52MTZ5bjhFOFZYR2RPbzFUcW9xdDBfWE95ZlpmWkN0b0lucE5lcWFjVUJua3RXT1ZsSG44RzVWRHdORWRpNHFLU0g3ejBmUVBUazRHRVBWTlZDTlE?oc=5",
-   "quando": 1797585526,
-   "titulo": "Preço do petróleo Brent se consolida perto do suporte em $87,51 à medida que a pressão compradora diminui"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52aVhXTU9ycVdJOWdueUQ3MXBXcl9aVDVmUllvR2NWcGlkbi1zcmNTcXBpQkxheV9DT0dxYWEyRzNUOWZiOWZMLVlBRXRKZlNJWl90UllLbURaR2tydVJkbmdaTEpYRGE0U3kwSkVHZ3Y1UHRDVEJLUA?oc=5",
-   "quando": 1797581938,
-   "titulo": "O petróleo Brent se aproxima dos US$ 90, e o Nasdaq sobe mais de 4%."
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3BmT3JBc2hQTUctVGdOVDZLLXQ2OWFpazZtUzBtandvRUpnam9fSkNDSGZoLXNONS1rX2xweV9kZ01qSkFwUG9CcDJvODlEeWV4VFpVUDdhTjMzdGZCdU95c1BUdHJrS2RnN2wydkZLNTRDZmg3UVBMak5tLTNJZWhUMmd3VWlVd2NGYnBEekxnRHM4SE5xWWxjbGN3c3lGdExxQ2Z1aW1lWE5MUm9R?oc=5",
-   "quando": 1797580937,
-   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares"
   }
  ]
 }
