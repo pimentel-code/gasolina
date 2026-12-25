@@ -1,6 +1,15 @@
 {
- "em": "2026-12-24T19:47-03:00",
+ "em": "2026-12-25T08:34-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Times Brasil | CNBC",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNczBVYVRKSjNaTnNjbkprakxMMDRkeHhwSU1TU2FiUVkxblVnV0JRRlp3cTQ4NkdzTW1MN1pxYjJGeGViQzctMUN0b0ZrZWw5eGJrd1FfRWMwV1JVb1pmS1NRWEU3bFFtMm1fSEpQUDVXM2ZIZ3R6VHAxT3lnVk9iOE1hTlM0MjdfczBjQlR3cVJHX25SNVBabWlJdHBjYk5mZjA2Mms5QTNKTlNYbzBxRXI0VWVRV2dlZl9GckoxQ0lFaEp5?oc=5",
+   "quando": 1798154100,
+   "titulo": "Desoneração dos combustíveis vence em dezembro e abre primeiro desafio econômico de Trabuco"
+  },
   {
    "etiquetas": [
     "Petróleo"
@@ -66,6 +75,15 @@
   },
   {
    "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVHFjYXNVSDRzZXd0ZG1vX2lJdnh4UTRVUFRkTmN1enhmQ3FrYUNVQTdKYU1kUVdBMWIyREJIOHVBbFQ5eEwxS293X0FXcHpGTnZZX194NVUyN1VUTVE3eGtHUFpLZzZZWHR4QVpnajRvM3FJM2NWWVgwVDRlV2QtdGd1dDg2X0ZiSVkwWWZDb1Z5VjIzWDJRd1d4ZzZIdS1QZnl1X1ZaTWxXMjRRUlE?oc=5",
+   "quando": 1798136883,
+   "titulo": "Barril de petróleo Brent cai 5,64%, um mínimo desde março de 2004"
+  },
+  {
+   "etiquetas": [
     "Impostos"
    ],
    "fonte": "bntonline.com.br",
@@ -90,6 +108,15 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFI0VVlKT3I5R2FlN1F6X2tTbmJwQ251TGpBVC1TNjFnd2lTOVFFNG1UNS12YWFwcTA4SFB4b1dmLXJGNFFVdnBveVVlV1Vra0dpTmwwb05vQVhoNXc4QWxYQjhUM0Z4UGJhajhtZ2NiUnEwR1VfRG9ZaFBtMWJOOUVOZS1QbnVSdU5QNkRtSDEycURFbDc1N0FqZ19DalRIMXJfejE1b0F6d0U?oc=5",
    "quando": 1798121409,
    "titulo": "Gasolina da Petrobras está 18% abaixo da paridade, e BTG vê reajuste mais próximo"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "FinanceFeeds",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJWnJrSmlSUFpTcHM0YzNHclZ1Yk9XLWxKdWVhVm15ZWVaWFZXUHJLekRFZHo3ZkpMUTFkN1otLVdJclo5NjF4ZjZURW40WXNucV9kdXpXZHAwMU9NU2ZHbC1LbWFsTnpLTG82dUtwdTk?oc=5",
+   "quando": 1798119611,
+   "titulo": "Petróleo Brent cai 3,5% para US$ 90,65 após Trump descartar ataque imediato ao Irã"
   },
   {
    "etiquetas": [
@@ -133,6 +160,15 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaDk5Q0JyWHhPa0tQSGgyNHFLQ2tnaVhMYjNFMnlCdFZyZ2NPcEFyMUxTZkRNX0k5UWIwZzhqRUgzejczcjFFWXA0c2I4bHA5c0V0M1lzZ0EyaVItY1pkMzRsVXNENTNUcE91YlJ4LURwZXZkXzBkU1F4MzhpbWpUTW1tWS1kbTlsakNOcDE0dzRlZWlQbWc?oc=5",
    "quando": 1798103994,
    "titulo": "Previsão do preço do petróleo Brent: expectativa de movimento lateral entre o suporte de $88,97 e a resistência de $90,94"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jYklUUTNkdWQzSEFsM2g5OWpDOGg1NmROSnZfcFNsX2VYOVhpSXZPUHd5RjkxektZZEJCWURiUEZmdTRkaVNqZmRxYnFPcDRkODVYaUI2TUVwOElkTGZTOTR4QndwQQ?oc=5",
+   "quando": 1798102578,
+   "titulo": "Previsão do petróleo Brent: Goldman Sachs e Morgan Stanley veem preços menores em 2027"
   },
   {
    "etiquetas": [
@@ -231,42 +267,6 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHR4MV9lNGxySVNQUWVMMU1SYjJHaEdYTTdaWnBuWFFOR0FhOTB4UXBTT2puMGlxUkFGWmJ5NVFwS1ZZMmN4ZVhndEZzWWROdkZjeGdlai1fM2RtOG5hNXdVcm90MWtlR0ZwYTlYSGdaSlhPNVpvVEdrSktJd1VPdnJ6SzROc2pSRDN5S05QMGlPeVdCNkJvNFNFbkV0UE1jSS1faXdWU1VSYjVCUGFPeHNneUwtOW4xN3lBc1VGZw?oc=5",
    "quando": 1798060560,
    "titulo": "Sob pressão do TCU, Petrobras amplia prazo para cumprir parâmetros de preços dos combustíveis"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMWRCaUtfbW9VUW13N1Z1TlFod2lJWXltVDkyRlo4UUtGX2xVTlZyanYwVW83QWhkQlF2bDN3SFY0M3prYllNUHFyQ2M3Q3plUFZWSlZJYWVWR3VKTUxka3ZsUFdnazllbG9EdV9LYmR5c2VURmtsZmVFVU1iUDlRb0R1WW1aeUZ0Z1UzSFo3bzhHVE1iQ0E?oc=5",
-   "quando": 1798060418,
-   "titulo": "Petróleo recua 3% após Trump descartar ação militar imediata contra o Irã"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Times Brasil | CNBC",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRzU3a01kNkVIWTZfWDA2bE1UbTJpWXk3R2Y2cC1EaTE5Y3QwVHVycWJCZmJMb2UxT2UxNXZuZmlUcG1ncXZVQzU2aEJVYWpSdURlemsxRVJQUWNURndoRUtxNkNEdnhqNWU5SzllU0c5Sl84ekxkeFV6aEt6elZ0dFVXM2dGQVJRNkdydURaN0J3RVVnU05pNTktTktpX1pvVkh0bGg1a2pZUFhNSWh0ck1GT0oxblgyUjM1VDNncUFHelE2NFJUcm44cGtNZw?oc=5",
-   "quando": 1798059600,
-   "titulo": "Petróleo fecha em queda de 3% após reunião entre Trump e premiê de Israel e avanço do dólar"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "O GLOBO",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOeldnVmFZVjA2b1V6ZDNqbmJsWUdwWVZNYjl1cVhtQTh5emNBSnpoQWdNR3ZMd0JxNlNKWmNkVGhsaUZ6UW9wdlFSMnljYWNIaFdGV09iVERqM01tTHN0eU5Ka2N2Y1FSX0ZHSDRyLUdjVWllQmhoOExMYWEyNjNFSlV6WnR4WFpUYzVSWVg1Z3ZwYVpNMHQ0ZnAzamNxNVhwRUlYMGhOVjN0NFRoODcwcV83WHpPR214LWVXU2RZYUFXYkpCa2oyMnQ4aS1YanJWOUFpZ2lLVW9wQmNPenAyMtIB7wFBVV95cUxPbXBKRV9UeHFKeUZWM0FUUFFVSXBUT3JkQ01hLUpsRXE1NzVqeVYtYnNPdm4wd0cxS0FkUGd2OTMyM3JHdXpndEpqTGxKdHdsVHZfdE1hRHFiamFQOWg0UnNmSW5JQXdHX3Z4czBaMDB6RGMtbDVXSlc5cUpiSnBURkNhRHBpWVE4bUxhZ2ZKZEpoNzNMYnNFWlc3M0ROVEJ4c0xTVTRQWkRMSjM2bFVYcEVXZW82NmJoQmhTYTQzLW5KX2pfeXlUanBlVkt4eHhjSjFaQkFncGRZeDluM0stVHBYemtLT20ySFFidUJYcw?oc=5",
-   "quando": 1798059083,
-   "titulo": "Petrobras estende prazo para cumprir política de preços da gasolina e do diesel"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Gazeta do Povo",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVnloZlNkOHJ1bDBnNDQydU80Y2NKaFVDdm14SkVfNWNqU2xuMVppblRzaURmSHd3SEI0RzZGSjZjMjlqMzlzZ3FEbkdvS0NMakhYMGFwQWxEM0lHbzk2Zlo3NndlWGlkRmw2dmROZm1zVU1WcU1UbFowWFE3dzBTd2hlakgxdVRPZkpvYjVBSTFNYzRVMmlLMjJZS0JCOFdza2syZV9fN01sd1p1blA0RVZGXzNIOGd5MVAtYVpCTmoxZFZTWmFPa1JFY1FpcFFEMmJ0RHFlWG4zdw?oc=5",
-   "quando": 1798058700,
-   "titulo": "Guarda Revolucionária diz que quatro petroleiros bateram em minas em Ormuz; petróleo Brent cai a US$ 90,65"
   }
  ]
 }
