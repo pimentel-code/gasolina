@@ -1,6 +1,15 @@
 {
- "em": "2026-12-27T09:33-03:00",
+ "em": "2026-12-27T20:41-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "MZ Notícia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQzZJNmlzVklVaUc2LU1ZSDBLNWptaEdPcXFMazlBTDhNbUpnVHhDQXZBVFVuYlBldWU0WFFnTUx6eFlZZUcyWWJ0NW1JdGZHOXQzeHFITW9GWEV6WW00czd4NkZHcW1GWGZwaEtKM3ZPTy11U1dYLUZNb2pUaHFwbHJiUHJ0cnRjZjkzYUhDTi1LSVFKc2hsZnh3Y1pBMVlsR1YteUowcw?oc=5",
+   "quando": 1798380036,
+   "titulo": "Gasolina, diesel e gás de cozinha terão aumento de imposto em fevereiro de 2027"
+  },
   {
    "etiquetas": [
     "Impostos"
@@ -78,15 +87,6 @@
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nMjVORXR0VEN1cG1vcEdyYktYaWlOSVFVSUU3bHc3eS1GYklOYWYtMGpaV0V0aldkZXkxMFdmTEZ6eEgtNTUzbFE4ZnNsWU1PRUY0UXUxdW15YVJXNER4czk2YnJraUpx?oc=5",
-   "quando": 1798152300,
-   "titulo": "Petróleo Brent recua 2,68% enquanto cobre salta 1,89% em pregão cruzado de quinta-feira"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
    "fonte": "Jornal de Brasília",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEtreUJvdkhyTklWZll3TFBpRW82YjlVTEp4enpyQUxPbEljVTFTdDJfbFVlT2p3b1pTb2Z6NXFBVlVaN082aTFxRE9sbGtXVnJmSndlaWRoYzhTMHZuc3pxOWFTOXB0Y3BzYkt0NE9tM044REprbmRYVXNfVEVkc1k3Yml6aUJqR0FkV1ZpQ1RfaW5pS2Y3NWF3amluUDBhd25PZQ?oc=5",
    "quando": 1798149129,
@@ -96,19 +96,19 @@
    "etiquetas": [
     "Petróleo"
    ],
+   "fonte": "RTP",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3BmT3JBc2hQTUctVGdOVDZLLXQ2OWFpazZtUzBtandvRUpnam9fSkNDSGZoLXNONS1rX2xweV9kZ01qSkFwUG9CcDJvODlEeWV4VFpVUDdhTjMzdGZCdU95c1BUdHJrS2RnN2wydkZLNTRDZmg3UVBMak5tLTNJZWhUMmd3VWlVd2NGYnBEekxnRHM4SE5xWWxjbGN3c3lGdExxQ2Z1aW1lWE5MUm9R?oc=5",
+   "quando": 1798147881,
+   "titulo": "Preço do Brent sobe 0,17% e ultrapassa 109 dólares"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
    "fonte": "Times Brasil | CNBC",
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWWVlMjczQ0Z3NzBSdTQzV0tkaGNXalRNN0ZNQ0o0XzBId1lNVGJVQ1NSaGZFR210V2hXMFktUlUxMF9sMnV1QW9zQlZ4enY2TVFsNGh2d0swWkJCRkNsbjYxWW93ZUhobGRHRWh6S1kzY0FQU2t3SXRyYTRJRkFYdDBHeVJzMzUxTmVaOG5xRC1XNkczUVRfX3lwVHZZYTFtMHN0MVJmWV96bjF4Q2tvWV91VHM4RkZIVl9aUWZvZE0?oc=5",
    "quando": 1798144260,
    "titulo": "Petróleo recua com alívio nas tensões entre EUA e Irã e pregão reduzido no Natal"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "Surgiu",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5KT0dtRzhqQ19Ha3JTRkk1alZDbnZsRHo4S1dQN3lzb1JRRkEtVmJYMlViVmJhbTZ5MEdqMW4wZWVCSnJ0RUpsUVlEZmlZRXRhNXdCWGZmVE1jV3V1T0ZiaTV5QXlwLXRUdEl4bGwxdjlOWkdpT0JsekVvZzNSREU?oc=5",
-   "quando": 1798144020,
-   "titulo": "Petrobras adia ajuste e gasolina pode subir no início do ano, estimam analistas"
   },
   {
    "etiquetas": [
@@ -195,10 +195,19 @@
    "etiquetas": [
     "Petróleo"
    ],
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ0d0TDR2YUtFR05XNlB0cTVvRXpLbVE1TzRuRzdCU2xZbHVqNzlNM0lqekhvdGx5Y0VQalFYUHEwdTIwQ1BCNC1Dc0xjcFFRVmxOaThCd1dyWGJCTGM5X19MTDRtUDcwdExLMHlDQmthdTJUX0NlQ1pjb0dwcWxMeEkyOEd6YjdPS3VDbVRhRzFiT25zT0hoRnZLUURwbndrdklQb0hFMVAzMVIxdXRobWpyR1k2MFFjZ2dpTWRYbzVYUnZON1FMUnNXdTdZdFA5bnk2Qm1PS3JpVkhFLXJBVHFlTElvNkJV0gH3AUFVX3lxTE5TNXpnOFFjM0dWZDE1XzhoLXh1NTdfc3ZrdmRBRTd1N0JvcVJWMW1PVUR1X0ZnSVlmUktIZGtWTHNIUE5EWENSY1RkUmRqdjQ3ajBVTW01dUJ5Ujh4YjR1Z3NZdllIcnN5cGNIX2dVU1o5TXUzcTBUbWZuekkyUUhBeUNJU2xvMmMwOUVETEoyVGlPSFZpbnJKZ1RFc0xpaEh3QUNLU0YxdnlsWVh0aGVBRDRyLWpPYkJrdTNzWVJsTXdjZ0dXSlh1NTZOakQ0UEh0SzU1ckdaVExsU1dBdExCRjVEbk5iOGJOM1ByZVlIRFp3aVdhc1E?oc=5",
+   "quando": 1798110987,
+   "titulo": "Petróleo tem leve viés de queda com aumento dos estoques e menor risco de novos ataques pelos EUA"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
    "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVc5MlN3eDh0U21paTBmdENPb3lvb3NBRE5Id1lGUVJrODlvbjJwdHU1bGdiazJlZHpCdlFnZWh2TGNHVHRhNGwzWmMyT2hpS3FhYW9jWXB1SGlndEc1cnNCaS1LRW1JOFVhSHhxS0ltSlM1SlJ2cjlvMjEwQVBvODVHM29WUzRzOXBGNm5VTlhyRW5GU0NhREdR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQM19Ldl9sZXRjWFZlZG84VGd6ZFRPaUQ3YXhJTXZfT1l3SWtITkR2bHVadGk4UW5jTmtXYTFrS0VKdS10TU1YZDhhSjhYdEk4UFYtZkljTl9iQmM2bk9wR2xTR0JKek5hbGc0dG5YMXFXcndINEFOa3diWjgyMEprOTdfdW55Q1JIR2JzeXh4SnVWRFkzMWtkQThZaUZZc3lkMVVMLWk3Z1Z1WWYzOWVEN2t1OXhYWVJrN3lrUTd5TnpCdGZIRnVic01WSnJUYkJWYjBVWUN3ZUVIODl0UDM3cGZiaGpKZE5fREJNYmpYWHZHQQ?oc=5",
    "quando": 1798109256,
-   "titulo": "Petróleo opera sem direção única com alta dos estoques nos EUA e tensões no Oriente Médio"
+   "titulo": "Petróleo recua com aumento dos estoques nos EUA e redução das tensões entre Washington e Teerã"
   },
   {
    "etiquetas": [],
@@ -260,15 +269,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVEtxOGk3LVZCTFlsUmhReTRLS0VZeTRfejJ3R2FrNTQ2NmFGTTdoR0FOWmtSSmNsa3BxNk9TUlFGaVpKd1VzOEVZdW8wOWNlNWd5SUZnTGN1ajh6cUN4aFRScWh1cnlKVTRjVHJBSVd4TWZZaFI2bVNEYXJlLU9ZWFlqcFR0VkJuWDN2SFVZSnROcmljQXlEUmtjLWo4V3BoakUteQ?oc=5",
    "quando": 1798068600,
    "titulo": "Bancos de Wall Street projetam queda nos preços do petróleo em 2027"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "RTP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmMyMk8tWWtqNktlYjNCMXYxSzg0bTFIS2l1WUtvbmgxTlpFVnpZeGkwQnlpRTM5dnViVHQ0UlAtYTNGWXlPcjdXMDZmbWpBTk1mSG92SXd5QUVvYXJQQVB2M1JGSEZVM3dQSktLLWdWNEF1anFOcGI3c3BXQ0Fuc0M4bzNJZlRFUjhJN3JhZkpVbVVVMG5iNmRzMC16ZkdRQ1c2ekswTjNKalY2aXJBQ0VWQ2EwZ1k0OUxZ?oc=5",
-   "quando": 1798064930,
-   "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano"
   }
  ]
 }
