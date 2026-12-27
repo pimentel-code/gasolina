@@ -1,6 +1,15 @@
 {
- "em": "2026-12-26T22:18-03:00",
+ "em": "2026-12-27T09:33-03:00",
  "itens": [
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "BNT - Boca no Trombone",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlZwSlphaV9mNXI5Z241bmpuMkxzYW5weUVZWlNEcllnSDUyLVl2RnFPQm5rSURTZC1KWWt0ZDNFdEFOblNTVHRKWnU0Tkx4Rlp6MTlndmtpMDhlbUZ3T2ZXMVV5VkpydTJNdjNyMUhOcFFjWnVUaTYwa0FPM1VEMk5wZFdybjVlWk5pM2V3?oc=5",
+   "quando": 1798368240,
+   "titulo": "Impostos sobre gasolina, diesel e gás sobem em 1º de fevereiro"
+  },
   {
    "etiquetas": [
     "Petróleo"
@@ -37,6 +46,15 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GdWxsTldwUzhMTFpYZW1xVV9YLTFmdnJQR20wZllyQlVRaTFKbDBzeWVSOHVoS0JXb1VaXzVjRTZ4YzFad2tSWUdjeWFqcVd0cmc?oc=5",
    "quando": 1798229825,
    "titulo": "A diretoria da Petrobras aprovou na terça-feira (22) uma extensão do prazo para cumprimento da política de preços dos combustíveis, prejudicada este ano pela escalada do preço do petróleo após o início da guerra no Irã. A empresa informou que terá até 3"
+  },
+  {
+   "etiquetas": [
+    "Etanol"
+   ],
+   "fonte": "Olhar Direto",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMncwTGdEaF9SbkxjcURNemJKMk8zVUdoLU1iSU5zakhFVGV3MDNtZ05LMFk0QXRXWGplMGtrS1MzdC1JOXNtREp4R2YtV0lYbTN3WF9SYnYzWm5jS3d0M1NKNEhBeVJlX1V1WUxLanlfMDhaWTZvemZFWkUxUkdGOTZ3NVJOUVNlMml3QU0xRkhpNXlHNW1YVzVBNFNoWG45QzdCTGM5UG1KLU1hR2tzemdlU253WEl1MVpjRHhkVEE5bWNPWnVBcFdUX01IRTV4RDUyZ05FaHVBSUpY?oc=5",
+   "quando": 1798204560,
+   "titulo": "Usina de etanol de milho terá investimento de R$ 1,6 bilhão e vai gerar 305 empregos em MT"
   },
   {
    "etiquetas": [
@@ -217,13 +235,6 @@
    "titulo": "Petrobras estende até junho de 2027 apuração de parâmetros para gasolina e diesel"
   },
   {
-   "etiquetas": [],
-   "fonte": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVzFxa2hmZ1dxNHp4TElGQ3llZ2lEZUU0cGZqZ0pjcENETTItVjk3amdJaG1ma0RrZk9BREdjaGpsVk9XSzFCUWY4Vy1EUXVzX04wdmpzcVhzWU9ZQ1BKZmJ3QlBkNU9qNDNlWkVDNHVzQ1NScE1rNERueFZ3T3JyS1Y4ZEFnakMwVmJGczczWk5CNG1jOWFvbFMtU3VnUklBNDU5cEJ6bHk0dw?oc=5",
-   "quando": 1798085460,
-   "titulo": "Quais eram os preços dos combustíveis na Petrolimex, PV Oil e Saigon Petro antes do reajuste de preços?"
-  },
-  {
    "etiquetas": [
     "Petrobras"
    ],
@@ -258,15 +269,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUmMyMk8tWWtqNktlYjNCMXYxSzg0bTFIS2l1WUtvbmgxTlpFVnpZeGkwQnlpRTM5dnViVHQ0UlAtYTNGWXlPcjdXMDZmbWpBTk1mSG92SXd5QUVvYXJQQVB2M1JGSEZVM3dQSktLLWdWNEF1anFOcGI3c3BXQ0Fuc0M4bzNJZlRFUjhJN3JhZkpVbVVVMG5iNmRzMC16ZkdRQ1c2ekswTjNKalY2aXJBQ0VWQ2EwZ1k0OUxZ?oc=5",
    "quando": 1798064930,
    "titulo": "Barril de petróleo Brent encerram nos 56,82 dólares, valor mais alto do ano"
-  },
-  {
-   "etiquetas": [
-    "Petrobras"
-   ],
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3ZGZ0wwRVRXX3llc2hjRm5rZi1uUHBtOWxvUmlPYVhQcFNBcV9FZ2NPQjdwY2ZwYjdpZDJpRFdMMUd3c2ItZVh2Z1BYOVdfVHlHYlF1UWJPZlFoeS1Pc2swUWxGTzB5dXBOd3FwOVlQNjA0U3RpcUE4SHZ5YWFzMXowQ1M1YWpiS2c?oc=5",
-   "quando": 1798063080,
-   "titulo": "Petrobras estende prazo de apuração de preços em 6 meses"
   }
  ]
 }
