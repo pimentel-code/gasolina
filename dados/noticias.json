@@ -1,265 +1,275 @@
 {
- "em": "2026-12-29T20:58-03:00",
+ "em": "2027-01-01T11:14-03:00",
  "itens": [
   {
    "etiquetas": [
-    "Petróleo"
+    "Petrobras"
    ],
-   "fonte": "Jornal de Negócios",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3BTY2hWbmtidnFZQTcyMU8xZUxhNTVqMjM4RGJMaHlsYWl6NUJFUkR4MjRzSG16QzY3WjRDanZBZFVPS2pMTkxTMHZsRWJzX0VsTnhrVExOZnVzZ2FvN3EzUGNxT2sta3M3LXB4RTlyR3BNdzBVZW9jNkgyNW1UR2xzdE9RMWFYREp2aGFUSlIwdEVHU3FVSFdzazJ6MHZrcnJiVTBxbUR4M0djcHg4R3RPczljclFVMDk3LVNGMUoxeVM3eVM1Q2x6NEtITnZpTEx2bHdqbw?oc=5",
-   "quando": 1798587053,
-   "titulo": "Petróleo encarece mais em euros. Moeda deixa europeus \"mais expostos\" a choque"
+   "fonte": "Agência Petrobras de Notícias",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPUURZN2hDMFo4N0t6TkRCWUh2S2hKOHNhZHdLeVhBWGMtRDl4TzJ2WldiVGVuZ0pzRGFxbDlXclRIMXNpSFctYkVETURIZmtRZ1BfRWZuUmFXdjZaT1AxX1VuUXV0eEt4OTRwVHFFSEVKR1h0QWhyS1JKdnhtcU5SZFF4cmxqUnNPaDZjZUFNV0gxYlZhN25Dc1BKODltM2VjTEZRbHFsOUdmaUI5Qlh3eE55Um5rN0t4TFU5MklZVzA5RkRkSTQxM3daQTFQMzM1aEdfdExxUmx4bWRRVXhRZlVpY01CWXA3NF9TUFRBcWF3RVdwbzVITVhVTGxLajdyQmZXNVRYcFNVQQ?oc=5",
+   "quando": 1798809635,
+   "titulo": "Novos preços de venda de Querosene de Aviação da Petrobras para as distribuidoras, a partir de 1º de janeiro de 2027"
   },
   {
    "etiquetas": [
     "Impostos"
    ],
-   "fonte": "BNT - Boca no Trombone",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZnVmb3ZDTGpLMDh0emFaRGRCWXlkQmRiZDR5VmN3ZUFSalVqaFlMWHVPWWlKYjBIOWR4MFFLa1pPQ3ZQRndncG91YmRDbEJQODJVQk1qSUJOaU9XbTU4TDBvVlVtbWpzS3hfbGI2NTJIUlMtQkJxX244Z3p1SUF3dW5qVWtlV2pTLTduVEZhRU4tNnM2N2xj?oc=5",
-   "quando": 1798584180,
-   "titulo": "Gasolina fica mais cara a partir de janeiro com corte de desoneração"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "BOL",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRlZrNnB3SEJNY2tCNWtCbkFyUVIyT3o4VWVvdjJNY3VRcjVfSXp1WEN5RlpTUkdZVS1wMFgwM1BpV1lIallna0tlQmhPQ2hPQVlpLVp3NjdlMl9ubFdfTlROTTlOaG12ek11S0N3d0trTlhaLVJFYllwZXpSUlNQSFNtUENuUzJra1pPWGJhWGRQOXBUWnZZSGFYSGJ0Zm9CVk1RWklkWlZzVGxpWlZzYUFVQy13YkJPclRZT0cwcEt0dEZHX0HSAcsBQVVfeXFMTW41ekE5NVEzQl9mRU14bGRhRE0tc0ZycXRUQ3l4VDZCWnUyTE4tUUpHNnlTQ183VzdkSWwxaEJkWVBaelVPdDVEdVJuY3lOVW5TeXEwMnZ5dWx4bmhSdGhBV2x0VXc1VjJtYk5IWkc5OFdnRmRXQ1RKZmlCZFlVemhzR1RhLTh6NGdRSENOQXFQQjNkYnBEMzZtdkxJV09CVmUwM3R2N2NMS0FxZ3NmSlM4WWlYWkM3UG81VUlUc3BXSjQ2Q19GcWNIZ1E?oc=5",
-   "quando": 1798582613,
-   "titulo": "Governo planeja retirar gradualmente subsídio à gasolina a partir de janeiro"
+   "fonte": "Terra",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOUVGRXRBa1BrZW1fSmJnYzE1d0lRdmRrUFdUQlZxVWVKS3hZbGk5LXZwR0ZfMlJBVGYzRENxOURjZ0hQbWxoVmwzcXRSWk9rNzFic0VYOWxFakk0STdVbTVONjVRWlp1SUJSQlhFZnRjRkxobUlwa1hMY0NnQXc1NElyOTNlV2pJR19NTzREckNybkNTbkhQM0JhdlJ1MERjeV9UVER0b01VQjFFa2liMWNHNml3RUZTQmQtQXlqbWVUdDc0REtpX1ozQXNQa1ZBTlJFNmhmVm1hQjRZb0hqcVBkWHp6WmE4R2M0SEc0Ym1haWF6UUM3aVZFSWs?oc=5",
+   "quando": 1798808760,
+   "titulo": "Governo estende desoneração da gasolina até 31 de janeiro com corte no desconto"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "Folha de Pernambuco",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU2ZxRTNsc09YQ2Z6U01SMzFpYWl5N25FWUI2SlJfLWNsVGVDeU1pRUNGMmwzazVMeFhtU29rcGlrLThwSGJvUHY4U2RLOWdiSEZBT1BrMlI1ZTEyY2lsVW9QbGt0M3dEZjFWRzBaZmpCeldnYWd3SlhuQjJfU2VXM1IzQkhVZmNIMnNiRDNqbWliaFY2aXNfellac0hwWmNIWTAwYWdtMmI3MS1t0gGwAUFVX3lxTE93cUV5b29WeFJ3ajRaNjh5Z3FwSnFrb1Zua0ozOTNRc2xEV3JyV3NZTktDOEMxV2pvdDc3VzFqc1RvVUFTTFRFdnVYWFhRbVhKV1BfdzFKb2poNXh6Tm9PRHpYSjdmNHAwQXZQVmFuUlFRMTMtUzc4cWlPMF9vQ2R0NVNRRloxUjdPeDFXeTNoRTUxd1FMNlBCRGxaMWxOWW12WFd4VmVwYldIY0xxWklz?oc=5",
-   "quando": 1798579620,
-   "titulo": "Petróleo cai, apesar da persistência das tensões no Oriente Médio"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "BPMoney",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaGhwc0ZHNnJvb1JGMTJ1d2gweEFHSDl5SjZUQ2luWlNwVkJzbmJNMVQzektVNm5kLVVNVWJSV3F0S3NNMHBPbkFJOEx0QW8tNlNnNnlIVmwxT0dxZUdqRkJ2V3AwNmlOcS02T0QzbXlnc3dzTldjaFBqMEdwSkZ0Q3lsRUNaRG9ycnI0Z3dIeFl5Qk0?oc=5",
-   "quando": 1798578959,
-   "titulo": "Petróleo fecha em queda mesmo após novos ataques a petroleiros no Golfo"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Observador",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejhJTVJJM3hmdTVyX2xkY2hOaW9iaVN5YUVfSlRQZW52V3h2clhiQ1pIQ3BxYVMwYnJkcWx1NjFaUUxYNlkzZ0xkeEpDeVlZZXo0dGJGUXJ4QlRYTkVwaWdzNzBMN3ZoMzRubU5jX0swdzV1VUZLeGV5SFhwOUpwTk1HdVlIRGhESUFJVU1nbTFaTVkta1R6ZGFMaVFDM3dMcE9Gc2J6TTFuTVNRS2h4eC0yUjMzUQ?oc=5",
-   "quando": 1798578720,
-   "titulo": "Cotação do Brent cai 0,86% para 89,37 dólares face às previsões de excesso de oferta"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "ativovirtual.com.br",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnN0UTNQLXV6V2tZb2hZUENnVUNlc25LWUNlS2hRbUdnb3dIMUtzd1UzMUpCSlhKc0doYnV5RXpYeVhLZ2RPckJoa1NIZmZscTNaTG9lOUVjdm9NOFJhNGpzUWpMcjMxUXJZeHVBZEdPS2JBZ1h0Wmhub0U4WWwtMlA3ZWhHdU83YUVERGs3NVpJZ3hfYjBKWUU3dDZibmp0V1lLbjVQRmlHb2l2VE5KTw?oc=5",
-   "quando": 1798577300,
-   "titulo": "Petróleo recua: Brent cai 0,87% a US$89,37 mesmo com ataques no Golfo"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "InfoMoney",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNckJ6dVBLNEI0alJFejVOQ2FrZWgyTFdiSUFlTUMzckp2b05WR0lIMjZFbXhWNkY1SFFCckhGdThTMzZPelhENGVNdkFoNGZVT0NBdXJTZkIxRU9zV2tBRTJHZUFMT3FuV054dW1NVHNKVnhYYzdPa09SX1hNSE0ydzZnaFF0S04yOXR4anp6OTNpZDFtZE9aN3RGVXVZNVNFaG4wcE9R0gGrAUFVX3lxTE8wMmxKYmM0NE13ajZZc2htX2pyTHpaaENVZi1zNVh6Mk11aVFoT0tBQk54b3E0ejRXemFLd0N5MjJhLThseDI3Sjc0cENRV3EzMlFRSEFPV3lLbXp4dzgtT1JuVXV4SGc1cnRsX3dIVnVDd2xTRG1IdndvdUZCM3U1RVBrVUdxaWd2ZkRCRDY1cUVGY2lmUGlkdVRKSlFtdVNVU0FFYTZlMnNDWQ?oc=5",
-   "quando": 1798577055,
-   "titulo": "Preços do petróleo caem apesar de ataques a petroleiros no Golfo"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Money Times",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZlVllyckNMVkwtdkJZYzRTLS1vT1hIanFmNzk5eDNGcmIwSnM3elZRbC0zcEFCTlJjeVVic2kwQTh6aEpmQ0JjYVZlRmtKUm1fZmRpVkltS0s3a0h5MV84QXlpUmNmQ2lqY0FXWElqbzRNVjVQQ0FYMkw3NTd6MHg5bTRYbkh2SlFXNUpVNkVEUQ?oc=5",
-   "quando": 1798576200,
-   "titulo": "Petróleo fecha em queda de 1% com tensões no Oriente Médio"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "melhorinvestimento.net",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCREZPek5aYXZwM3F2dFc3WEFpTHR0TXhwUEFhaUViY25IUWhiR2JZY2h6blJsSHZLdS11anVKWVNnTVVRV0VfT0FOMTNLTW5tVlp2bzdSY2k0VzRwTko4Wi1sZWNRQmxPa2E4SGpic2dmX01IdkVWb0xEOFE?oc=5",
-   "quando": 1798575791,
-   "titulo": "Subsídio à gasolina deve cair R$ 0,10 por litro em janeiro; veja quanto sobe o tanque"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR29aOFAySGFyeHItb3doazc3MFhoN1RBTXVXWU5PRnN2U01veTByeUJXTG5JWnFpUWNlb1RIc2FPUHNOcTdPTk5ROVhNRk92dlROcUIxd2tHNkZiOXk3Y2FWc0JhX2lZWmlqend2djJLdVBNQUg2TnVzWUZpNzdDLWVURnF1cUMzU19wTEhMd0cyUUFudHN4dmxn?oc=5",
-   "quando": 1798575760,
-   "titulo": "Contratos futuros do petróleo Brent recuam com foco na pressão dos EUA sobre o Irã e nos riscos à oferta"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Jornal Correio do Brasil",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGtRQzdLS2EtTjE1WHRLUkdjMVNZRERtZVhXenlRbFA5RzhIc0p1NUdUemNQdzF5Q29mek1acFA5d0JoYUlfNllOLVBVUHhwZnVVZlp3UFplYXVVOHN2WHVrRGdPamh2RkVBN004Q3lmNmdaUHFCT3dUbW93N1lSQnhodFdrYnN4LVBrd1NR?oc=5",
-   "quando": 1798573716,
-   "titulo": "Subsídio à gasolina começa a ser reduzido a partir de janeiro"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOakFxYjB1NTFNZ3VUSFZfMTNPeVRoV2h3enpycndRUldMNlZvUTJHZm5aQ1o0WS1RaGxsaWQ0YVBWVUM0Y2NKeURHZXBtVlFZOThEZWF6QWxsdk1YQXcyMC1lTmUyaUc3ZG1OOEZzeTdveGhkUExIQ0V3bXlNb051VDB5dDZUQ1J6REkwQWpCRE9CSlRGM2kycWxHRG81MnNKdktaYjBWRndQU0Z2UEVaT0FJcmRkZ0d0dVdyemhhNGVDejA4RVRGZVJrQ2dBSWg2dUxRRGk5cw?oc=5",
-   "quando": 1798573620,
-   "titulo": "Petróleo fecha em queda com mercado avaliando tensões em Cuba e no Oriente Médio"
+   "fonte": "Portal Terra da Luz",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLWpPakRGMmVFYzBfSnAtY3B3VjJ0bkhYRlZrbmZGZWxLZ0xsU0RyWXNRZ3BIUlFvbmdIYXhJNXppendIQndWbXNBdWRVZGc5cDV0ay1OZFdCclpiVWFGLVl5bXJUZ081cGFuYUFJQ1BBRWFlamczQUpZWW9TY3BQUk1OZlNIVXFVOWZWeS1fZk9iWGVCM2xabw?oc=5",
+   "quando": 1798807797,
+   "titulo": "Energia: Petróleo fecha 2026 a US$ 90, com alta de 48%"
   },
   {
    "etiquetas": [
     "Impostos"
    ],
-   "fonte": "Transmissão Política",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcHdmeU43YTIyR3Y4c3Fvb1RURnlKbzZ2RXlGS2JINjdta2dVMlVUWlRFdGcyM2ZXbWRlMW5HWlE5aHp4ckRvZHJGMFp3MWR2ZWNpdHFYbmlQemotdXBmb2hRY0ozQVVra1d2ZDJnRXY0WkQ0OXhnN3dmQXh1aU8wM2VLZFdqcFlqV2QwT1EzaG9ueWFRSDQ3LWVEVkcwdl9QbVNUM3NiTjd5Q2ZocjVERg?oc=5",
-   "quando": 1798567669,
-   "titulo": "Governo Lula planeja reduzir desoneração da gasolina em janeiro de 2027"
+   "fonte": "MZ Notícia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS2h5MzJzdVU4Rk1GLXh4STdOR3Q3ZkxYdW16TDVwMUttX01UdnpmNkVSOGVWWkhyTEVlNEk5Wnhpd0NBNnNjMmdIZVV5Vld1UzJ0c29tMWJ4amV2Zk1ucjNnazdpTS1HTHVUWGIzdC1EYkl1N1lkMUw4UUtiU0tOMnE3aHU4NFo2alUxV0NXYVE4SzRMWjlEM1BKc2pWbks4azRZ?oc=5",
+   "quando": 1798807501,
+   "titulo": "Gasolina pode ficar mais cara com redução de desconto nos impostos federais"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "www.bra1.com.br",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeUxEcjNlNzJZX3JvTnppQWtHb0ktRW5STE05aGNQSXlWRUROazZheUF2YjZtX2sxSTJ3c0tlVzM2Zm9Db2NqRmRyYlIzXzA0bk5qeFZ3ZHl1MEhmQVlVM19JYXJDcUFORk9LOUZEbVdrQjJlZUUwOXNiY3dQQ3ZxNlVxX19fYm5kRWlCUVJxdjhxTVJZbWlaWnl0eXBndjJHbW8xR3hXSWd1cVRkNlFNUGNIQXBCWC1nUXd4SW1GUDRfZXhaTTBmY2dKU2pyT0ZDandxUGVTaw?oc=5",
+   "quando": 1798803196,
+   "titulo": "Gasolina segue com desconto de impostos até 31 de janeiro, mas benefício cai para R 0,79 por litro"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2JSbnNsMFBtbndoYmI0UWlZelpEMUJ5Ry12MDlNRHJ5QjNaT19XZTJIREVvSm9HMzZtMVhtYlA3aVdFdGtxaTBCSjlPOS1DR0w1X2FVdzNxaEk1U3hGUkNkZ1JlOUpxQ3ZhYmZpSUppNm92X3RxbnVjeVoyYWt2WE9aVVItYUVaNkttc3VtUXoyVkIybUVxMEhMNlF0V0xvQmF0NHhCOWx3NjNoTjBacG1wT0k?oc=5",
-   "quando": 1798564500,
-   "titulo": "Fundo de petróleo Brent dos EUA divulga extrato de novembro"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDNsR0hURFQxb2YyekZEdFVRNGJRcjN4YmVJTUFsQ2pvMFQtWXFsVUJhNGxrUHBGdnhheDIzWDJhUzFla0o0RlpXMVZyeW5WMnBva1lYdmVYYjhmNHhaY0RyXy1IaGhmT1o4T19Md0FoSGx4ak0yNGdyb29CVllrbFl6VXFZN1BBdXFEd3JvdGpmZkZESTZQRzlwT1RsWWdZMG42YktDSkNzd2Rs?oc=5",
-   "quando": 1798563452,
-   "titulo": "Por que a gasolina fica mais cara a partir de janeiro"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "Portal do Agronegócio",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWDhjSGo1LUZjVlBDYy1rVGI0MllkN29HWkVqTU9qekFxS3VaY3VZY0NoSFVERXRmM1hYY0hzRG9YU0Rrcnl4aHZWdmZ5anNJdmpISFNWUHQtSHRNaURLWlhlWHBkRWpCVWVzUHpjSWItNEU4Wmplcjc3bXAzSVBWajQzdVNsWS1aVFJmUXpPYU1haHZta2ZPTEFHNTBQTXRIZ0dua2U3VlpGODR5Ny1GNEx4ejZQRXBjSkxLcTVxcGFQUTlCTWVScDhsUGdlZFVxa2I2NU9qTmZfRGdreHg5MHMtdFZOYUFGYXBMMGVrNDVwMjcxUHI5cThrZE9zWWU1SWRhdFppbHhKS1FrekotNDlwMFpuRUd0?oc=5",
-   "quando": 1798561800,
-   "titulo": "Oferta de etanol pode superar 40 bilhões de litros na safra 2027/28, mas preços tendem a seguir firmes, aponta Cepea"
+   "fonte": "IDNFinancials",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN0p3YkNtV1hldUdQLVJoVXhQUGdNbmdTYUxWZjR4QnVGWUlVdEtCUUN3QmlrYnprYWNvdE83cTRiY1JvcG9kYXZaLWhDN19Nd1dTMG9YYlpCb0laUGhhSWYwV0pQb3RKSEJuZXQ1a1h5RWtvTEt0Z2dOZWVGcU90YmhHanFoc2tkNFYxRjg1R0ZPb0RLWGFiaXBYcnc0aWVx?oc=5",
+   "quando": 1798797600,
+   "titulo": "Com o fim de 2026, petróleo Brent dispara mais de 6%"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
-   "fonte": "EBC Financial Group",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM3FuQUFTbU41RFYzbkEwNjJOQmFtOVo5amt4SllVYzVEbW51QVhJWEVjZjRYS21MYm1COElSRkd0LVRFaFBZWHpGYS1ycTh2Qm51eDBQa2lRR2NfTEdaQ0JObjdhSEFBckRMNmJQQk9MOFA5THdyTkJ3OTYwOEY4a3k3b1hycWJiWlpzVkprNm90S0E?oc=5",
-   "quando": 1798560600,
-   "titulo": "Razão ouro/petróleo cai 44% em 2026: o ouro está barato?"
+   "fonte": "ES Brasil",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5NYVVmMGpRaXpTV19MSkFOaXBlQ253aHhTM2xDNmhzUVQwcDNxSVlEWTZYNGhFTkZGSDhMUFNyMl9vZ0VsZTctd01ONFg5UzlfSS1NcE5fR3FzTFNweUdOM05qbHdiTnI2NExVRlA2RU1SenVmc2lJ?oc=5",
+   "quando": 1798797575,
+   "titulo": "Petróleo salta mais de 40% em 2026 com tensão no Irã"
   },
   {
    "etiquetas": [
-    "Etanol"
+    "Petrobras"
    ],
-   "fonte": "Tribuna do Sertão",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN09Hb3RCaFo3WFRnaWVFTUVHTnJQT2o0Z1M5R01ENnpPNXdJYUItZUJ5LU5UdWY4VGxPdTFDbFU0ZnJfU215SVU5X2w4RWgyeHV2bWRrSkRsSkR4WHVxY0V3RExSczQwSkhfZXlqS2I4WDlFM1JSTXNpbFpJNkkyVi1Pbkp4U3hiNElMT1NWY3B5T0ZoTndUSGJ4UkhKdHF6ckZfOUZpME5IUUNKUWM3bHFwaVhHYWtqUERoQg?oc=5",
-   "quando": 1798555620,
-   "titulo": "Gasolina e diesel ficam mais baratos em dezembro; etanol sobe"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Tribuna do Agreste",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY1lmTG14YzNwZVA3dnNnYmVwY3g1MmVKdF9OWDlPZ0JfTV8xRWlFYjdPTkJ0RmZmS2hxSFVuUmNSOUpkVkpuZG9GZGlmTlVCR29oU195UVJERGtXV2xqRDc3cjRvX1JuZWlZX3hrX3FGRjU0eDVvMnp0TGNLcndDcDBaMWVqYlcxS0xqdWd2R2RBREhhbUV5TWhZdHo5LXllRENyODFlc1dleEl6bFQ4WHg1em9lOWM?oc=5",
-   "quando": 1798555620,
-   "titulo": "IPTL registra queda da gasolina e do diesel em dezembro"
-  },
-  {
-   "etiquetas": [
-    "Etanol"
-   ],
-   "fonte": "TNOnline",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWEExOWd5Ymx2SVB2dTRuT2xuUWd0MHFMcjV5NUpuMERhLVVqYmROazQzMU56ekRHUFBQUUFHbnRIV211N2k1Q2EtWHE0SGNDdXhic1pTeWIzR2xPMW1KaVNmY3dkVkZlaFR4N0RLOUZZY0xjZjhYNjFZdXR4ck9EbE94R2VIdFlnWTdqaHdhaVVmYlZZUFFfbW1ELU1pRFlBcXJPOGZOSjNPYmZ0aUlGM2tKMmd2aUxTSXlOOXNVRkV3aW5lV05FR2FfU0czWG_SAdoBQVVfeXFMUDE2RmhSNFlwLWMyWHFCSllHQjdYazZmbWhER2UwbmpCUk5YaXZDeFN1RnhUcTk5Qzd1dEZUOUJrRHFialctSzE2R251TDQ1Qnl0Vmc5TXNIN21IcXpFTFBJa1JZd1RnVkRjYlUtVG5ESDViZnEwSXBlOUstb0FzUm1XSFRfSW5QSTRWczBjVHFzMzYwcnI4R1llRWVqaEJrWVBsY0NOeFE1Y2ZrVHl6bmpzbFBtYXRiWGZ5TmEyQVZQUm1BZ0tmamtQa3dVRXJjMFp5RnJvZlR6Nmc?oc=5",
-   "quando": 1798555620,
-   "titulo": "Gasolina e diesel caem em dezembro, mostra IPTL; diesel S-10 recua 3% e etanol sobe"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "TV Sim Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNek85ZXY1czgxY2FxUjlhSUhXalZoNjBjMGJuZWhyNl9UZlRySExoQUlTSnQzR1N6R1lMVE8xQjdXYWI3RXUxbFFwMkNlNEVwZm1Gb1k5QzlDOG9NaHB0bmlENzBPMmV3ZHk5c3kzMUl2RXdSLUlvbV9XUFhKTkc5bXN5eE5iU0tfTTN6NGxCdXNtWmQ5Y1VjWjZYa3lObTZmS0FDWUNmaFlON2syVHpZRXdlbw?oc=5",
-   "quando": 1798552581,
-   "titulo": "Petróleo sobe com ataques em Ormuz, e Brent acumula alta de 50% em 2026"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Portal BE News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcHlWTW5Kb21RckJ3YXQzUHFkSVZOMFhrOFg1VWVIc3JYRTlfQUs5Rm5EbDBRQlNVMHFZRm1aM3lkc28xcU5Rc2Z5Q1Z5MURqV1pjYjJBV0Q2OVJyXzRDeGlndERYWWpIM3E4RU40Q1RlSHFGS2htWEJhTzJFazZRNWhrMDRUUWl6MUxrbWZIZm54YnR6M2hpMS1SY3Nmdw?oc=5",
-   "quando": 1798552260,
-   "titulo": "Petróleo fecha em queda apesar de tensões em Cuba e no Oriente Médio"
-  },
-  {
-   "etiquetas": [
-    "Petróleo"
-   ],
-   "fonte": "Valor Econômico",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOemd0c0FPTlJzemhhandzcmRMb3RIMHZNa0tBdnc5ZllqZ09nU1VrS1NXNmVpWFNpRTd5cjkwRGZId2d3aHdzTlpYMEtqY0NkaG91UnR0SzNEYWdnc2Q5S21vR2JYdEhvNGl1RFNWS1l5bWdqUy16NEdOQURhQkU2QVRPVUllYktTRUVGRXgxQTR3RmdmTi0zQjdOdlo5OEpVRjl0UlhrckVTY1lWTmpVd1JqUGhBc0VqQkZhN25JMU1jeFVDOUozUVlHclRZZDBF0gHfAUFVX3lxTE5RNHdqRXlxM3NsNXRFa3dWMlNZazJ4aG9tb3J0QzU3QWo2MTVqOVUyZlhwdkRobjBkdmJBRThpdzNhcGlZeHVDQzMtMUtYRjZwclpqOXh3dU5xRll0ckFOMUt1LUdOaXFKdHRKamhRZnNOMTc2U2sxUks5OFpYNGNYWXpZNjdsNkhKWFpsM3BCbXpGZW1XYkNSNlZXWGpNTUJNb3QxZllWU0tveEdtc2hYMmxORkNQUWdndVdVcnZPdjNsWVJNY2VXY21faEpBeHNxb1NGQ1ZxTU1jZVhWRFU?oc=5",
-   "quando": 1798544765,
-   "titulo": "Petróleo sobe com ataques em Ormuz e rejeição do Irã à proposta de negociação dos EUA"
-  },
-  {
-   "etiquetas": [
-    "Impostos",
-    "Petróleo"
-   ],
-   "fonte": "ADVFN",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTFSOGx2czRSeXgtMGRGN1lFRnVXdUxhc1h2T2p0cXFtN1NVdUdzVFNERi12ZXZRY0tKSXpQNm9qM0xkZmRZWlFUdDRGS0tfZGpxcHhZbXR0eXpKM0NaSzdZWGI1bnVvNmlTWk5MNVFVa3BQaGxCNldRTW9sSm1qSFhKbmNLUQ?oc=5",
-   "quando": 1798544664,
-   "titulo": "Petróleo sobe com novos incidentes envolvendo petroleiros no Estreito de Ormuz e risco de abastecimento"
-  },
-  {
-   "etiquetas": [],
-   "fonte": "Acionista.com.br",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQajFzcmtqcTlXVEdLSHJBeEFSb25WdE81OVM3cGx1Y3p5ZHAzRjhXM25XNVBTOEpHQjJBR3lDZkotc3UyWGp1VnpDTU1xc1hLOHhJcUdvR0IyeF9fSWVUbWI3WGItZDRrVHo2N0JEaXdyT0M2akU2anRLYnJmV3BHU2xB?oc=5",
-   "quando": 1798543295,
-   "titulo": "Projeção do impacto da gasolina no IPCA de janeiro"
-  },
-  {
-   "etiquetas": [
-    "Impostos",
-    "Etanol"
-   ],
-   "fonte": "JM Online",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQWwxVnh3RlcyVEtkVmswRWwtRzVXR2RwdDV1bG4tWlBORHBwOGs5ZjRKREpPNkdlWG1NUkw4WUdxcVVZU0lxYW1YT29HdnVDaUVEdzhjY1FNUEJvaV9ONFpnUDAtOWRZX0xyMWgzbHFmSWc5bWg2Z0taeTdPSEhraDQ3WEJGc1o0Y29nME9EZDNIaV9Ec1JXTDhvRzBLbkEwczhXZGhvTXhjcll0czk0TDJYUXhlYzgyN1hkNUZXT1hxR3BDZDl0NTl4SHTSAdQBQVVfeXFMTmREam9rdHdmZVRNaWZtMkp4aDZNYW9XMGlsWm4zd2tZbFBIS3dVVTRNNlNrbWtZTFRvYm5HWWZMNHRtR3ZpUU5CLV8yRzVLbUhCNTF0SVRzYVRzWkswd0JNZTdzdFoxQjNsSl9Kc21Pa2l3Z1Z0SHdkaWZLaloxNHFRcXFYdnJOOFRGZzV2X3prLU8yRHFHcy1vWkQ4dFQzdkhNcFk1Tnh0OThreG1sZ1JDbXQ3NzV6VklvRkpFTUpHTE1BeDVWbm9mS3RYTG05UGlVM3Q?oc=5",
-   "quando": 1798541640,
-   "titulo": "Imposto zero dos combustíveis termina nesta quinta e pode encarecer gasolina e etanol em 2027"
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjl3UFhaQ18zNU4tY1ZIaU5KejlzcWFMb0ZwSXh4cmR1a0NfNnhKRDhGNFdtc21hcWNHQ2I3N0lsX25iOEdWOGxVdGJ6MXBxcENHZXA5VUFzT0dFR2N1RWl6RmdfbTF1TlFIcUZ5VF9HNnhPV2Ntd2FzUXlmbHJXY3NsTmhtbFg4bDlZdUpxb3RieWs1MVd4RzJBQ0hGX3d6Xzh6TUVQX3E2TFU?oc=5",
+   "quando": 1798796880,
+   "titulo": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras"
   },
   {
    "etiquetas": [
     "Petróleo"
    ],
    "fonte": "GZH",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNY1FUTUp2VHFyM291X3NiUzZCN01lZzZILWJYREdISWQ3RFh2TVFPT2NCTDFibWR5TGptTGJDbWN6cF9KSUd1YzBMZmRTYVNmcVF6MHBJZmg2dmRldERDdlhUcnluX2x5WTJoNFd6aDFlTXRHTmlCY2otcVAwbHNBS042WnR1czN4ZWNvZUtzbE5lbHdnTE9pNVZoNEZqYmFjcmRMZ2pnSDgwZHVKVDJiZjJTeEtvSnlMMDBQdTdtMnZvNGpldG1fWWR3?oc=5",
-   "quando": 1798538603,
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWJGZzJ0MGFRR2gxRm1TMldNZkxQa0FsRzFOM0RQSTNab1NCSnF3WGhxU3RQZ3ExbUlFNkJzYS1JQXZpX29LdkhZVnFZMzlnY2JBdzhYd1N2MVZNV2VLMFNMMzdGakYtc1J4d1V0cUE1TjRtSmpaYS1QQ2IzYUJOWGtZVVYzelhtYU82Tms1WW5pSkZmeHJJU0p2Z3ZjZXZaRW1MSXF3RGZFTlIzUXBZbUZWYkVOUzQ4amh2WXUydTVEejhXMFVLRmN3?oc=5",
+   "quando": 1798794273,
    "titulo": "Petróleo hoje: siga ao vivo o valor da cotação"
   },
   {
    "etiquetas": [
-    "Petróleo"
+    "Impostos"
    ],
-   "fonte": "Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLTRGYnBzNGRIelY5YUI3VVVuRW81czgtdGZ5QVNoV2xIMVFBel9pNHUza3VOTDdYek5xaktvX2dkRGNzQ25OLWpJOUxmOUZ1NzRYeGxmNFlLaENOTnZLSV9YN0hkY2I5YWNDSnJTTG40TXo5WUxaeU9CVTdwTXVGbGFWU3hvYkwzLXhoenh4WEhtMm8?oc=5",
-   "quando": 1798538040,
-   "titulo": "Preço do petróleo Brent se consolida perto das máximas da sessão com o surgimento de suporte comprador"
+   "fonte": "Hora Hiper",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOczlwZEZrSTJNUEFOMWxDaE9wVkh1aVo0SkZXeFhSZWtiQ2Rkek5BeDVnbldtbjF2MXMxdTg1ak91ZU1rX3JYbldmZ2Z2TmM4al82dERiM1dfU2IydHJvVHppNWlnWlNEakVGU3VBeWxJVDJDNkthQjM0bkM0V1g5SnB2bldQeVhyRUlxckJSR0ZFVmxTbWpkRkxlX2o5N0dwOE9zWXo3SWhTUFhHak9GSDhhRENNQlN6ZFJOZjdheUdaZEVoQ21Rc3NLVERVX09yd2hoalFqWUl2WS1nMHc?oc=5",
+   "quando": 1798792747,
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas desconto cai de R$ 0,89 para R$ 0,79 por litro"
   },
   {
    "etiquetas": [
     "Petrobras"
    ],
-   "fonte": "Mix Vale",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUJaNHh2NkVMbmx5V2wxMVVEaGN0SWpzdFBWRHNlMDNmV2JWcExHMUtUU1RGSWNRNGUzSGxHcHNueTY4TmlIcnRKdEw1M0NPT2haWjJRbkdQOG9ybGw4amJBR294V0JOR2dOQ1EteTMxY3FJN0REeENpZ00tNHUzelVxSFRGTVUxRXVZQ2o2c0dGOHZmMnNoY2c3cGVfS0gzeEpuZw?oc=5",
-   "quando": 1798536698,
-   "titulo": "Petrobras prorroga avaliação de preços de combustíveis até 2027"
+   "fonte": "Portal do Holanda",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWkViMDBrdk14cjBzOTlMbUkxT3YwOHdqMzdJUXBrYXlyNVNCM043QlRfcWhvRFlNMVluM3poQ2ZPckVkTUhtTWhyLWtoZjViUTdsMURNUWtNdVlTLTRDYXJQWkx2LVVTc3R5eTY1UlZDeHkwcEp6S3J2MnN0WGFsOTQxbXNjQTBEQTg1eG1zN2RGUzNzNWZIRWhQd19XclZjWng4bHN2MDBVSDhGMWltNm0tRko1ZmZPeGl3?oc=5",
+   "quando": 1798784820,
+   "titulo": "Petrobras reduz em 20,9% preço médio do Querosene de Aviação a partir de hoje"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTzZEc0s3ZlVvb0JjV1J6VDVHSGlyeFl0UnZIVTRxM0RTekd4cHBOaVdYUzE0NEI2QkVXWndMbTlRSzAweDlFNGpGTnYxZHZIVjQ5NEpQSHpXTU0zQTFOeFNHX3pPRnROelI4OFlZSnpWVldQdlN2aFphY2s0TXNFcEVvZWVDX1FtZkRkWi13MngxMTdvOERDWmZuRlhfTnNEcDFyQlpjZlpBSm5JZzRj?oc=5",
+   "quando": 1798766121,
+   "titulo": "Petróleo fecha 2026 em alta de 48% após temor de ataque dos EUA ao Irã"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDNSR0RxU3ZHOWgzRzU3TDdfVlJadjlGeG16OGd2MjV6MlAzZDIzLUtfdGszTUZYVzYtUTJTX0lmOXJobVFhZm1hS1F5TEJWQ3RTUTViSFpxQzZMRE05RVQ0ajFqSk9hSVFjbVUtdUdTZnlOZ2tXYmZ5RDEwMmY2SDBzcWlseE01U3JvUGRUbG1KaE1rcXJ0Z2V4V1BFSUN2Umxaa2hwTQ?oc=5",
+   "quando": 1798765086,
+   "titulo": "Petróleo dispara 7% com Trump avaliando novos ataques ao Irã e Teerã diz estar \"pronto para a guerra\""
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "primeira página sc",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ2FqMkwxdEFEZXhTaDJaR244YndnZnpmLVluTTlrbjlreDJBQXZhRS1lazN4VmkyOW9INWs0eHNUdG4ySEY3Vk5VS2otbG1NenZHSU5TUDBwQmFPQWYxcnVINmxnYjV5SmpSVEcxRTVhQzZYUl8yUjV2cUhmemR6aHhNSDFwTUNBYTRNOWU1R3RQdVkxVkNiQ3g5bGpnT3lxaWNKZHBn?oc=5",
+   "quando": 1798760681,
+   "titulo": "Gasolina tem desoneração prorrogada com corte no desconto"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Portal MPA",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLXVEVlhfSlFMU01ZdnI3U3ZZLXVET2l5NnhGSkl0WXBTaE0zNkVFa3Y1dWlZVUp2NzJUb2w0X28wbm56eXRLaUJyVDNFWkpKdEF4aEFaWHROLUUwd3RVNUQ3S1dEajhuYkRrYy1zU3VyOWdhWmM0MEFjd2JSZWNGWmhJelI4RWZF?oc=5",
+   "quando": 1798759860,
+   "titulo": "Desoneração da gasolina vai até 31/1, mas desconto fica menor"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "D24AM",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPelFOdWpnd0RzaEFpSzk4YnB1ckhCdldndWxKbnBfSjNEMnF1ckZOb0ZFTE12WnNuYjF1alJoNWlEQmRkSEVTSlphQmV2OXFQVVFoWnlKVGEzd2dKaGtjVjNaWjRUUk1BUWxCNnJiWUcyZ3Q2S2dqVFhERjduRU93TzZHNExCdXJycVZlQ0V5REdidnRPM0YyYWlIczVGelVh?oc=5",
+   "quando": 1798756848,
+   "titulo": "Governo prorroga desoneração da gasolina até janeiro, com desconto menor"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Agora Litoral",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOUdSWF96OVRZQWxjc1MzS2UwNWZWZGNKRjVsRldCYXRxZVZ4RWlya3BRS3Z1QkxZZE1iM2cxWHVtNnVHWHNVSkpOQUtGSjVObFVYTFFFOUZkUGFjYjNKQU1ydGtxZThGOTR1cU0wYU5JU0wtZFVPMUV3MUZPVC1BT00yOHRfOVFkc1F6QjJjV1VmVl8wSlFIWkhjc2pHcVZ0cnB0VUJwbEdQc084Q2c?oc=5",
+   "quando": 1798755920,
+   "titulo": "Governo prorroga desoneração da gasolina com novo valor até janeiro"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "oacreagora.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUlNyN0IyalRpM09YeGptdTNXRXN0YnB2S29yc0FiZGpfX1JLSk5ZTjJOeHhqdDE1WGsycHFpRzZZTzVOUlJWWnZ1WFJSMTh0QWQ1LS1MU0lmNFlUQll4dVVRNk5xcy1Mb2dEZWl3eEpaRTAtU3FPdFBTRHI5MTFGX1BGMVRBWExDdzlaQmJTZEl6aTZ5R0ZN?oc=5",
+   "quando": 1798754350,
+   "titulo": "Governo prorroga desoneração da gasolina até 31/1, mas reduz desconto"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "redeutv.com.br",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTB0NWhUSG9mSFViNmtPSjFpd0k5ZDFtblFXNHNsYkFNTnB6aThmVGhZWERfZVNSa3Utd05PQVM1bko5Mjh5SFlIZGtZZFhrbmZndmd4aDdNeDBjVlUzX1hNekluVjVoa2JLZk5DbkJ5bkQtWTRGWE9WR0EyVTBWaVJLYVRIOFVWRlVzaXZVVDZRd0dBWHZKTXRJbzNRcFloVUwzTFRhcGczR05OTTZBVDFXMVhXZw?oc=5",
+   "quando": 1798753200,
+   "titulo": "Ameaça de nova ofensiva contra o Irã faz petróleo disparar e fechar 2026 com Brent a US$ 90,33"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "4oito",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjliWXpDUVNVajhXU3V0V0VLeGRJQWo5dGJxRDhJNjBaSVJyTUJsN2FROGJsZnNmbk5pN3ozRlQ1X2VicUFmeFhhTzFVWXY3RDlnaG5ha1diU3k0TWlTcF9LMkUzT3JiRWhMcmJyUUNhQWx4U3plb2hFY3pmWkt1Smo2QV9sMFdwUHRFbEF4VmFCTV9MSEd6MGxfLW5jWDdYMkVVMlB1TnowcVZGQU9MZjlXUTdPeEFZaU9UTDBQVjVPczUt?oc=5",
+   "quando": 1798752840,
+   "titulo": "Governo prorroga desoneração da gasolina até 31 de janeiro, mas reduz desconto por litro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Valor Econômico",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkJVZnREMVd5QlhobTVZcUp0amQzekxkYmtOb2luUU90R09FYkI1U1JaUWJNOW5ub29ERTdGSGhXbncwX2tWLVl4Q19tNEdEWjR5V0dsYjBsYzdmSXpGX0lObWFpMmowY3d1VUtHczV0N2ctZGdRZ0tSZHNyM3QzVE10NEFENG14NGROY2RSV0xpS1NIaENLUFllZUJmQ0h5M2M4RHZFTXpFcmFSSUE3elZFelJuaHZFT2dpV2FzSThBWjlaRF83LWNUaUhpUlBZaVRQTHZ0WlJRVjZHTFNPWi01OF9xZmFtWngw0gH6AUFVX3lxTFBiZmFuT3RCOXRSVTI5LUVFQVJxY1VtSDdxTWtWWjh0ODlXdjQ1X2tWNDJORDZldUdZX004TEtMSkhpQWRCRnMxRGJIVVVPblV1aEo4R19YYldEUHJWQXF3dHZIVGNLLXZIYy16aEMzd3NuUUR5Q25jVHdMSVJnSTVwcWx3SWo1b2R3SzdjdUZXTmpaeUpvOURGV25iTEN3RG1aSmx2LVNMUTRvR0ZVUGQ5Y2RVb1ZVYjdHOC1GcUhvemNrSTJHN2ZTdW1rb0FHTEp2ZVRZWDczeldXQW45TEk5N011N2wxVXMyX0NTQUN4NTVjeWlFRUtLSkE?oc=5",
+   "quando": 1798751590,
+   "titulo": "Petróleo dispara com Trump avaliando novos ataques ao Irã e Brent sobe 48% no ano"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Tribuna do Paraná",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0tockhONWg5czhPM0VDaXo2WURzeWJIcnNQSkM1QUVBMjJVc2lmR0NnQTJNN25saWItS0FuN0NNQkVmdEpTaGpVby1XYS1uaEhhaFp0UFRESlphR1E3QjY2ajJ6amhXOUVzcmxRVXpKRW9HOUFUeVJ4eVQ3UmdzUjhnclAyU3JGZ1ExVFUzY1hDTjI4YjVoaHhtdU9faXE1M09DQW0xdzVIMTItd1RpdmNGdXJ0TDDSAbwBQVVfeXFMTzVMMTBMZlBHNEZIS25rYzFqdGcwWW9sN0dCdnBIb2NLYnRTZFlKRkNhZ2RTRzNERjM2X1l4UkdKYlRqVWlCUVY3YmFYM2NLb3VxYjR4Y2ZUcG9OMXZRNnFKX1AxejVjaURqbEl4MHoydFZickhnTmdrRkNhOGdkT1IwYV9uYi1haXB6SDZsSVJmdVZGSDk2NExxNGFldGZrWGFGNEVQRXY2ZkhlTTZEU3A1VE9TQWdjWmhQLVE?oc=5",
+   "quando": 1798751220,
+   "titulo": "Petróleo fecha 2026 em alta com Brent a US$ 90,33 após ameaças dos EUA"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd1pFcElLMDV0Q0dGZHFDNE1menRxYUs5V2xrYjc3cEM3WWxqMFJVQzBrZmVDTTZOdHRxb1p4alRuQlc5VFRHdE1ZYVNoSnR0Q0UtVkR4QWJoM09pM2lJYkZvSmEzWUJjdWJQdU9ILUVPdlFvYjlkSzlZZnp2ejYwTUZRMUF2Wm1ydllYTV9aazllb2VQSTA5NVRxejdCMWlnNFJDU3RfRWN1OFJhZDN5cnVuYTBwX1VDWWVXYzNlS2VBcnZXRzJkYUV0cDQtaHc?oc=5",
+   "quando": 1798750800,
+   "titulo": "Petróleo sobe com risco de ataques dos EUA ao Irã"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Jornal de Brasília",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVJkNE9HZzU0eTNfdlBmenVqT1hpNVdxZnl6S09rVVBlQ1V0NVB3b044d1lDN1ZzbURjU0U5LWwtNUNJWGVud1RxVWU2RnV2NlZpTWxzMHNUQjdHQ1BJbnZtVWwycEs5NU5lR1VMSzl4MTNOX0VSVjRTcEJNSF9Rb0V3Qlp0Z2pra1Y1Y1lLV3BMYXRFYVRXUmU3ZHhOWkM3QXc?oc=5",
+   "quando": 1798750682,
+   "titulo": "Petróleo salta quase 50% em 2026 com tensão no Irã"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Gazeta do Povo",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU1hYRUx5R2ZmRE5rUHFldzRBRlptam5LRUFRZ0E1MUJoY3cxRnU2aEFaQnB4YmZ2cVdCUy13UnNLbFFJOVBGRVhiRDQ0X1h6dWxvdE1SQmlxWnBmNzJ6UkZEODNlaDVVWmFIcVpSSF85OGxXVVBRU1ZQcGRuQmVPZlRBUEROQUJCZkdNa2xLLXVhUlAwSDhTYnBkNmNTVUwzdkZqR1MzcGxRMDhaRm5SUFZkRXppcV9BNDM3Si12eVdDQQ?oc=5",
+   "quando": 1798749900,
+   "titulo": "Brent fecha o ano em alta de 7,13%, a US$ 90,33, com temor de nova escalada entre EUA e Irã"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "www.guairanews.com",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZHFNclZkTV9jTlZJanFUV3JIS3ltcTJpSkxkVTllYnRYckllRUxxX202Y3NRUXJFOE9mcGxTTVN6dllkOGN4c0ptWU40VUg4VTBkeXB2RHdPdFcxdnFCSmN4aGw3Y1B3elNqOGVZUTNheFc3NV84RW0xamdTYkJBX0lXNFZ2dDBUcmVUZVpHXzQ?oc=5",
+   "quando": 1798749294,
+   "titulo": "Desoneração da gasolina é prorrogada, mas desconto federal cai em janeiro"
+  },
+  {
+   "etiquetas": [
+    "Petróleo"
+   ],
+   "fonte": "Bloomberg Línea Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWE9tZmlXY1AteWJySWVHNGtaUFBpNXAxeC1ISk1DaWp0bXU2ck43ZHBYZUVRdEhKLVgtaGR5b3JKNllNT1V6Tnd3MEw1bnFXQ3h2VEtBVlB4ejhTd3FqUlhaVk9DT1B4QmxfMGszcndaUEdIMFVsU3R5OTM0aFg1MGs5aEo0eERnTGlrdEhsOUxPeU1yR016WGFQUlFwU2EwN0RJNXhEdDFiYTZwQnNxaFRmVWotZlBjSkRPMTZvbHVZQdIB1gFBVV95cUxOOERfcWlsaW1saEdfOElKREg3MTZOZlNSODlvd0thdk9aelZHMkZnTkY2T3VHS2NnbkFLNVpodEluLTJXZGt4em0yZzU5X0JJaVcwU0Q0aTUwV3QzWHFMUnR6VXhuaXltbkpWcXRIa0lfYWRHRlh4ekNXdGQ5alI3YVM5WXFhQ09wZ2pXTU5wR1hUNFZCYmdqVHBMbmw3UGZucV9VWUI1Q29mTjV0TTE4WG5FUUR5aFoxM0c2aXd4YTlMWVhwUmZsNm1KckxXX2RUMXpfZkdB?oc=5",
+   "quando": 1798748691,
+   "titulo": "Petróleo fecha 2026 com nova disparada, enquanto mercado espera excesso de oferta"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Folha do ES",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVklqbU92aXczNk5McUZiTjlLVmdlNkczSldILXJlRFp5WHB3RzhJd3dVWUNHMkJMTkQ5NHBTOHRlS3ZQUUxNT1paOXBneERCeHhXV1BvaUdPN0dEaGNWQUtOQTUwOFJ6UmMwSS12UHZveldXTnV5VXhwUlM3YzAyZkw2ZVVHOGxiRS1aMzFHME1kWDd1djUzRQ?oc=5",
+   "quando": 1798748661,
+   "titulo": "Governo reduz desconto do imposto e gasolina pode subir já no Ano-Novo"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "TV Sim Brasil",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkFZWE9iUGU5ZmRabUI5WHM2R0h6RGdOWVZnc25PaEhUZXRpUkFjTHN2S1dZQjNTZHpCOVB0TmtFQW1xcmpkbmZRSm1OZ0tIS0t4dmhjM2wzQ0cxWWVxVkFPU2tXZFk4VTE3R280ZWxQMVdoY3JySVV1dlEwOEo2bkN3aFJhM0ZWZjhESWgzb0wzWENfdmJYNHB1bllfXzVCcE9aRkZzX25MLUpfLWFvZlZIUQ?oc=5",
+   "quando": 1798748350,
+   "titulo": "Por que a gasolina fica mais cara em janeiro, mesmo com desoneração"
+  },
+  {
+   "etiquetas": [
+    "Impostos"
+   ],
+   "fonte": "Guru dos Carros",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXdJRVFxbzh5YS1TZ09WWk85YVo1RFBqc2dYWWNNUlkzLUgzNjEtaGFCUThWOXFSQ05lTXhicWJkTUFTX013VnNwVzBxRjN2YVo4d1B0b0dRUURUZ0dWNWZPREQ4NWNtQUMwQWdYNWx6VXBkc0lUZWo0d2xNVGxQVXgyTUdFdk5OVHFyQUtnUkk2S0hSUnVZa0I3cUFYa3AyblZ4NjdQSmo?oc=5",
+   "quando": 1798748058,
+   "titulo": "Gasolina: volta de impostos pode encarecer o litro em quase R$ 0,07"
   }
  ]
 }
